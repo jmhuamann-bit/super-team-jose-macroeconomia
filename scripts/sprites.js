@@ -3774,6 +3774,135 @@ const DOSPISOS = [    // el bus rojo de dos pisos, que es el vehículo de salida
 ];
 const P_DOSPISOS = { k: "#1a1210", r: "#d02a26", v: "#bfe0f0", y: "#e8c84a", f: "#fff2b0", n: "#2a2620", g: "#9a9a92" };
 
+const KOINOBORI = [    // la carpa: cree que el BCR puede inyectar dinero para siempre, aunque la tasa ya no baje más (18 × 12)
+  "..................",
+  "....iiiiiiiiii....",
+  "..iiiiiiiiiiiiii..",
+  ".iikiiiiiiiiiiiii.",
+  "iiokiiiiiiiiiiiiii",
+  "iiiiiiiiiiiiiiiiii",
+  "iiokiiiiiiiiiiiiii",
+  ".iikiiiiiiiiiiiii.",
+  "..iiiiiiiiiiiiii..",
+  "....iiiiiiiiii....",
+  "..................",
+  "..................",
+];
+const P_KOINOBORI = { i: "#2b3f7a", k: "#141a2e", o: "#e0b24a" };
+
+const ABANICO = [      // el abanico: cree que si la demanda de dinero no reacciona a la tasa, la LM se acuesta (18 × 13)
+  "..................",
+  ".....oooooooo.....",
+  "...oooooooooooo...",
+  "..oookoookoookoo..",
+  ".oookoookoookoooo.",
+  "ooookoookoookooooo",
+  "ooookoookoookooooo",
+  ".oookoookoookoooo.",
+  "..oookoookoookoo..",
+  "...oooooooooooo...",
+  ".....kkkkkkkk.....",
+  ".......kkkk.......",
+  "..................",
+];
+const P_ABANICO = { o: "#d9a93c", k: "#3a2a1c" };
+
+const DARUMA = [       // el daruma: mira el mercado de dinero para saber si la IS es parada o echada (14 × 15)
+  "..............",
+  "....iiiiii....",
+  "..iiiiiiiiii..",
+  ".iiiiiiiiiiii.",
+  ".iiwwiiiiwwii.",
+  ".iwwkwiiwwwwi.",
+  ".iiwwiiiiwwii.",
+  ".iiiiikkiiiii.",
+  ".iiiikkkkiiii.",
+  "iiiiiiiiiiiiii",
+  "iiiiiiiiiiiiii",
+  ".iiiiiiiiiiii.",
+  "..iiiiiiiiii..",
+  "....iiiiii....",
+  "..............",
+];
+const P_DARUMA = { i: "#2b3f7a", w: "#f2efe4", k: "#141a2e" };
+
+const LINTERNA = [     // la linterna: no sabe en qué país la IS es más echada (14 x 15)
+  "..............",
+  "....kkkkkk....",
+  "...kkkkkkkk...",
+  "..kkkkkkkkkk..",
+  ".kkkkkkkkkkkk.",
+  "....kkkkkk....",
+  "...kggggggk...",
+  "..kkgyyyygkk..",
+  "..kkgyyyygkk..",
+  "...kggggggk...",
+  "....kkkkkk....",
+  "...kkkkkkkk...",
+  "..kkkkkkkkkk..",
+  ".kkkkkkkkkkkk.",
+  "..............",
+];
+const P_LINTERNA = { k: "#4a4e48", g: "#2a2e2a", y: "#f0d08a" };
+
+const ROBOT = [        // el robot: aplica la política a la curva equivocada (16 × 16)
+  "................",
+  "......kkkk......",
+  ".....kkkkkk.....",
+  "....kkkkkkkk....",
+  "....kooookoo....",
+  "....kkkkkkkk....",
+  "...kkkkkkkkkk...",
+  "..kkkkkkkkkkkk..",
+  "..kkkoookkkkkk..",
+  "..kkkoookkkkkk..",
+  "..kkkkkkkkkkkk..",
+  "...kkkkkkkkkk...",
+  "....kkk..kkk....",
+  "....kkk..kkk....",
+  "...kkkk..kkkk...",
+  "................",
+];
+const P_ROBOT = { k: "#38424e", o: "#e0b24a" };
+
+const GRABADOR = [     // jefe: el banquero de la década perdida, que junta crowding out, inseguridad y curvas paradas (18 × 17)
+  "......kkkkkk......",
+  ".....kkkkkkkk.....",
+  "......ssssss......",
+  "......sksskss.....",
+  "......ssmmss......",
+  ".......ssss.......",
+  "....iiiiiiiiii....",
+  "...iiiiiiiiiiii...",
+  "..siiiiiiiiiiiis..",
+  "..siiwwwwwwiiiis..",
+  "...iiwwwwwwiiii...",
+  "....iiwwwwiiii....",
+  "....iiiiiiiiii....",
+  "....iiii..iiii....",
+  "....jjjj..jjjj....",
+  "...kkkkk..kkkkk...",
+  "..................",
+];
+const P_GRABADOR = { k: "#141a2e", s: "#d9a273", i: "#2b3f7a", w: "#e8e2cc", m: "#8a3a2e", j: "#2a2d33" };
+
+const SHINKANSEN = [   // el tren bala, que es la salida del distrito (32 × 12)
+  "................................",
+  "......wwwwwwwwwwwwwwwwwwwwwww...",
+  "....wwwwwwwwwwwwwwwwwwwwwwwwww..",
+  "..wwwwwwwwwwwwwwwwwwwwwwwwwwwww.",
+  ".wwwbbbbwwwwbbbbwwwwbbbbwwwwwwww",
+  "wwwwbbbbwwwwbbbbwwwwbbbbwwwwwwww",
+  "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww",
+  "wwwaaaaaaaaaaaaaaaaaaaaaaaaaawww",
+  "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww",
+  ".kkkkkkkkkkkkkkkkkkkkkkkkkkkkkk.",
+  "...kk..kk............kk..kk.....",
+  "................................",
+];
+const P_SHINKANSEN = { w: "#eef0f2", b: "#2b3f7a", a: "#2f6bb8", k: "#2a2e36" };
+
+
 /* ---------------------------------------------------------------
    REGISTRO Y COCINADO
    --------------------------------------------------------------- */
@@ -3988,6 +4117,13 @@ const DEFINICIONES = {
   guardia:      [GUARDIA, P_GUARDIA],
   reloj:        [RELOJ, P_RELOJ],
   dospisos:     [DOSPISOS, P_DOSPISOS],
+  koinobori:    [KOINOBORI, P_KOINOBORI],
+  abanico:      [ABANICO, P_ABANICO],
+  daruma:       [DARUMA, P_DARUMA],
+  linterna:     [LINTERNA, P_LINTERNA],
+  robot:        [ROBOT, P_ROBOT],
+  grabador:     [GRABADOR, P_GRABADOR],
+  shinkansen:   [SHINKANSEN, P_SHINKANSEN],
 };
 
 const cocidos = {};   // nombre -> { canvas, ancho, alto } (ya escalados)

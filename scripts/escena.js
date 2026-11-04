@@ -325,6 +325,13 @@ const FICHAS = [
   { sprite: "taxinegro", nombre: "El Taxi que Maneja la LM al Revés", texto: "Si sube la inflación esperada, él contrae la LM. Por Fisher, para la misma i la r es menor: la LM se EXPANDE." },
   { sprite: "guardia", nombre: "El Guardia que No Ve que Sobra", texto: "Parado fuera de la curva, cree que todo está en equilibrio. A la derecha de la IS hay sobreproducción; a la derecha de la LM falta dinero." },
   { sprite: "reloj", nombre: "El Reloj de las Dos Agujas", texto: "Jefe del Reino Unido: sus agujas son la IS y la LM. Pide armar las dos curvas con números y leer qué pasa fuera de ellas." },
+  { sprite: "koinobori", nombre: "La Carpa que Inyecta para Siempre", texto: "Japón: cree que el BCR puede inyectar sin fin. Cuando la tasa queda muy bajita cae en la trampa de liquidez y el dinero ya no mueve el producto." },
+  { sprite: "abanico", nombre: "El Abanico que Acuesta la LM", texto: "Si la demanda de dinero es insensible a la tasa, la LM se PARA: es vertical. Horizontal es la trampa de liquidez." },
+  { sprite: "daruma", nombre: "El Daruma que Mira el Mercado Equivocado", texto: "La forma de la IS la da la sensibilidad de la inversión y del consumo a la tasa, no el mercado de dinero." },
+  { sprite: "linterna", nombre: "La Linterna que No Ve la Sensibilidad", texto: "Con sensibilidad 100 contra 0,001, la IS más echada es la de 100: más sensible, más echada." },
+  { sprite: "robot", nombre: "El Robot que Empuja la Curva Echada", texto: "La política efectiva es la que mueve la curva más vertical. Con la LM vertical, la monetaria." },
+  { sprite: "paraguas", nombre: "El Paraguas que No Ve Caer la Inversión", texto: "Si los inversionistas se vuelven reacios, la IS se contrae y bajan la tasa y el producto." },
+  { sprite: "grabador", nombre: "El Banquero de la Década Perdida", texto: "Jefe de Japón: pide el crowding out, el efecto de la inseguridad y qué pasa al inyectar dinero con la IS vertical." },
 ];
 
 export function galeriaPersonajes(contenedor) {

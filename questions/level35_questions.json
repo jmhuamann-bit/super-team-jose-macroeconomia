@@ -1,0 +1,125 @@
+{
+  "nivel": "level35",
+  "clase": "Clase 06 · PC4 — Colección completa de comentes de IS-LM",
+  "fuente": "Apuntes de la 6ta clase de la PC4 — Colección completa de comentes (Economía General II)",
+  "preguntasJefe": 3,
+  "preguntas": [
+    {
+      "id": "m35-q1",
+      "nivel": "comprension",
+      "enunciado": "Comente: «El BCR puede aplicar para siempre políticas monetarias de inyección de dinero hasta que el país se recupere».",
+      "opciones": [
+        "Verdadero: cada inyección baja la tasa y sube la inversión, sin límite",
+        "Verdadero, siempre que la inflación esperada se mantenga en cero",
+        "Falso: la tasa real no puede ser negativa; cuando queda muy bajita cae en la trampa de liquidez y la monetaria deja de mover Y",
+        "Falso, porque la política monetaria nunca mueve el producto en IS-LM"
+      ],
+      "correcta": 2,
+      "explicacion": "Las primeras inyecciones sí funcionan: Mˢ/P sube, la LM se expande, la tasa baja y la inversión sube. Pero la tasa real no puede ser negativa: llega un punto en que queda muy bajita y la LM se vuelve horizontal. Ahí es la trampa de liquidez y más dinero ya no mueve Y. La sugerencia es expandir la IS con política fiscal: G↑, T↓ o transferencias↑."
+    },
+    {
+      "id": "m35-q2",
+      "nivel": "comprension",
+      "enunciado": "Comente: «Cuando la demanda de dinero es insensible a los cambios en la tasa de interés, la LM es totalmente horizontal».",
+      "opciones": [
+        "Falso: insensible quiere decir inelástica, así que la LM es PARADA (vertical), no horizontal",
+        "Verdadero: si la demanda de dinero no reacciona a la tasa, la tasa se queda fija",
+        "Verdadero, y además la IS se vuelve vertical",
+        "Falso: la LM se vuelve de pendiente negativa"
+      ],
+      "correcta": 0,
+      "explicacion": "Insensible = inelástica = parada. Si la demanda de dinero no reacciona a la tasa, la LM es VERTICAL. La LM horizontal es la del caso contrario, cuando la demanda de dinero es muy sensible: la trampa de liquidez. Y la IS no tiene nada que ver con la demanda de dinero."
+    },
+    {
+      "id": "m35-q3",
+      "nivel": "comprension",
+      "enunciado": "¿Qué determina si la IS es más parada o más echada?",
+      "opciones": [
+        "La sensibilidad de la demanda de dinero a la tasa de interés",
+        "El tamaño de la oferta monetaria que pone el BCR",
+        "La propensión a importar, que es lo único que cambia su forma",
+        "La sensibilidad de la inversión (I₁) y del consumo (C₂) a la tasa de interés"
+      ],
+      "correcta": 3,
+      "explicacion": "La IS viene de la OA-DA, del mercado de bienes: I = I₀ − I₁r y C = C₀ + C₁Yd − C₂r. Si I₁ y C₂ son grandes, la IS es sensible y ECHADA; si son casi cero, es insensible y PARADA (con I₁ = C₂ = 0, vertical). El mercado de dinero define la forma de la LM, no la de la IS."
+    },
+    {
+      "id": "m35-q4",
+      "nivel": "comprension",
+      "enunciado": "La sensibilidad de la IS a la tasa de interés es 100 en el país A y 0,001 en el país B.\n\n¿En qué país la IS es más echada?",
+      "opciones": [
+        "En B, porque un número chico da una curva más plana",
+        "En A: con más sensibilidad a la tasa, la IS es más elástica y más echada",
+        "Son iguales, porque la pendiente solo depende del multiplicador",
+        "En ninguno: las dos son verticales"
+      ],
+      "correcta": 1,
+      "explicacion": "Mientras más SENSIBLE (elástica) a la tasa, más ECHADA; mientras más insensible, más PARADA. A, con 100, es muchísimo más sensible que B, con 0,001: la IS de A es la echada y la de B es casi vertical. La misma regla vale para la LM."
+    },
+    {
+      "id": "m35-q5",
+      "nivel": "comprension",
+      "enunciado": "La demanda de dinero no depende de la tasa de interés, así que la LM es vertical.\n\n¿Qué política es efectiva para mover el producto?",
+      "opciones": [
+        "La fiscal: la IS se corre a la derecha y el producto sube",
+        "Las dos por igual, porque las dos mueven la demanda agregada",
+        "La monetaria: la LM vertical se corre y Y cambia; la fiscal solo sube la tasa",
+        "Ninguna, porque con la LM vertical la economía está en trampa de liquidez"
+      ],
+      "correcta": 2,
+      "explicacion": "Consejo de examen: la política efectiva es la que mueve la curva MÁS VERTICAL. Si la LM es vertical, la monetaria la corre a la derecha y Y sube. La fiscal corre la IS, pero sobre una LM vertical solo sube la tasa y Y se queda donde estaba (crowding out total). La trampa de liquidez es la LM horizontal, no la vertical."
+    },
+    {
+      "id": "m35-q6",
+      "nivel": "comprension",
+      "enunciado": "Tras los escándalos de corrupción, los inversionistas se vuelven más reacios a invertir en el país.\n\n¿Cómo se ve en el modelo IS-LM?",
+      "opciones": [
+        "Cae la inversión, la IS se contrae y bajan la tasa y el producto",
+        "Cae la inversión, la LM se contrae y suben la tasa y el producto",
+        "La IS se expande, porque el dinero que no se invierte se consume",
+        "No pasa nada: la confianza no está en ninguna de las dos curvas"
+      ],
+      "correcta": 0,
+      "explicacion": "Menos confianza empresarial es menos inversión autónoma: I₀ baja, la IS se CONTRAE y, con la misma LM, bajan r e Y. Si además los inversionistas se vuelven más SENSIBLES a cada noticia, sube I₁ y la IS queda más echada."
+    },
+    {
+      "id": "m35-q7",
+      "nivel": "aplicacion",
+      "enunciado": "Primera pregunta del banquero. El gobierno gasta mucho más de lo que recauda (G > T) y la LM tiene su pendiente positiva normal.\n\n¿Qué pasa con el producto?",
+      "opciones": [
+        "Sube de Y₁ a Y₂ completo, porque la tasa no cambia",
+        "Sube de Y₁ a Y₂ y después baja a Y₃: la tasa sube, la inversión privada cae y hay crowding out parcial",
+        "No cambia, porque todo el gasto expulsa a la inversión",
+        "Baja, porque el déficit fiscal contrae la IS"
+      ],
+      "correcta": 1,
+      "explicacion": "El déficit expande la IS. A la tasa vieja, Y saltaría de Y₁ a Y₂, pero ese punto no es de equilibrio: la tasa sube, el préstamo se encarece, la inversión privada cae (es expulsada) y Y retrocede a Y₃. Al final Y sube, pero menos: crowding out PARCIAL. Solo con la LM vertical el crowding out es TOTAL y Y no cambia."
+    },
+    {
+      "id": "m35-q8",
+      "nivel": "aplicacion",
+      "enunciado": "Segunda pregunta. Por la inseguridad, la gente teme salir con dinero en el bolsillo, abrir negocios o salir a comprar de noche.\n\n¿Qué pasa con la tasa de interés y con el producto?",
+      "opciones": [
+        "Sube la tasa, porque la gente guarda más efectivo, y baja el producto",
+        "La tasa no cambia, porque solo se mueve la IS",
+        "Bajan los dos seguro, porque solo se contrae la IS",
+        "La tasa baja seguro: la LM se expande (menos efectivo, más multiplicador) y la IS se contrae; el producto depende de cuál se mueva más"
+      ],
+      "correcta": 3,
+      "explicacion": "Dos efectos. En el mercado de dinero: la gente no quiere andar con efectivo, baja la preferencia por circulante, sube el multiplicador bancario y la oferta de dinero; la LM se EXPANDE. En el de bienes: menos negocios y menos compras, I y C bajan; la IS se CONTRAE. Las dos bajan la tasa. El producto sube con una y baja con la otra: depende de cuál se mueva más."
+    },
+    {
+      "id": "m35-q9",
+      "nivel": "comprension",
+      "enunciado": "Tercera pregunta. El consumo y la inversión no dependen de la tasa de interés, así que la IS es vertical. El BCR inyecta dinero.\n\n¿Qué pasa?",
+      "opciones": [
+        "La LM se expande, la tasa baja y el producto sube mucho",
+        "No pasa nada, porque la LM no se puede mover con la IS vertical",
+        "La LM se expande y baja la tasa, pero el producto no se mueve; la efectiva sería la fiscal",
+        "La IS se corre a la derecha, porque el dinero nuevo se gasta"
+      ],
+      "correcta": 2,
+      "explicacion": "Con la IS vertical, la inversión y el consumo no reaccionan a la tasa. La inyección corre la LM, la tasa baja… y nadie invierte más: Y se queda igual. Aplicando la regla de oro, la política efectiva es la que mueve la curva más vertical, la IS: la fiscal."
+    }
+  ]
+}

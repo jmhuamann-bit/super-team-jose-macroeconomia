@@ -1,0 +1,40 @@
+{
+  "id": "level35",
+  "distrito": "Japón",
+  "clase": "Clase 06 · PC4",
+  "titulo": "El país donde la tasa llegó a cero y el dinero dejó de mover",
+  "tema": "japon",
+  "musica": "japon",
+  "vehiculo": "shinkansen",
+  "intro": "Sexta clase de la PC4: la COLECCIÓN DE COMENTES de IS-LM, con los casos raros. Toca Japón porque es el ejemplo de manual de la TRAMPA DE LIQUIDEZ: en los noventa el banco central bajó la tasa hasta casi cero, siguió inyectando dinero y la economía no se movía. Ahí la LM se acuesta y la política monetaria deja de servir. La clase enseña a leer las curvas paradas y echadas: la forma de la IS la da qué tan sensibles son la inversión y el consumo a la tasa, y la de la LM, qué tan sensible es la demanda de dinero. La regla de oro para los comentes: la política efectiva es la que mueve la curva MÁS VERTICAL. Y de yapa, el crowding out y los comentes de examen.",
+  "repaso": [
+    "QUIÉN MUEVE QUÉ: el gobierno, con política fiscal (G, T, transferencias), solo mueve la IS. El BCR, con política monetaria (OMA, encaje), solo mueve la LM. En la OA-DA, en cambio, las dos mueven la DA: la fiscal por Y = C + I + G y la monetaria por MV = PY.",
+    "TRAMPA DE LIQUIDEZ: la tasa real no puede ser negativa. Si el BCR inyecta dinero una y otra vez, la tasa baja hasta quedar muy bajita; desde ahí la LM es horizontal y más dinero ya no baja la tasa ni sube el producto. Es falso que el BCR pueda inyectar para siempre: en la trampa la sugerencia es expandir la IS con política fiscal.",
+    "LA FORMA DE LA IS la da la sensibilidad de la inversión (I₁) y del consumo (C₂) a la tasa: I = I₀ − I₁r y C = C₀ + C₁Yd − C₂r. Más sensible, más ECHADA; más insensible, más PARADA. Si I₁ = C₂ = 0 la IS es vertical. El mercado de dinero no tiene nada que ver con la IS.",
+    "LA FORMA DE LA LM la da la sensibilidad de la demanda de dinero a la tasa. Insensible (inelástica) es una LM PARADA, vertical; muy sensible es una LM ECHADA, horizontal (la trampa de liquidez).",
+    "EXAMEN: si la sensibilidad de la IS del país A es 100 y la del B es 0,001, la IS más echada es la de A. Lo mismo con la LM.",
+    "LA REGLA DE ORO: aplica la política a la curva más VERTICAL (inelástica). LM vertical: la monetaria es efectiva y la fiscal no mueve Y. LM horizontal: la fiscal es efectiva y la monetaria no. IS vertical: la fiscal es efectiva y la monetaria no. IS horizontal: la monetaria es efectiva y la fiscal no.",
+    "EFECTIVA no quiere decir que Y suba: quiere decir que la política es capaz de mover Y, para arriba o para abajo.",
+    "CROWDING OUT: cuando G supera a T hay déficit fiscal. La IS se expande y, a la tasa vieja, Y saltaría de Y₁ a Y₂; pero la tasa sube, el préstamo se encarece y la inversión privada baja, así que Y retrocede a Y₃. Con la LM normal el crowding out es PARCIAL; con la LM vertical es TOTAL y Y no cambia.",
+    "SHOCKS DE EXAMEN: si los inversionistas se vuelven reacios (Odebrecht), I baja y la IS se contrae: bajan r e Y. Si además se vuelven más sensibles a la tasa, la IS queda más echada.",
+    "LA INSEGURIDAD: la gente no quiere andar con efectivo, baja la preferencia por circulante, sube el multiplicador bancario y la LM se expande; además se abren menos negocios y se compra menos, así que la IS se contrae. La tasa baja seguro; lo que pase con Y depende de qué curva se mueva más.",
+    "MÁS COMENTES: bajar el encaje sube el multiplicador bancario y la oferta de dinero, la LM se expande y la tasa baja. Subirlo hace lo contrario. Bajar el impuesto a la renta expande la IS: suben r e Y."
+  ],
+  "mapa": [
+    "                                                                                                                                                                                    ",
+    "                                                                                                                                                                                    ",
+    "                                                                                                                                                                                    ",
+    "                                                                                                                                                                                    ",
+    "                                                                   AA                                                                                                               ",
+    "                      L                    ?                                                                 G                                                                      ",
+    "                                                                 oo  oo                                                                                                             ",
+    "                                                                 ======                                                                                                             ",
+    "      ooVoo          oooo               oo                                      ooooooooooo               oo              ooooo                     1   L    oooooooo               ",
+    "                    ======              ======                                                 ooooo      ======                     oooooo                 ==========              ",
+    "                             oooo                              =====                                                                                                                ",
+    "  P           C           E                         E     C T               E     X   E X   C                       E       X             C   E                         B       M   ",
+    "##############################  ################################################################   ###################################    ##########################################",
+    "##############################  ################################################################   ###################################    ##########################################",
+    "##############################  ################################################################   ###################################    ##########################################"
+  ]
+}
