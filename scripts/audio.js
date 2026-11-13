@@ -267,6 +267,14 @@ const TEMAS_MUSICA = {
               "A4",1,"B4",1,"C5",2,"B4",2,"A4",2,"G#4",2,"A4",4],
     bajo:    ["A2",4,"E2",4,"A2",4,"D2",4,"A2",4,"E2",4,"E2",4,"A2",4],
   },
+  marte: { // Marte: arpegio espacial en la menor, con el bajo latiendo como un radar
+    tempo: 0.17, onda: "sine",
+    melodia: ["A4",2,"C5",2,"E5",2,"A5",2,"G5",2,"E5",2,"C5",4,
+              "F4",2,"A4",2,"C5",2,"F5",2,"E5",2,"C5",2,"A4",4,
+              "D4",2,"F4",2,"A4",2,"D5",2,"C5",2,"A4",2,"F4",4,
+              "E4",2,"G#4",2,"B4",2,"E5",2,"D5",2,"B4",2,"G#4",4],
+    bajo:    ["A1",4,"A2",4,"F1",4,"F2",4,"D2",4,"D2",4,"E1",4,"E2",4],
+  },
   rescate: { // Cajamarca: carnaval cajamarquino, alegre y con paso de sierra norte
     tempo: 0.14, onda: "square",
     melodia: ["D5",1,"D5",1,"C5",2,"A4",2,"G4",1,"A4",1,"C5",2,

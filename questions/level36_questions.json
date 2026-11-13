@@ -1,0 +1,125 @@
+{
+  "nivel": "level36",
+  "clase": "Clase 01 · Final — IS-LM-MC (BP) y DA en economía abierta",
+  "fuente": "Apuntes de la 1era clase del final — IS-LM-MC (BP) y DA en economía abierta (Economía General II)",
+  "preguntasJefe": 3,
+  "preguntas": [
+    {
+      "id": "m36-q1",
+      "nivel": "comprension",
+      "enunciado": "El BCR subasta CDBCRP: le vende bonos al público.\n\n¿Qué está haciendo con la economía?",
+      "opciones": [
+        "Inyecta: el público recibe bonos y gasta más",
+        "Esteriliza: recoge dinero del público, baja la base monetaria y la oferta de dinero",
+        "Nada, porque solo cambia un papel por otro",
+        "Inyecta por un tiempo, como en una REPO"
+      ],
+      "correcta": 1,
+      "explicacion": "Cuando el BCR vende un bono, el público le paga con dinero: ese dinero sale de circulación, baja B y baja la oferta de dinero. Eso es esterilizar. Comprar bonos (OMA compra) o hacer una REPO es inyectar."
+    },
+    {
+      "id": "m36-q2",
+      "nivel": "comprension",
+      "enunciado": "Marte es una economía pequeña y abierta con perfecta movilidad de capitales. Su tasa sube por encima de la de la Tierra.\n\n¿Qué pasa?",
+      "opciones": [
+        "La Tierra tiene que subir su tasa para igualarla",
+        "Salen capitales de Marte hasta que la tasa vuelve a subir",
+        "Entran capitales a Marte hasta que su tasa vuelve a r*",
+        "No pasa nada: cada planeta tiene su propia tasa"
+      ],
+      "correcta": 2,
+      "explicacion": "Si la tasa local supera a r*, conviene traer plata: entran capitales. Eso empuja la tasa local de vuelta hasta r = r*. Por ser pequeña, Marte sigue lo que decide la Tierra, y por eso la MC es una línea horizontal en r*."
+    },
+    {
+      "id": "m36-q3",
+      "nivel": "comprension",
+      "enunciado": "El tipo de cambio nominal e sube y los precios no se mueven.\n\n¿Qué pasa con el tipo de cambio real q y con las exportaciones netas?",
+      "opciones": [
+        "Bajan los dos, porque la moneda local vale menos",
+        "q baja y las XN suben",
+        "No cambian: el tipo de cambio no tiene que ver con el comercio",
+        "Suben los dos: los bienes nacionales se abaratan para los extranjeros"
+      ],
+      "correcta": 3,
+      "explicacion": "q = e·P*/P. Si sube e, sube q: los bienes nacionales salen más baratos para los extranjeros, se exporta más y suben las XN. q y XN tienen relación directa."
+    },
+    {
+      "id": "m36-q4",
+      "nivel": "reconocimiento",
+      "enunciado": "En un país con tipo de cambio FIJO, el BCR decide pasar de 3,5 a 4 soles por dólar.\n\n¿Cómo se llama eso?",
+      "opciones": [
+        "Devaluación: con tipo de cambio fijo, si e sube se devalúa",
+        "Depreciación, porque la moneda vale menos",
+        "Apreciación, porque sube el número",
+        "Revaluación, porque el BCR intervino"
+      ],
+      "correcta": 0,
+      "explicacion": "Con tipo de cambio FIJO: si e sube es devaluación, si baja es revaluación. Con FLEXIBLE: si e sube es depreciación, si baja es apreciación. Lo que cambia la palabra es el régimen."
+    },
+    {
+      "id": "m36-q5",
+      "nivel": "comprension",
+      "enunciado": "Para defender un tipo de cambio fijo, el BCR vende dólares todos los días.\n\n¿Qué le pasa y cuánto puede durar?",
+      "opciones": [
+        "Sus RIN suben, y puede seguir para siempre",
+        "Sus RIN no cambian, porque recibe soles a cambio",
+        "Sus RIN bajan, y no puede seguir para siempre: los dólares se acaban",
+        "Sus RIN bajan, pero puede imprimir más dólares"
+      ],
+      "correcta": 2,
+      "explicacion": "Vender dólares baja las RIN; comprarlos las sube. Sin reservas no se puede mantener el tipo de cambio fijo, y como los dólares guardados se agotan, el BCR no puede vender eternamente."
+    },
+    {
+      "id": "m36-q6",
+      "nivel": "comprension",
+      "enunciado": "Suben los precios de la economía, con cualquiera de los dos regímenes.\n\n¿Qué pasa con la IS, la LM y la DA?",
+      "opciones": [
+        "La IS y la LM se expanden, y la DA se corre a la derecha",
+        "La IS y la LM se contraen y Y baja; en la DA es un movimiento a lo largo de la curva",
+        "Solo se contrae la LM, y la DA se corre a la izquierda",
+        "No pasa nada, porque los precios no están en el modelo"
+      ],
+      "correcta": 1,
+      "explicacion": "Si sube P: baja q = e·P*/P, caen las XN y la IS se contrae; baja M/P y la LM se contrae. Y baja. Pero en la DA, que tiene P en el eje, un cambio de precios no corre la curva: se camina por ella."
+    },
+    {
+      "id": "m36-q7",
+      "nivel": "comprension",
+      "enunciado": "Primera pregunta del emperador. El gobierno de Marte sube su gasto, con tipo de cambio FIJO.\n\n¿Qué pasa con el producto?",
+      "opciones": [
+        "Sube: entran capitales, el BCR compra dólares para que e no baje, inyecta, la LM se expande y Y sube",
+        "No cambia: e se aprecia, caen las XN y la IS regresa",
+        "Baja, porque sube la tasa de interés",
+        "No cambia, porque el BCR vende dólares y la LM se contrae"
+      ],
+      "correcta": 0,
+      "explicacion": "FIFI: la política FIscal es efectiva con FIjo. Al subir G, sube r, entran capitales y e quiere bajar. Para defenderlo, el BCR compra dólares (suben las RIN), inyecta, la LM se expande y Y sube. La opción de que e se aprecia y la IS regresa es la de tipo de cambio flexible."
+    },
+    {
+      "id": "m36-q8",
+      "nivel": "comprension",
+      "enunciado": "Segunda pregunta. El BCR de Marte inyecta dinero, con tipo de cambio FLEXIBLE.\n\n¿Qué pasa con el producto?",
+      "opciones": [
+        "No cambia: el BCR vende dólares y la LM regresa",
+        "Baja, porque sale plata del país",
+        "Sube: r baja, salen capitales, e se deprecia, suben las XN, la IS se expande y Y sube",
+        "Sube, pero solo porque la LM se expande; la IS no se mueve"
+      ],
+      "correcta": 2,
+      "explicacion": "MOFLE: la política MOnetaria es efectiva con FLExible. La LM se expande, r cae debajo de r*, salen capitales y e sube (depreciación). Suben las XN, la IS se expande y el equilibrio vuelve a r* con más Y. Con fijo, el BCR esterilizaría y la LM regresaría."
+    },
+    {
+      "id": "m36-q9",
+      "nivel": "comprension",
+      "enunciado": "Tercera pregunta. La Tierra (la FED) sube su tasa r*. Marte tiene tipo de cambio FIJO.\n\n¿Qué pasa en Marte?",
+      "opciones": [
+        "Sube Y, porque e se deprecia y suben las XN",
+        "Salen capitales; el BCR vende dólares, bajan las RIN, esteriliza, la LM se contrae y Y baja",
+        "No pasa nada, porque el tipo de cambio está fijo",
+        "Entran capitales y la IS se expande"
+      ],
+      "correcta": 1,
+      "explicacion": "Con r* más alta, conviene llevarse la plata: salen capitales y e quiere subir. Con FIJO, el BCR vende dólares para defenderlo, bajan las RIN, recoge soles (esteriliza), la LM se contrae y Y baja. Con flexible pasaría lo contrario: e sube, suben las XN, la IS se expande y Y sube."
+    }
+  ]
+}

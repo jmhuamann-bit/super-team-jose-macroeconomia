@@ -332,6 +332,13 @@ const FICHAS = [
   { sprite: "robot", nombre: "El Robot que Empuja la Curva Echada", texto: "La política efectiva es la que mueve la curva más vertical. Con la LM vertical, la monetaria." },
   { sprite: "paraguas", nombre: "El Paraguas que No Ve Caer la Inversión", texto: "Si los inversionistas se vuelven reacios, la IS se contrae y bajan la tasa y el producto." },
   { sprite: "grabador", nombre: "El Banquero de la Década Perdida", texto: "Jefe de Japón: pide el crowding out, el efecto de la inseguridad y qué pasa al inyectar dinero con la IS vertical." },
+  { sprite: "alien", nombre: "El Marciano que Cree que Pone su Propia Tasa", texto: "Marte: la colonia es una economía pequeña y abierta. Con perfecta movilidad de capitales, su tasa termina igual a la de la Tierra: r = r*." },
+  { sprite: "ovni", nombre: "El Ovni que Confunde Devaluar con Depreciar", texto: "Con tipo de cambio fijo, si sube el e se dice devaluación; con flexible, depreciación. Si baja: revaluación y apreciación." },
+  { sprite: "astronauta", nombre: "El Astronauta que No Ve el Tipo de Cambio Real", texto: "q = e·P*/P. Si sube e, los bienes nacionales se abaratan afuera: sube q y suben las exportaciones netas." },
+  { sprite: "satelite", nombre: "El Satélite que Vende Dólares sin Fin", texto: "Para defender un tipo de cambio fijo, el BCR vende dólares y bajan las RIN. No puede hacerlo para siempre." },
+  { sprite: "meteorito", nombre: "El Meteorito que Cae en el Régimen Equivocado", texto: "FIFI: la fiscal es efectiva con tipo de cambio FIjo. MOFLE: la monetaria es efectiva con tipo de cambio FLExible." },
+  { sprite: "robotin", nombre: "El Robotín que Corre la Curva por los Precios", texto: "Si suben los precios, la IS y la LM se contraen, pero en la DA solo hay un movimiento a lo largo de la curva." },
+  { sprite: "emperador", nombre: "El Emperador de la Tierra", texto: "Jefe de Marte: cuando la Tierra sube su tasa, salen capitales. Con flexible, Y sube; con fijo, el BCR esteriliza y Y baja." },
 ];
 
 export function galeriaPersonajes(contenedor) {

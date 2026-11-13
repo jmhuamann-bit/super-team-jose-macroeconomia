@@ -539,6 +539,20 @@
       "abierto": true,
       "mapa": "levels/level35.json",
       "preguntas": "questions/level35_questions.json"
+    },
+    {
+      "id": "level36",
+      "clase": "Clase 01",
+      "distrito": "Marte",
+      "titulo": "El planeta pequeño que vive de lo que decide la Tierra",
+      "icono": "🪐",
+      "seccion": "Final",
+      "seccionNota": "Economía abierta: IS-LM-MC y DA — modo galaxia, ahora visitando otros mundos",
+      "retos": 7,
+      "duracion": "3 min",
+      "abierto": true,
+      "mapa": "levels/level36.json",
+      "preguntas": "questions/level36_questions.json"
     }
   ]
 }

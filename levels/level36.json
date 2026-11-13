@@ -1,0 +1,41 @@
+{
+  "id": "level36",
+  "distrito": "Marte",
+  "clase": "Clase 01 · Final",
+  "titulo": "El planeta pequeño que vive de lo que decide la Tierra",
+  "tema": "marte",
+  "musica": "marte",
+  "vehiculo": "nave",
+  "intro": "Arranca el EXAMEN FINAL y salimos del mundo: modo galaxia. Primera parada, Marte. La colonia es una ECONOMÍA PEQUEÑA Y ABIERTA: comercia con la Tierra y la plata va y viene sin trabas, así que lo que decide la Tierra (la FED), aquí se sigue. Entra el modelo IS-LM-MC, también llamado IS-LM-BP: a la IS y la LM se les suma una línea horizontal, la de perfecta movilidad de capitales, en r = r*. Y la gran pregunta es qué política sirve según el régimen de tipo de cambio. Dos palabras para no olvidarlo: FIFI y MOFLE.",
+  "repaso": [
+    "LAS HERRAMIENTAS DEL BCR: bajar el encaje o comprar bonos (OMA compra) es INYECTAR, expande la oferta de dinero. Vender bonos, que se llaman CDBCRP, es ESTERILIZAR. Una REPO inyecta solo por un tiempo: el BCR compra el bono y después el público lo recompra.",
+    "LA TASA DE REFERENCIA: si la inflación está muy alta, el BCR la sube para enfriar la economía; si quiere reactivarla, la baja.",
+    "ECONOMÍA PEQUEÑA Y ABIERTA CON PERFECTA MOVILIDAD DE CAPITALES: no puede mover la tasa internacional. Si su tasa se separa de r*, entran o salen capitales hasta que r = r*. Por eso la MC (o BP) es una línea horizontal en r*.",
+    "EL TIPO DE CAMBIO REAL: q = e·P*/P. Si e sube, los bienes nacionales se abaratan para los extranjeros, sube q y suben las exportaciones netas. q y XN tienen relación directa.",
+    "LOS REGÍMENES: con tipo de cambio FIJO el BCR interviene para que e no se mueva; si e sube se dice DEVALUACIÓN, si baja REVALUACIÓN. Con FLEXIBLE el BCR no interviene; si e sube es DEPRECIACIÓN, si baja APRECIACIÓN. La flotación sucia es una mezcla.",
+    "LAS RIN: si el BCR vende dólares, las RIN bajan; si los compra, suben. Es la herramienta para mantener el tipo de cambio fijo, y no se puede vender dólares para siempre.",
+    "FIFI: la política FIscal es efectiva con tipo de cambio FIjo. Si sube G, r sube, entran capitales y e quiere bajar; el BCR compra dólares, inyecta, la LM se expande y Y sube. Con flexible, e baja, las XN caen y la IS regresa: Y no cambia.",
+    "MOFLE: la política MOnetaria es efectiva con tipo de cambio FLExible. Si sube M, r baja, salen capitales y e sube; suben las XN, la IS se expande y Y sube. Con fijo, el BCR vende dólares, esteriliza y la LM regresa: Y no cambia.",
+    "EN ECONOMÍA ABIERTA la política efectiva lo es MÁS que en economía cerrada, porque no hay subida de tasa que frene la inversión.",
+    "SI LA FED SUBE r*: salen capitales y e quiere subir. Con FLEXIBLE, e sube, suben las XN, la IS se expande y Y sube. Con FIJO, el BCR vende dólares, bajan las RIN, esteriliza, la LM se contrae y Y baja.",
+    "SI SUBEN LOS PRECIOS (en los dos regímenes): baja q y caen las XN, así que la IS se contrae; baja M/P, así que la LM se contrae. Y baja. En la DA no se corre la curva: es un movimiento a lo largo de ella.",
+    "BONOS Y TASA: el precio de un bono y la tasa de interés tienen relación inversa. Si la tasa sube, a la inversión no le conviene."
+  ],
+  "mapa": [
+    "                                                                                                                                                                                    ",
+    "                                                                                                                                                                                    ",
+    "                                                                                                                                                                                    ",
+    "                                                                                                                                                                                    ",
+    "                                                                   AA                                                                                                               ",
+    "                      L                    V                                                                 G                                                                      ",
+    "                                                                 oo  oo                                                                                                             ",
+    "                                                                 ======                                                                                                             ",
+    "      oo?oo          oooo               oo                                      ooooooooooo               oo              ooooo                     1   L    oooooooo               ",
+    "                    ======              ======                                                 oooooo     ======                       oooooo               ==========              ",
+    "                             oooooo                            =====                                                                                                                ",
+    "  P           C             E                       E     C T               E     X   E X    C                      E       X                C   E                      B       M   ",
+    "##############################    ##############################################################    ####################################    ########################################",
+    "##############################    ##############################################################    ####################################    ########################################",
+    "##############################    ##############################################################    ####################################    ########################################"
+  ]
+}

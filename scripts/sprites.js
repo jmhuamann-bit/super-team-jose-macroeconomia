@@ -3902,6 +3902,155 @@ const SHINKANSEN = [   // el tren bala, que es la salida del distrito (32 × 12)
 ];
 const P_SHINKANSEN = { w: "#eef0f2", b: "#2b3f7a", a: "#2f6bb8", k: "#2a2e36" };
 
+const ALIEN = [    // el marciano: cree que la colonia pone su propia tasa, cuando la manda la Tierra (18 × 14)
+  "....k........k....",
+  ".....k......k.....",
+  "......kggggggk....",
+  "....kggggggggggk..",
+  "...kgggwwggwwgggk.",
+  "...kggwkkggkkwggk.",
+  "...kgggwwggwwgggk.",
+  "....kggggggggggk..",
+  ".....kgggkkgggk...",
+  "......kggggggk....",
+  "....kkgggggggkk...",
+  "...kgk.kgggk.kgk..",
+  "...kk..kg.gk..kk..",
+  ".......kk.kk......",
+];
+const P_ALIEN = { k: "#14201a", g: "#6ad06a", w: "#f4f8f0" };
+
+const OVNI = [    // el ovni: no sabe qué es devaluar y qué es depreciar (18 × 14)
+  "..................",
+  "......kkkkkk......",
+  ".....kccccccck....",
+  "....kcwccccccck...",
+  "....kccccccccck...",
+  "..kkkkkkkkkkkkkkk.",
+  ".kmmmmmmmmmmmmmmmk",
+  "kmmymmmymmmymmmymk",
+  ".kmmmmmmmmmmmmmmk.",
+  "..kkkkkkkkkkkkkk..",
+  "....k..k..k..k....",
+  "...yy.yy..yy.yy...",
+  "..................",
+  "..................",
+];
+const P_OVNI = { k: "#141420", c: "#9fe0f0", w: "#ffffff", m: "#8a92a6", y: "#f2d24a" };
+
+const ASTRONAUTA = [    // el astronauta: cree que el tipo de cambio real no tiene nada que ver con las exportaciones (18 × 14)
+  "......kkkkkk......",
+  ".....kwwwwwwk.....",
+  "....kwwkkkkwwk....",
+  "....kwkoooobkk....",
+  "....kwkoooobwk....",
+  "....kwwkkkkwwk....",
+  ".....kwwwwwwk.....",
+  "...kkwwwrrwwwkk...",
+  "..kwwkwwrrwwkwwk..",
+  "..kwk.kwwwwwk.kwk.",
+  "..kk..kwwwwwk..kk.",
+  "......kwwkwwk.....",
+  "......kwwkwwk.....",
+  ".....kkkk.kkkk....",
+];
+const P_ASTRONAUTA = { k: "#1a1a22", w: "#eef0f4", o: "#f0a83c", b: "#ffe2a8", r: "#c0392b" };
+
+const SATELITE = [    // el satélite: cree que el BCR puede vender dólares para siempre (18 × 14)
+  "..................",
+  "kkkkk........kkkkk",
+  "kbbbk........kbbbk",
+  "kbbbk...kk...kbbbk",
+  "kbbbkkkkmmkkkkbbbk",
+  "kbbbk..kmmk..kbbbk",
+  "kbbbk..kmmk..kbbbk",
+  "kkkkk..kmmk..kkkkk",
+  "........kk........",
+  ".......k..k.......",
+  "......k....k......",
+  ".....ky....yk.....",
+  "..................",
+  "..................",
+];
+const P_SATELITE = { k: "#141420", b: "#3a6ab0", m: "#c6ccd6", y: "#f2d24a" };
+
+const METEORITO = [    // el meteorito: cree que con tipo de cambio fijo la política fiscal no sirve (18 × 14)
+  "..................",
+  "..o...............",
+  "...oo....kkkkk....",
+  "....ooo.kmmmmmk...",
+  ".....oookmdmmmmk..",
+  "......okmmmmdmmmk.",
+  ".......kmwkmmwkmk.",
+  ".......kmmmmmmmmk.",
+  ".......kmdmkkmmdk.",
+  "........kmmmmmmk..",
+  ".........kmmdmk...",
+  "..........kkkk....",
+  "..................",
+  "..................",
+];
+const P_METEORITO = { k: "#1a1410", m: "#8a5a3a", d: "#5a3a26", o: "#f0a83c", w: "#ffffff" };
+
+const ROBOTIN = [    // el robotín: cree que si suben los precios se corre la DA (18 × 14)
+  "........kk........",
+  "........kr........",
+  "....kkkkkkkkkk....",
+  "....kmmmmmmmmk....",
+  "....kmcckmcckk....",
+  "....kmmmmmmmmk....",
+  "....kmkkkkkkmk....",
+  "....kkkkkkkkkk....",
+  "..kkkmmmmmmmmkkk..",
+  "..kmkmyymmyymkmk..",
+  "..kmkmmmmmmmmkmk..",
+  "....kmmmmmmmmk....",
+  "....kmk....kmk....",
+  "...kkkk....kkkk...",
+];
+const P_ROBOTIN = { k: "#141420", m: "#a8b2c2", c: "#5ae0f0", r: "#e83a3a", y: "#f2d24a" };
+
+const EMPERADOR = [    // jefe: el emperador de la Tierra, que sube la tasa y arrastra a toda la galaxia (18 × 17)
+  "....y..y..y..y....",
+  "....yyyyyyyyyy....",
+  "....yryyyryyyy....",
+  "....kkkkkkkkkk....",
+  "...kppppppppppk...",
+  "...kpkkppppkkpk...",
+  "...kpwkppppwkpk...",
+  "...kppppppppppk...",
+  "....kpppkkpppk....",
+  ".....kppppppk.....",
+  "...kkvvvvvvvvkk...",
+  "..kvvvvyyyyvvvvk..",
+  ".kvvvvvyyyyvvvvvk.",
+  ".kpvvvvvyyvvvvvpk.",
+  ".kpkvvvvvvvvvvkpk.",
+  "..kkvvvvvvvvvvkk..",
+  "...kvvvvkkvvvvk...",
+];
+const P_EMPERADOR = { k: "#14101a", y: "#f2c84a", r: "#e83a5a", p: "#8ad0a0", w: "#ffffff", v: "#6a3ab0" };
+
+const NAVE = [    // la nave, que es el vehículo de salida del planeta (32 × 16)
+  "................................",
+  "................................",
+  "..........kkkkkk................",
+  ".........kccccccck..............",
+  "........kcwccccccck.............",
+  ".kkkkkkkkkkkkkkkkkkkkkkkkk......",
+  "kmmmmmmmmmmmmmmmmmmmmmmmmmkk....",
+  "kmrrmmmmmmmmmmmmmmmmmmmmmmmmkk..",
+  "kmmmmmyymmmyymmmyymmmyymmmmmmmk.",
+  "kmmmmmmmmmmmmmmmmmmmmmmmmmmmmkk.",
+  ".kkkkkkkkkkkkkkkkkkkkkkkkkkkk...",
+  "....kmmk..........kmmk..........",
+  "...kmmmmk........kmmmmk.........",
+  "..oooooooo......oooooooo........",
+  "...oyyyyo........oyyyyo.........",
+  "....oooo..........oooo..........",
+];
+const P_NAVE = { k: "#141420", m: "#c6ccd6", c: "#9fe0f0", w: "#ffffff", r: "#c0392b", y: "#f2d24a", o: "#f0a83c" };
+
 
 /* ---------------------------------------------------------------
    REGISTRO Y COCINADO
@@ -4124,6 +4273,14 @@ const DEFINICIONES = {
   robot:        [ROBOT, P_ROBOT],
   grabador:     [GRABADOR, P_GRABADOR],
   shinkansen:   [SHINKANSEN, P_SHINKANSEN],
+  alien:        [ALIEN, P_ALIEN],
+  ovni:         [OVNI, P_OVNI],
+  astronauta:   [ASTRONAUTA, P_ASTRONAUTA],
+  satelite:     [SATELITE, P_SATELITE],
+  meteorito:    [METEORITO, P_METEORITO],
+  robotin:      [ROBOTIN, P_ROBOTIN],
+  emperador:    [EMPERADOR, P_EMPERADOR],
+  nave:         [NAVE, P_NAVE],
 };
 
 const cocidos = {};   // nombre -> { canvas, ancho, alto } (ya escalados)
