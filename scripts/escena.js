@@ -339,6 +339,13 @@ const FICHAS = [
   { sprite: "meteorito", nombre: "El Meteorito que Cae en el Régimen Equivocado", texto: "FIFI: la fiscal es efectiva con tipo de cambio FIjo. MOFLE: la monetaria es efectiva con tipo de cambio FLExible." },
   { sprite: "robotin", nombre: "El Robotín que Corre la Curva por los Precios", texto: "Si suben los precios, la IS y la LM se contraen, pero en la DA solo hay un movimiento a lo largo de la curva." },
   { sprite: "emperador", nombre: "El Emperador de la Tierra", texto: "Jefe de Marte: cuando la Tierra sube su tasa, salen capitales. Con flexible, Y sube; con fijo, el BCR esteriliza y Y baja." },
+  { sprite: "anillo", nombre: "El Anillo que Mueve Solo la LM", texto: "Saturno: en economía abierta, si sube P se contraen la IS (por el tipo de cambio real y las XN) y la LM. En cerrada, solo la LM." },
+  { sprite: "sonda", nombre: "La Sonda que No Ve Subir la MC", texto: "La MC (o BP) la mueve la FED: si sube r*, la MC sube. Si la economía fuera grande, ya no dependería de r*." },
+  { sprite: "asteroide", nombre: "El Asteroide que Cree que el Bono Sube", texto: "La tasa y el precio del bono van al revés: si la tasa sube, el bono viejo pierde valor." },
+  { sprite: "cristal", nombre: "El Cristal que Confunde las Brechas", texto: "Brecha recesiva: el producto real está por debajo del potencial. Inflacionaria: por encima, y presiona los precios." },
+  { sprite: "gusano", nombre: "El Gusano que Usa la Política sin Objetivo", texto: "La efectividad depende de qué quieres mover: con flexible, la fiscal expansiva no mueve Y y encima baja las XN." },
+  { sprite: "medusa", nombre: "La Medusa que No Siente la Incertidumbre", texto: "Con más incertidumbre cae la inversión: la IS se contrae; con tipo de cambio flexible, e se deprecia y suben las XN." },
+  { sprite: "reysaturno", nombre: "El Rey de los Anillos", texto: "Jefe de Saturno: pide comparar la fiscal en economía cerrada y abierta, y leer la suba de r* con régimen fijo." },
 ];
 
 export function galeriaPersonajes(contenedor) {

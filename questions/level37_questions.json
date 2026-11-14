@@ -1,0 +1,125 @@
+{
+  "nivel": "level37",
+  "clase": "Clase 02 · Final — Comentes de IS-LM-MC (BP) y DA en economía abierta",
+  "fuente": "Apuntes de la 2da clase del final — Full comentes IS-LM-MC (BP) y DA (Economía General II)",
+  "preguntasJefe": 3,
+  "preguntas": [
+    {
+      "id": "m37-q1",
+      "nivel": "comprension",
+      "enunciado": "Suben los precios de una economía.\n\n¿Qué curvas se mueven en economía ABIERTA y cuáles en economía CERRADA?",
+      "opciones": [
+        "En las dos solo se contrae la LM",
+        "En las dos se contraen la IS y la LM",
+        "En abierta se contraen la IS (por q y las XN) y la LM; en cerrada solo la LM",
+        "En abierta solo la IS; en cerrada solo la LM"
+      ],
+      "correcta": 2,
+      "explicacion": "Si P sube, baja Mˢ/P y la LM se contrae en los dos casos. En economía abierta, además, baja q = e·P*/P, caen las XN y la IS se contrae. En cerrada no hay XN, así que la IS no se mueve."
+    },
+    {
+      "id": "m37-q2",
+      "nivel": "comprension",
+      "enunciado": "La FED vende bonos al público.\n\n¿Qué pasa con la MC de una economía pequeña?",
+      "opciones": [
+        "Sube: la FED esteriliza, sube r* y la MC se desplaza hacia arriba",
+        "Baja, porque la FED inyecta dólares",
+        "No se mueve, porque la MC depende del BCR",
+        "Se vuelve de pendiente positiva"
+      ],
+      "correcta": 0,
+      "explicacion": "La MC (o BP) está en la tasa internacional r*, y la mueve la FED. Vender bonos es recoger dinero, esterilizar: sube r* y la MC sube. El BCR mueve la LM, no la MC."
+    },
+    {
+      "id": "m37-q3",
+      "nivel": "comprension",
+      "enunciado": "Comente: «Si la tasa de interés sube, el bono que compré el año pasado vale más».",
+      "opciones": [
+        "Verdadero: con más tasa todos los bonos rinden más",
+        "Verdadero, solo si el bono es del BCR",
+        "Falso: la tasa no tiene nada que ver con los bonos",
+        "Falso: tasa y precio del bono van al revés; el bono viejo pierde valor"
+      ],
+      "correcta": 3,
+      "explicacion": "Si los bonos nuevos pagan más, nadie quiere el viejo al mismo precio: el bono antiguo pierde valor. La relación entre la tasa de interés y el precio del bono es inversa."
+    },
+    {
+      "id": "m37-q4",
+      "nivel": "reconocimiento",
+      "enunciado": "El producto real de una economía está por ENCIMA de su producto potencial.\n\n¿Qué brecha tiene?",
+      "opciones": [
+        "Una brecha recesiva, porque produce de más",
+        "Una brecha inflacionaria: produce por encima de su capacidad y presiona los precios",
+        "Ninguna, porque producir más siempre es bueno",
+        "Una brecha comercial, porque exporta de más"
+      ],
+      "correcta": 1,
+      "explicacion": "Producto real por debajo del potencial: brecha RECESIVA. Por encima: brecha INFLACIONARIA, que presiona los precios hacia arriba."
+    },
+    {
+      "id": "m37-q5",
+      "nivel": "comprension",
+      "enunciado": "Un país con tipo de cambio FLEXIBLE quiere reducir su déficit comercial y aplica una política fiscal expansiva.\n\n¿Lo logra?",
+      "opciones": [
+        "Sí: sube Y y con eso se exporta más",
+        "Sí, porque sube G y la IS se expande",
+        "No: entran capitales, e se aprecia, las XN caen y el déficit comercial crece",
+        "No, porque con flexible la fiscal no mueve nada, tampoco las XN"
+      ],
+      "correcta": 2,
+      "explicacion": "Sube G, r supera a r*, entran capitales y e baja (apreciación). Con un e más bajo, q baja y las XN caen: la IS regresa. Y no cambia y encima el déficit comercial empeora. La efectividad depende de lo que quieres mover."
+    },
+    {
+      "id": "m37-q6",
+      "nivel": "comprension",
+      "enunciado": "La incertidumbre política sube mucho. El país es pequeño, abierto y con tipo de cambio FLEXIBLE.\n\n¿Cuál es el primer golpe y cómo amortigua el tipo de cambio?",
+      "opciones": [
+        "Cae la inversión y la IS se contrae; salen capitales, e se deprecia, suben las XN y la IS se recupera",
+        "Sube la inversión, porque la gente busca refugio en el país",
+        "La LM se contrae, porque el BCR vende dólares",
+        "No pasa nada, porque la incertidumbre no está en el modelo"
+      ],
+      "correcta": 0,
+      "explicacion": "Con miedo, los inversionistas frenan: I baja y la IS se contrae, r cae bajo r* y salen capitales. Con flexible, e sube (depreciación), suben q y las XN y la IS vuelve a expandirse. El BCR no interviene."
+    },
+    {
+      "id": "m37-q7",
+      "nivel": "comprension",
+      "enunciado": "Primera pregunta del rey. En una economía CERRADA la demanda de dinero es insensible a la tasa, así que la LM es vertical.\n\n¿Qué política mueve Y?",
+      "opciones": [
+        "La fiscal: la IS se expande y Y sube",
+        "Las dos por igual",
+        "Ninguna, porque la LM vertical es la trampa de liquidez",
+        "La monetaria: la LM vertical se corre; la fiscal solo sube la tasa, crowding out total"
+      ],
+      "correcta": 3,
+      "explicacion": "La política efectiva es la que mueve la curva más parada. Con la LM vertical, la monetaria la corre y Y sube. La fiscal expande la IS, pero sube r, cae la inversión y Y no cambia: crowding out total."
+    },
+    {
+      "id": "m37-q8",
+      "nivel": "comprension",
+      "enunciado": "Segunda pregunta. Ese mismo país se abre al mundo, con perfecta movilidad de capitales y tipo de cambio FIJO, y aplica una política fiscal expansiva.\n\n¿Funciona ahora?",
+      "opciones": [
+        "No: con la LM vertical, la fiscal nunca sirve",
+        "Sí: entran capitales, el BCR compra dólares para que e no baje, la LM se expande y Y sube",
+        "No: e se aprecia y la IS regresa",
+        "Sí, pero solo porque sube la tasa"
+      ],
+      "correcta": 1,
+      "explicacion": "FIFI. Sube G, r supera a r*, entran capitales y e quiere bajar. Para defenderlo, el BCR compra dólares (suben las RIN), inyecta y la LM se expande. Y sube, sin que la tasa termine más alta. Por eso un país que se abre con fijo aprovecha más un plan de inversión pública."
+    },
+    {
+      "id": "m37-q9",
+      "nivel": "comprension",
+      "enunciado": "Tercera pregunta. Los bancos centrales del mundo suben su tasa. El país tiene tipo de cambio FIJO y estaba con brecha INFLACIONARIA.\n\n¿Qué pasa?",
+      "opciones": [
+        "Sube la DA, suben las RIN y la brecha se amplía",
+        "Nada, porque el tipo de cambio está fijo",
+        "Cae la DA, bajan las RIN, baja el precio de los bonos y la inversión; la brecha inflacionaria se reduce",
+        "Cae la DA, pero la brecha inflacionaria se amplía"
+      ],
+      "correcta": 2,
+      "explicacion": "Sube r*, salen capitales y e quiere subir. El BCR vende dólares (bajan las RIN) y esteriliza: la LM se contrae y cae la DA. La tasa local sube, así que baja el precio de los bonos locales y cae la inversión privada. Con menos producto, la brecha inflacionaria se achica."
+    }
+  ]
+}

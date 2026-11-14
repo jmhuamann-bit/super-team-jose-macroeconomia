@@ -1,0 +1,41 @@
+{
+  "id": "level37",
+  "distrito": "Saturno",
+  "clase": "Clase 02 · Final",
+  "titulo": "El planeta de los anillos, donde cada comente da otra vuelta",
+  "tema": "saturno",
+  "musica": "saturno",
+  "vehiculo": "nave",
+  "intro": "Segunda parada del modo galaxia: Saturno, caminando sobre Titán, su luna, con los anillos llenando el cielo. Es la clase de los COMENTES de IS-LM-MC (BP) y DA. Como los anillos, cada comente da otra vuelta a lo mismo: qué mueve la IS, qué mueve la LM, qué mueve la MC, qué pasa con los precios, y qué política conviene según lo que quieras cambiar. Ojo con la idea clave de la clase: la efectividad de una política depende de la curva más parada, de qué variable quieres mover y de cuánto impacto tiene.",
+  "repaso": [
+    "LA IS (equilibrio de bienes) se mueve con la POLÍTICA FISCAL: si sube G, bajan los impuestos o suben las transferencias, se expande. En economía abierta también la mueven las XN.",
+    "LA LM (equilibrio del mercado de dinero) se mueve con la oferta real de dinero, con las herramientas del BCR: OMA, encaje y operaciones cambiarias. Si sube Mˢ/P se expande. Si sube la demanda de dinero, se contrae.",
+    "LA MC (o BP) la mueve la FED: es la tasa internacional r*. Si la FED vende bonos (esteriliza), r* sube y la MC sube. Si la economía fuera GRANDE, ya no dependería de r*, solo de su propia tasa.",
+    "LOS PRECIOS EN ECONOMÍA ABIERTA afectan a las dos curvas: si P sube, baja q, caen las XN y la IS se contrae; baja Mˢ/P y la LM se contrae. En economía CERRADA el precio solo mueve la LM.",
+    "EL RAPIDÍN: si sube q, suben las XN. Si el BCR vende dólares, bajan las RIN. Si e sube: depreciación con flexible, devaluación con fijo. Subastar un CDBCRP esteriliza; que venza, inyecta. Una REPO inyecta en momentos de crisis.",
+    "BONOS Y TASA: tienen relación inversa. Si la tasa sube, el bono viejo pierde valor y a la inversión no le conviene, porque prestarse cuesta más.",
+    "LAS BRECHAS: si el producto real está por DEBAJO del potencial hay brecha RECESIVA; si está por ENCIMA, brecha INFLACIONARIA, con presión sobre los precios.",
+    "EFECTIVIDAD 1, LA CURVA PARADA: en economía cerrada, si la demanda de dinero es insensible a la tasa, la LM es vertical y la fiscal no mueve Y (crowding out total). Pero en economía abierta con tipo de cambio fijo la fiscal SÍ funciona.",
+    "EFECTIVIDAD 2, EL OBJETIVO: para reducir un déficit comercial con flexible, la fiscal expansiva no sirve: e se aprecia, las XN caen y el déficit crece.",
+    "EFECTIVIDAD 3, EL IMPACTO: la fiscal en economía abierta con tipo de cambio fijo mueve Y más que en economía cerrada, porque el BCR expande la LM para defender el tipo de cambio y no sube la tasa.",
+    "SI SUBE r* CON FIJO: salen capitales, el BCR vende dólares, bajan las RIN y esteriliza; la LM se contrae, cae la DA, baja el precio de los bonos locales, la tasa sube y cae la inversión. Si había brecha inflacionaria, la reduce.",
+    "LA INCERTIDUMBRE: si los inversionistas se asustan, cae la inversión y la IS se contrae. Con tipo de cambio flexible, salen capitales y e se deprecia; suben las XN y la IS se recupera."
+  ],
+  "mapa": [
+    "                                                                                                                                                                                    ",
+    "                                                                                                                                                                                    ",
+    "                                                                                                                                                                                    ",
+    "                                                                                                                                                                                    ",
+    "                                                                   AA                                                                                                               ",
+    "                      L                          V                                                           G                                                                      ",
+    "                                                                 oo  oo                                                                                                             ",
+    "                                                                 ======                                                                                                             ",
+    "      oo?oo          oooo               oo                                      ooooooooooo               oo              ooooo                     1   L    oooooooo               ",
+    "                    ======                    ======                                       ooooo          ======               oooooo                       ==========              ",
+    "                                       oooooo                  =====                                                                                                                ",
+    "  P           C             E                           E C T               E     X   E X       C                   E       X             C   E                         B       M   ",
+    "########################################    ################################################   #################################    ################################################",
+    "########################################    ################################################   #################################    ################################################",
+    "########################################    ################################################   #################################    ################################################"
+  ]
+}

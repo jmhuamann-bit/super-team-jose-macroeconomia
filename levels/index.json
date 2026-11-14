@@ -553,6 +553,20 @@
       "abierto": true,
       "mapa": "levels/level36.json",
       "preguntas": "questions/level36_questions.json"
+    },
+    {
+      "id": "level37",
+      "clase": "Clase 02",
+      "distrito": "Saturno",
+      "titulo": "El planeta de los anillos, donde cada comente da otra vuelta",
+      "icono": "💫",
+      "seccion": "Final",
+      "seccionNota": "Economía abierta: IS-LM-MC y DA — modo galaxia, ahora visitando otros mundos",
+      "retos": 7,
+      "duracion": "3 min",
+      "abierto": true,
+      "mapa": "levels/level37.json",
+      "preguntas": "questions/level37_questions.json"
     }
   ]
 }
