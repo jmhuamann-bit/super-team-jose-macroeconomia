@@ -26,13 +26,22 @@ export const TEMAS = {
      ========================================================= */
   puerto: {
     nombre: "Puerto",
-    cielo: [[0, "#1b2b52"], [0.45, "#3f5f8f"], [0.75, "#c98a5e"], [1, "#f2c078"]],
+    cielo: [[0, "#1b2b52"], [0.45, "#3f5f8f"], [0.75, "#c98a5e"], [0.79, "#2a3346"], [1, "#101826"]],
     suelo: { cara: "#5d6b78", borde: "#8fa3b0", tierra: "#3b4650", plataforma: "#c96a3c", plataformaBorde: "#e89a63" },
     acento: "#38bdf8",
-    bichos: ["gaviota", "ancla", "contenedor"],
-    nombresBichos: ["Gaviota Contrabandista", "Ancla Terca", "Contenedor Colado"],
+    bichos: ["gaviota", "contenedor", "submarino", "chaleco", "ancla", "montacargas", "boya"],
+    nombresBichos: [
+      "La Gaviota que Cuenta Todo lo que Ve",
+      "El Contenedor que Confunde el Peso Bruto con el Neto",
+      "El Submarino que Pasa sin Registro",
+      "El Chaleco que Solo Cuenta el Trabajo que se Paga",
+      "El Ancla que Cuenta Dos Veces lo Usado",
+      "El Montacargas que Suma el Insumo y el Producto",
+      "La Boya que No Sabe Dónde Termina el País",
+    ],
+    andares: ["vuela", "guardia", "veloz", "patrulla", "guardia", "patrulla", "salta"],
     jefe: "pulpo",
-    nombreJefe: "El Pulpo del Censo",
+    nombreJefe: "El Pulpo que Cuenta lo Viejo como Nuevo",
 
     fondo(ctx, cam, t) {
       // mar al fondo

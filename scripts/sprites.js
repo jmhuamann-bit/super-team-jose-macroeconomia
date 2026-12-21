@@ -4182,6 +4182,78 @@ const P_REYSATURNO = { k: "#1a1420", y: "#f2c84a", c: "#5ae0f0", o: "#e8b86a", w
 
 
 /* ---------------------------------------------------------------
+   LOS QUE LE FALTABAN AL CALLAO (14 × 12)
+   El Callao tenía tres bichos para siete preguntas, así que tres errores
+   distintos compartían cara. Estos cuatro cierran la cuenta. El submarino
+   y el chaleco vienen del Callao de Eco 1, que usa este mismísimo puerto:
+   el fondo es idéntico byte a byte en los dos repos, así que sus colores
+   ya estaban peleados contra él.
+   --------------------------------------------------------------- */
+const BOYA = [    // la boya: marca dónde termina el territorio que el PBI cuenta (14 × 12)
+  ".....kllk.....",
+  ".....kmmk.....",
+  "....kvvvvk....",
+  "....kbbbbk....",
+  "....kbbbbk....",
+  "...kbbbbbbk...",
+  "..kbbbbbbbbk..",
+  "..kvvvvvvvvk..",
+  "..kvvvvvvvvk..",
+  "...kbbbbbbk...",
+  "....kbbbbk....",
+  ".....kkkk.....",
+];
+const P_BOYA = { k: "#0b2a1a", b: "#2fc96e", v: "#0e4a2b", m: "#14472e", l: "#ffd84a" };
+
+const MONTACARGAS = [    // el montacargas: levanta la misma carga dos veces y la suma dos veces (14 × 12)
+  "........kk....",
+  ".......kdbk...",
+  "..kkkkkkdbk...",
+  ".kbbbbbkdbk...",
+  ".kbgggbkdbk...",
+  ".kbgggbkdbk...",
+  "kbbbbbbbdbk...",
+  "kbbbbbbbdbkkk.",
+  "kbbbbbbbdbdddk",
+  "kbbbbbbbdbdddk",
+  "ktttktttkkkkk.",
+  ".kkk.kkk......",
+];
+const P_MONTACARGAS = { k: "#0a2224", b: "#28bdbd", d: "#123a3d", g: "#bcd9ea", t: "#15181d" };
+
+const SUBMARINO = [    // el submarino (el Abtao): suma los empates en vez de tomar una sola alternativa (14 × 12)
+  ".......kkk....",
+  "......kyyyk...",
+  ".....kkykk....",
+  "....kyyyyyk...",
+  "....kykykyk...",
+  "....kyyyyyk...",
+  "kkkkhyyyyyhkk.",
+  "yyhhhhhhhhhhhk",
+  "yyhwwhhhhhhwhk",
+  "yydddddddddddk",
+  "kkkkdddddddkk.",
+  "....kkkkkkk...",
+];
+const P_SUBMARINO = { k: "#14161c", h: "#2e333c", d: "#1c2026", y: "#d8e04a", w: "#9fd8e8" };
+
+const CHALECO = [    // el chaleco: cree que ganar plata y decidir bien son lo mismo (14 × 12)
+  ".koook..koook.",
+  ".koook..koook.",
+  "kooook..kooook",
+  "koooookkoooook",
+  "kooooooooooook",
+  "kookooooookook",
+  "kooooooooooook",
+  "kssssssssssssk",
+  "kooooooooooook",
+  "koooooppoooook",
+  "kppppppppppppk",
+  ".kkkkkkkkkkkk.",
+];
+const P_CHALECO = { k: "#20240e", o: "#b4d62e", p: "#7a9418", s: "#3c4a20" };
+
+/* ---------------------------------------------------------------
    REGISTRO Y COCINADO
    --------------------------------------------------------------- */
 const DEFINICIONES = {
@@ -4193,6 +4265,10 @@ const DEFINICIONES = {
   ancla:        [ANCLA, P_ANCLA],
   contenedor:   [CONTENEDOR, P_CONTE],
   pulpo:        [PULPO, P_PULPO],
+  boya:         [BOYA, P_BOYA],
+  montacargas:  [MONTACARGAS, P_MONTACARGAS],
+  submarino:    [SUBMARINO, P_SUBMARINO],
+  chaleco:      [CHALECO, P_CHALECO],
   paloma:       [PALOMA, P_PALOMA],
   cometa:       [COMETA, P_COMETA],
   cono:         [CONO, P_CONO],

@@ -157,9 +157,14 @@ export function animarPortada(lienzo) {
    ============================================================== */
 const FICHAS = [
   { sprite: "jose_quieto", nombre: "José", texto: "Tú. Corre, salta y responde." },
-  { sprite: "gaviota", nombre: "Gaviota Contrabandista", texto: "Quiere meter su mercadería informal al PBI." },
-  { sprite: "contenedor", nombre: "Contenedor Colado", texto: "Producción del año pasado que insiste en contarse hoy." },
-  { sprite: "pulpo", nombre: "El Pulpo del Censo", texto: "Jefe del puerto: quiere contar hasta lo que no se registra." },
+  { sprite: "gaviota", nombre: "La Gaviota que Cuenta Todo lo que Ve", texto: "Cree que el PBI suma todo lo que se vende. El PBI mide producción, y solo la final." },
+  { sprite: "contenedor", nombre: "El Contenedor que Confunde el Peso Bruto con el Neto", texto: "Lleva los dos pesos estampados en el costado y usa el que no es. Bruto = neto + depreciación." },
+  { sprite: "submarino", nombre: "El Submarino que Pasa sin Registro", texto: "Entra por debajo y sin boleta. Lo informal existe, pero no se puede contabilizar." },
+  { sprite: "chaleco", nombre: "El Chaleco que Solo Cuenta el Trabajo que se Paga", texto: "El mismo trabajo suma cuando pasa por el mercado y no suma cuando se hace gratis en casa." },
+  { sprite: "ancla", nombre: "El Ancla que Cuenta Dos Veces lo Usado", texto: "Sube del fondo algo que ya se contó en su primera venta y pretende volver a sumarlo." },
+  { sprite: "montacargas", nombre: "El Montacargas que Suma el Insumo y el Producto", texto: "Levanta la papa y después la papita, y las cuenta las dos. Es la doble contabilidad." },
+  { sprite: "boya", nombre: "La Boya que No Sabe Dónde Termina el País", texto: "El PBI va por territorio, no por nacionalidad: lo producido pasando la boya no es PBI peruano." },
+  { sprite: "pulpo", nombre: "El Pulpo que Cuenta lo Viejo como Nuevo", texto: "Jefe del puerto: mete al PBI de este año lo que se produjo en otro." },
   { sprite: "paloma", nombre: "Paloma Repetida", texto: "Suma dos veces la misma cuenta del cuadro." },
   { sprite: "combi", nombre: "La Combi Doble Cuenta", texto: "Jefa del malecón: cobra dos veces el mismo pasaje." },
   { sprite: "cuy", nombre: "Cuy Nacional", texto: "Se fue del país y cree que ya no cuenta en ningún lado." },
