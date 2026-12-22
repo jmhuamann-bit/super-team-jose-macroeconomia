@@ -7,7 +7,7 @@
     {
       "id": "m1-q1",
       "nivel": "reconocimiento",
-      "enunciado": "APRENDIZAJE 02. La definición hay que saberla de memoria, palabra por palabra.\n\n¿Qué mide el PBI?",
+      "enunciado": "¿Qué mide el PBI? Esta va palabra por palabra.",
       "opciones": [
         "Todo lo que se vende dentro de un país durante el año, sin importar cuándo se produjo",
         "Lo que producen los nacionales de un país, estén dentro o fuera de él, descontada la depreciación",
@@ -15,12 +15,12 @@
         "El total del dinero que circula por la economía de un país a lo largo de todo un año calendario"
       ],
       "correcta": 2,
-      "explicacion": "Las cuatro palabras que te salvan en el examen: FINALES (nada de insumos), al INTERIOR (territorio, no nacionalidad), en un PERIODO (solo el año analizado) y en valor BRUTO. La segunda opción describe al PNB, que recién ves en la Clase 03."
+      "explicacion": "Las cuatro palabras que te salvan: FINALES (nada de insumos), al INTERIOR (territorio, no nacionalidad), en un PERIODO (solo el año analizado) y en valor BRUTO. La segunda opción es el PNB, que ves en la Clase 03."
     },
     {
       "id": "m1-q2",
       "nivel": "reconocimiento",
-      "enunciado": "APRENDIZAJE 01. El valor bruto de un automóvil era de 100 000 soles cuando se compró en 2015.\n\nOcho años después su valor neto es de 70 000 soles. ¿Cuánto se ha depreciado?",
+      "enunciado": "Un auto costó 100 000 soles nuevo. Hoy su valor neto es 70 000.\n\n¿Cuánto se depreció?",
       "opciones": [
         "170 000",
         "100 000",
@@ -28,12 +28,12 @@
         "70 000"
       ],
       "correcta": 2,
-      "explicacion": "Depreciación = bruto − neto = 100 000 − 70 000 = 30 000. La regla sirve en las dos direcciones: si te dan la inversión NETA de 80 millones y una depreciación de 15, la inversión BRUTA es 95 — y esa es la que entra a la fórmula, porque la B del PBI es de BRUTO."
+      "explicacion": "Depreciación = bruto − neto. La regla funciona en las dos direcciones: si el cuadro te da la inversión NETA, súmale la depreciación para tener la BRUTA, que es la que entra a la fórmula. La B del PBI es de BRUTO."
     },
     {
       "id": "m1-q3",
       "nivel": "comprension",
-      "enunciado": "FACTOR 1 · Informalidad e ilegalidad. Hay un fuerte contrabando en la frontera de Perú y Chile valorizado en 5 millones de soles.\n\n¿Entra al PBI peruano?",
+      "enunciado": "Hay contrabando en la frontera con Chile por 5 millones de soles.\n\n¿Entra al PBI peruano?",
       "opciones": [
         "No: al ser informal no existe registro de compra y venta, así que no se puede medir",
         "Sí: la mercadería cruzó la frontera y se movió dentro del territorio nacional peruano",
@@ -41,12 +41,12 @@
         "Sí, pero solo la parte que después se revende en el mercado formal peruano"
       ],
       "correcta": 0,
-      "explicacion": "Ojo con la trampa de la tercera opción: no es que el contrabando reste, es que NO SE CONTABILIZA. Existir, existe; medirse, no se puede, porque no hay boleta ni factura que lo registre."
+      "explicacion": "Ojo con la tercera: no es que el contrabando reste, es que NO SE CONTABILIZA. Existir existe; medirse no se puede, porque no hay boleta que lo registre. Es el primero de los seis factores."
     },
     {
       "id": "m1-q4",
       "nivel": "comprension",
-      "enunciado": "FACTOR 2 · Autoconsumo. Pamela Chuchu trabaja y su esposo se queda en casa al cuidado del hogar sin cobrar nada.\n\nLuego lo bota y contrata a un ama de casa FORMAL con sueldo. ¿Qué pasa con el PBI?",
+      "enunciado": "El esposo de Pamela cuidaba la casa sin cobrar. Ella lo bota y contrata a un ama de casa formal con sueldo.\n\n¿Qué pasa con el PBI?",
       "opciones": [
         "Sube: el mismo trabajo antes era autoconsumo sin precio de mercado y ahora es un servicio pagado",
         "No se mueve: es exactamente el mismo trabajo y las mismas horas, solo cambió la persona que lo hace",
@@ -54,12 +54,12 @@
         "Sube solo si Pamela declara ese gasto ante la SUNAT; si no lo declara, el PBI se queda igual"
       ],
       "correcta": 0,
-      "explicacion": "La paradoja más famosa del PBI: el trabajo de la casa no tiene un precio definido en el mercado, así que no se contabiliza. El mismo trabajo suma cuando pasa por el mercado y no suma cuando se hace gratis en casa."
+      "explicacion": "La paradoja más famosa del PBI: el trabajo de la casa no tiene precio de mercado, así que no se cuenta. El mismo trabajo suma cuando pasa por el mercado y no suma cuando se hace gratis. Factor 2: autoconsumo."
     },
     {
       "id": "m1-q5",
       "nivel": "comprension",
-      "enunciado": "FACTOR 3 · Reventa de usados. Sagasti le vende a un amigo su licuadora usada en 50 soles, porque con su familia en casa ya no prepara sus desayunos.\n\n¿Entra al PBI de este año?",
+      "enunciado": "Sagasti le vende a un amigo su licuadora usada en 50 soles.\n\n¿Entra al PBI de este año?",
       "opciones": [
         "Sí: hubo una transacción registrada entre dos personas por un valor de 50 soles",
         "Sí: entran los 50 soles, que es el valor que el mercado le pone hoy al aparato",
@@ -67,12 +67,12 @@
         "No: es reventa de un usado, ya se contabilizó el año de su primera venta"
       ],
       "correcta": 3,
-      "explicacion": "La licuadora ya sumó al PBI el año en que se fabricó y se vendió nueva. Volver a contarla sería contar dos veces el mismo bien. Lo mismo pasa con el celular que el choro Feliponcio revende a 900 soles."
+      "explicacion": "La licuadora ya sumó el año en que se fabricó y se vendió nueva; contarla otra vez sería contar dos veces el mismo bien. Factor 3: reventa de usados. Igual que el celular que revende el choro Feliponcio."
     },
     {
       "id": "m1-q6",
       "nivel": "comprension",
-      "enunciado": "FACTOR 5 · Productos intermedios. 10 toneladas de papa salen del campo hacia la fábrica que produce las papitas Lays.\n\n¿Se cuenta esa papa en el PBI, además del valor de las papitas?",
+      "enunciado": "10 toneladas de papa salen del campo a la fábrica de papitas Lays.\n\n¿Se cuenta esa papa, además del valor de las papitas?",
       "opciones": [
         "No: la papa es un insumo intermedio y su valor ya está dentro del precio de las papitas",
         "Sí: la papa se produjo dentro del país y tiene un valor propio en el mercado agrícola",
@@ -80,12 +80,12 @@
         "No: la papa es materia prima, y la materia prima nunca entra al PBI de ningún país"
       ],
       "correcta": 0,
-      "explicacion": "Es el error de la DOBLE CONTABILIDAD: si cuentas la papa y además la papita, sumas dos veces la misma papa. Cuidado con la última opción: si esas mismas 10 toneladas se exportaran, sí entrarían, porque al salir del territorio ya son un bien final para el Perú."
+      "explicacion": "Es el error de la DOBLE CONTABILIDAD: contar la papa y además la papita es sumar dos veces la misma papa. Factor 5. Cuidado con la última: si esas papas se exportaran sí entrarían, porque al salir del territorio ya son un bien final."
     },
     {
       "id": "m1-q7",
       "nivel": "comprension",
-      "enunciado": "FACTOR 6 · Producción fuera del país. Alpacas Shock es una empresa PERUANA cuya única sede está en Dubái. Allá produjo y vendió 5 millones de soles.\n\n¿Entra al PBI peruano?",
+      "enunciado": "Alpacas Shock es peruana, pero su única sede está en Dubái. Allá produjo y vendió 5 millones.\n\n¿Entra al PBI peruano?",
       "opciones": [
         "Sí: la empresa es peruana, así que su producción forma parte de la producción nacional",
         "Sí: entra la mitad, porque la empresa es peruana pero su planta está afuera",
@@ -93,12 +93,12 @@
         "No: el PBI va por territorio y eso se produjo afuera, así que suma al PBI de Dubái"
       ],
       "correcta": 3,
-      "explicacion": "El PBI no pregunta de dónde eres, pregunta DÓNDE PRODUJISTE. Guárdate este caso: en la Clase 03 verás que esos 5 millones sí entran al PNB peruano, que es el que va por nacionalidad."
+      "explicacion": "El PBI no pregunta de dónde eres, pregunta DÓNDE PRODUJISTE. Factor 6. Guárdate el caso: en la Clase 03 verás que esos 5 millones sí entran al PNB peruano, que es el que va por nacionalidad."
     },
     {
       "id": "m1-q8",
       "nivel": "aplicacion",
-      "enunciado": "FACTOR 4 · Producción de años anteriores. Un inmueble se terminó de construir el 31 de diciembre de 2021 y se vendió el 1 de enero de 2022.\n\n¿Entra al PBI de 2022?",
+      "enunciado": "Un inmueble se terminó de construir el 31 de diciembre de 2021 y se vendió el 1 de enero de 2022.\n\n¿Entra al PBI de 2022?",
       "opciones": [
         "Sí: la operación de venta quedó registrada en 2022, que es el año que se analiza",
         "No: se produjo en 2021 y ahí ya se contó; un solo día cambia de año el registro",
@@ -106,33 +106,33 @@
         "No: los inmuebles no entran al PBI, entran recién cuando se empiezan a alquilar"
       ],
       "correcta": 1,
-      "explicacion": "El PBI mide PRODUCCIÓN, no ventas. Por un día el inmueble ya estaba contado en 2021. Igualito que la casa construida en 2020 y vendida en 2023, o las viviendas vendidas el 2022 que se construyeron el 2015."
+      "explicacion": "El PBI mide PRODUCCIÓN, no ventas. Por un día el inmueble ya estaba contado en 2021. Factor 4. Igualito que la casa construida en 2020 y vendida en 2023."
     },
     {
       "id": "m1-q9",
       "nivel": "aplicacion",
-      "enunciado": "El Choche compró en 2022 un auto NUEVO hecho en Perú por 150 mil dólares. Se arrepintió y ese mismo año se lo remató a Portocarrero en 120 mil.\n\n¿Cuánto entra al PBI de 2022, en miles de dólares?",
+      "enunciado": "El Choche compró en 2022 un auto nuevo hecho en Perú por 150 mil. Ese mismo año se lo remató a Portocarrero en 120 mil.\n\n¿Qué entra al PBI de 2022?",
       "opciones": [
-        "270",
-        "150",
-        "120",
-        "30"
+        "Las dos ventas: son dos operaciones distintas hechas dentro del mismo año",
+        "Solo la primera: la reventa no suma, aunque sea del mismo año",
+        "Solo la segunda, el precio en el que quedó el auto",
+        "Ninguna de las dos: el auto cambió de dueño y nadie produjo nada nuevo"
       ],
       "correcta": 1,
-      "explicacion": "Solo los 150 mil de la primera venta: eso es producción nueva, hecha en el Perú, en el año analizado. La reventa de 120 mil no suma, y acá no puedes excusarte con «es de otro año», porque fue el mismo 2022: lo que la saca es el FACTOR 3, la reventa de usados."
+      "explicacion": "Lo que suma es la producción nueva: un auto hecho en el Perú ese año. La reventa a Portocarrero ya no, y acá no puedes excusarte con «es de otro año», porque fue el mismo 2022. Lo que la saca es el factor 3."
     },
     {
       "id": "m1-q10",
       "nivel": "aplicacion",
-      "enunciado": "AFIRMACIONES DE EXÁMENES ANTERIORES. ¿Cuántas de estas cinco entran al PBI peruano de 2022?\n\n1. 15 mil chompas de lana producidas el 2022 y enviadas a China ese mismo año\n2. 20 toneladas de litio extraídas el 2009 y vendidas el 2022 al tío Elun Muss\n3. Venta del servicio de cable para ver el mundial por TVPERÚ durante el 2022\n4. Compra de tela para la elaboración de camisetas, durante el 2022\n5. El celular que le robaron a un UPapi y que Feliponcio revende en 900 soles",
+      "enunciado": "AFIRMACIONES DE EXAMEN.\n\n¿Cuál de estas SÍ entra al PBI peruano de 2022?",
       "opciones": [
-        "1",
-        "2",
-        "3",
-        "4"
+        "20 toneladas de litio extraídas el 2009 y recién vendidas el 2022",
+        "15 mil chompas producidas el 2022 y enviadas a China ese mismo año",
+        "La tela que se compra para elaborar esas mismas camisetas de lana",
+        "El celular que le robaron a un UPapi y que Feliponcio revende en 900"
       ],
       "correcta": 1,
-      "explicacion": "Entran solo la 1 y la 3. Las chompas se produjeron acá en el año analizado (salen como exportación, pero la producción es peruana) y el cable es un servicio final prestado en el país. Fuera: el litio es del 2009 (factor 4), la tela es un insumo intermedio (factor 5) y el celular robado junta el factor 1 con el factor 3."
+      "explicacion": "Las chompas se produjeron acá en el año analizado: salen como exportación, pero la producción es peruana. Las otras tres caen por el factor 4 (el litio es del 2009), el factor 5 (la tela es insumo) y el factor 3 (la reventa del celular robado)."
     }
   ]
 }
