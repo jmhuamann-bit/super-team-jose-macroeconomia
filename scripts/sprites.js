@@ -4256,6 +4256,70 @@ const P_CHALECO = { k: "#20240e", o: "#b4d62e", p: "#7a9418", s: "#3c4a20" };
 /* ---------------------------------------------------------------
    REGISTRO Y COCINADO
    --------------------------------------------------------------- */
+
+const P_BALANCIN = { k: "#070f2e", b: "#2b4fd8", a: "#9fb4ff", d: "#0a1f6b" };
+const BALANCIN = [    // la balanza comercial: X de un lado, M del otro (14 × 12)
+  "..............",
+  "..............",
+  ".kk...........",
+  "kaakkk........",
+  "kbbbbbkkk.....",
+  "kbbbbbbbbkkkk.",
+  ".kkkkbbbbbbbbk",
+  ".....kddbbbbbk",
+  ".....kddkkkaak",
+  ".....kddk..kk.",
+  "....kddddk....",
+  "....kddddk....",
+];
+
+const P_SOBRE = { k: "#2e0a28", b: "#d925c4", a: "#ffb8f2", d: "#4d0f42" };
+const SOBRE = [    // el bono: mueve plata, no producción (14 × 12)
+  "..............",
+  "..kkkkkkkkkk..",
+  ".kaaaaaaaaaak.",
+  ".kbaaaaaaaabk.",
+  ".kbbaaaaaabbk.",
+  ".kbbbaaaabbbk.",
+  ".kbbbbbbbbbbk.",
+  ".kbbbbbbbbbbk.",
+  ".kbbddaaddbbk.",
+  ".kbbddaaddbbk.",
+  ".kbbbbbbbbbbk.",
+  "..kkkkkkkkkk..",
+];
+
+const P_PLANILLA = { k: "#042a28", b: "#17d1c0", d: "#07554f", v: "#5ce8d6" };
+const PLANILLA = [    // los sueldos privados, que no se suman aparte (14 × 12)
+  "..kkkddddkkk..",
+  ".kbbbddddbbbk.",
+  ".kbbbbbbbbbbk.",
+  ".kbdbbbbbbbbk.",
+  ".kbdvvvvvvbbk.",
+  ".kbdbbbbbbbbk.",
+  ".kbdvvvvvvbbk.",
+  ".kbdbbbbbbbbk.",
+  ".kbdvvvvbbbbk.",
+  ".kbdbbbbbbbbk.",
+  ".kbbbbbbbbbbk.",
+  ".kbbbbbbbbbbk.",
+];
+
+const P_CAMARA = { k: "#1b0b2e", b: "#8c25f4", l: "#c9a0ff", p: "#f2e9ff" };
+const CAMARA = [    // el turista extranjero, que para el Perú es exportación (14 × 12)
+  "....kkkkk.....",
+  "...kbbbbbkkkk.",
+  "..kkbbbbbkpppk",
+  ".kbbbbbbbbpppk",
+  "kbbbbllllbbbbk",
+  "kbbblkkkklbbbk",
+  "kbbblkllklbbbk",
+  "kbbblkkkklbbbk",
+  "kbbblkkkklbbbk",
+  "kbbbbllllbbbbk",
+  "kbbbbbbbbbbbbk",
+  ".kbbbbbbbbbbk.",
+];
 const DEFINICIONES = {
   jose_quieto:  [JOSE_QUIETO, P_JOSE],
   jose_paso_a:  [JOSE_PASO_A, P_JOSE],
@@ -4272,6 +4336,10 @@ const DEFINICIONES = {
   paloma:       [PALOMA, P_PALOMA],
   cometa:       [COMETA, P_COMETA],
   cono:         [CONO, P_CONO],
+  balancin:     [BALANCIN, P_BALANCIN],
+  sobre:        [SOBRE, P_SOBRE],
+  planilla:     [PLANILLA, P_PLANILLA],
+  camara:       [CAMARA, P_CAMARA],
   combi:        [COMBI, P_COMBI],
   moneda_a:     [MONEDA_A, P_OBJ],
   moneda_b:     [MONEDA_B, P_OBJ],
