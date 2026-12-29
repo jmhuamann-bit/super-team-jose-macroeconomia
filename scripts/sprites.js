@@ -4320,6 +4320,70 @@ const CAMARA = [    // el turista extranjero, que para el Perú es exportación 
   "kbbbbbbbbbbbbk",
   ".kbbbbbbbbbbk.",
 ];
+
+const P_PASAPORTE = { k: "#070f2e", b: "#2b4fd8", a: "#6f8aff", d: "#0a1f6b" };
+const PASAPORTE = [    // el PNF: quién cruza la frontera y para qué lado (14 × 12)
+  ".kbbbbbbbbbbk.",
+  ".kbddddddddddk",
+  ".kbddaaaaddddk",
+  ".kbddaaaaddddk",
+  ".kbddaaaaddddk",
+  ".kbddaaaaddddk",
+  ".kbddddddddddk",
+  ".kbdaaaaaadddk",
+  ".kbddddddddddk",
+  ".kbdaaaaaadddk",
+  ".kbddddddddddk",
+  ".kbbbbbbbbbbk.",
+];
+
+const P_SOMBRILLA = { k: "#2e0a28", b: "#d925c4", a: "#ffb8f2", d: "#4d0f42" };
+const SOMBRILLA = [    // al PNB le da igual lo que les pase a los extranjeros (14 × 12)
+  "...kkbbbbkk...",
+  ".kkbbbbbbbbkk.",
+  "kbbbaabbaabbbk",
+  "kbbbaabbaabbbk",
+  "kbbbaabbaabbbk",
+  "kddddddddddddk",
+  ".kkkkkddkkkkk.",
+  ".....kddk.....",
+  ".....kddk.....",
+  ".....kddk.....",
+  ".....kddk.....",
+  ".....kddk.....",
+];
+
+const P_ESCOBA = { k: "#042a28", b: "#17d1c0", a: "#5ce8d6", d: "#07554f" };
+const ESCOBA = [    // el «− M» no baja el PBI, lo limpia (14 × 12)
+  ".....kddk.....",
+  ".....kddk.....",
+  ".....kddk.....",
+  ".....kddk.....",
+  ".....kddk.....",
+  "....kkddkk....",
+  "...kbbbbbbk...",
+  "..kkbbbbbbkk..",
+  ".kbbbbbbbbbbk.",
+  ".kbbbbbbbbbbk.",
+  ".kbbbbbbbbbbk.",
+  "..kaakaakaak..",
+];
+
+const P_CHANCHITO = { k: "#1b0b2e", b: "#8c25f4", a: "#c9a0ff", d: "#4a0e8f" };
+const CHANCHITO = [    // el final de la escalera: lo que queda en el bolsillo (14 × 12)
+  "......kkk.....",
+  "...kkkaaakk...",
+  "..kbbkaaabbk..",
+  ".kbbbbbbbbbbk.",
+  "kkbbbbbbbbbbk.",
+  "ddbbkkbbbbbbk.",
+  "ddbbkkbbbbbbk.",
+  "kbbbbbbbbbbbk.",
+  ".kbbbbbbbbbbk.",
+  ".kbbbbbbbbbbk.",
+  "..kddkkkkddk..",
+  "..kddk..kddk..",
+];
 const DEFINICIONES = {
   jose_quieto:  [JOSE_QUIETO, P_JOSE],
   jose_paso_a:  [JOSE_PASO_A, P_JOSE],
@@ -4336,6 +4400,10 @@ const DEFINICIONES = {
   paloma:       [PALOMA, P_PALOMA],
   cometa:       [COMETA, P_COMETA],
   cono:         [CONO, P_CONO],
+  pasaporte:    [PASAPORTE, P_PASAPORTE],
+  sombrilla:    [SOMBRILLA, P_SOMBRILLA],
+  escoba:       [ESCOBA, P_ESCOBA],
+  chanchito:    [CHANCHITO, P_CHANCHITO],
   balancin:     [BALANCIN, P_BALANCIN],
   sobre:        [SOBRE, P_SOBRE],
   planilla:     [PLANILLA, P_PLANILLA],
