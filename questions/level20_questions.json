@@ -10,7 +10,7 @@
       "enunciado": "Pregunta de examen: «En el Perú el Banco Central tiene como objetivo mantener la estabilidad del tipo de cambio».\n\n¿Verdadero o falso?",
       "opciones": [
         "Verdadero: por eso interviene comprando y vendiendo dólares",
-        "FALSO: su finalidad principal es preservar la estabilidad de los PRECIOS, o sea la estabilidad monetaria",
+        "Falso: su finalidad principal es preservar la estabilidad de los precios, o sea la estabilidad monetaria",
         "Verdadero, porque el tipo de cambio es un precio como cualquier otro",
         "Depende del año: algunos años persigue precios y otros el tipo de cambio"
       ],
@@ -22,7 +22,7 @@
       "nivel": "comprension",
       "enunciado": "La economía se está SOBRECALENTANDO.\n\n¿Qué le pasa a la inflación y qué debería hacer el BCR?",
       "opciones": [
-        "Hay MÁS inflación, así que el BCR debe ESTERILIZAR: recoger soles del mercado",
+        "Hay más inflación, así que el BCR debe esterilizar: recoger soles del mercado",
         "Hay más inflación, así que el BCR debe inyectar más soles",
         "Hay menos inflación, así que el BCR debe esterilizar",
         "La inflación no se mueve: el sobrecalentamiento solo afecta al empleo"
@@ -35,9 +35,9 @@
       "nivel": "comprension",
       "enunciado": "El BCR quiere EXPANDIR la oferta monetaria. El primer paso es siempre el anuncio.\n\n¿Qué tiene que anunciar sobre la tasa de interés de referencia?",
       "opciones": [
-        "Que la ELEVARÁ, porque una tasa más alta atrae más dinero al sistema",
+        "Que la elevará, porque una tasa más alta atrae más dinero al sistema",
         "No anuncia nada: aplica la herramienta directo",
-        "Que la DISMINUIRÁ, porque bajar la tasa de referencia es la señal de que viene una inyección",
+        "Que la disminuirá, porque bajar la tasa de referencia es la señal de que viene una inyección",
         "Que la mantendrá igual, y expande por el lado del encaje"
       ],
       "correcta": 2,
@@ -51,7 +51,7 @@
         "Las dos inyectan, solo cambia el plazo",
         "La OMA venta inyecta y la OMA compra esteriliza",
         "Las dos esterilizan, porque las dos mueven bonos",
-        "La OMA VENTA esteriliza, porque el BCR recoge soles a cambio de certificados; y la OMA COMPRA inyecta, porque suelta soles a cambio de bonos"
+        "La OMA venta esteriliza, porque el BCR recoge soles a cambio de certificados; y la OMA compra inyecta, porque suelta soles a cambio de bonos"
       ],
       "correcta": 3,
       "explicacion": "Se sigue la plata, no el papel. Si el BCR vende un certificado, el soles entra al BCR y sale del mercado. Si compra un bono, el soles sale del BCR y entra al mercado."
@@ -61,7 +61,7 @@
       "nivel": "comprension",
       "enunciado": "El tercer caso de las OMA es la operación REPO, o sea una recompra.\n\n¿Qué efecto tiene sobre la oferta monetaria?",
       "opciones": [
-        "INYECTA, pero solo MOMENTÁNEAMENTE, porque el banco tiene que devolver el dinero al vencimiento",
+        "Inyecta, pero solo momentáneamente, porque el banco tiene que devolver el dinero al vencimiento",
         "Esteriliza de forma permanente",
         "Inyecta de forma permanente, igual que la OMA compra",
         "No tiene ningún efecto sobre la oferta monetaria"
@@ -76,7 +76,7 @@
       "opciones": [
         "Las dos esterilizan, porque las dos son operaciones con certificados",
         "El vencimiento esteriliza y la convocatoria inyecta",
-        "El VENCIMIENTO inyecta, porque al vencer el BCR devuelve el dinero; y la CONVOCATORIA todavía no mueve nada, porque recién anuncia la subasta",
+        "El vencimiento inyecta, porque al vencer el BCR devuelve el dinero; y la convocatoria todavía no mueve nada, porque recién anuncia la subasta",
         "Las dos inyectan, cada una por su lado"
       ],
       "correcta": 2,
@@ -88,7 +88,7 @@
       "enunciado": "En un mismo día el BCR reporta: I. vencimiento de CD BCRP por 200 millones. II. resultado de subasta de CD a una semana por 800 millones. III. convocatoria a subasta de CD por 500 millones. IV. resultado de subasta REPO por 150 millones.\n\n¿Cuál es el efecto NETO?",
       "opciones": [
         "Inyección neta de 450 millones",
-        "ESTERILIZACIÓN neta de 450 millones: +200 inyecta, −800 esteriliza, la convocatoria no cuenta y +150 inyecta",
+        "Esterilización neta de 450 millones: +200 inyecta, −800 esteriliza, la convocatoria no cuenta y +150 inyecta",
         "Esterilización neta de 950 millones, sumando los 500 de la convocatoria",
         "Neutro: las inyecciones y las esterilizaciones se cancelan exactamente"
       ],
@@ -103,7 +103,7 @@
         "Si la tasa sube se inyecta, y el overnight también inyecta",
         "Si la tasa sube se inyecta, y el overnight esteriliza",
         "Si la tasa sube no pasa nada con la base, porque la ventanilla mueve el multiplicador",
-        "Si la tasa SUBE se ESTERILIZA, porque pedirle prestado al BCR sale caro y los bancos piden menos; y los depósitos overnight son una herramienta especial de ESTERILIZACIÓN"
+        "Si la tasa sube se esteriliza, porque pedirle prestado al BCR sale caro y los bancos piden menos; y los depósitos overnight son una herramienta especial de esterilización"
       ],
       "correcta": 3,
       "explicacion": "La ventanilla mueve la base monetaria. Con una tasa de descuento alta el banco se aguanta y no pide, así que entran menos soles. Y en el overnight el banco le deja la plata guardada al BCR."
@@ -113,7 +113,7 @@
       "nivel": "comprension",
       "enunciado": "Tercera herramienta: los requerimientos de ENCAJE. Las dos anteriores movían la base monetaria.\n\n¿Qué mueve el encaje?",
       "opciones": [
-        "El MULTIPLICADOR BANCARIO: si sube el encaje los bancos prestan menos, el multiplicador cae y la oferta monetaria baja",
+        "El multiplicador bancario: si sube el encaje los bancos prestan menos, el multiplicador cae y la oferta monetaria baja",
         "También la base monetaria, igual que las dos anteriores",
         "El tipo de cambio, porque el encaje se aplica a los depósitos en dólares",
         "Nada: el encaje es un requisito contable sin efecto sobre la oferta"
@@ -127,7 +127,7 @@
       "enunciado": "Quinta herramienta: las operaciones cambiarias.\n\n¿Cuál es su objetivo inicial y qué pasa con la oferta monetaria?",
       "opciones": [
         "Su objetivo inicial es bajar la inflación, y no tiene ningún efecto sobre el tipo de cambio",
-        "Su objetivo inicial es controlar la VOLATILIDAD DEL TIPO DE CAMBIO, pero como efecto secundario mueve la BASE MONETARIA, y ese efecto el BCR después lo corrige",
+        "Su objetivo inicial es controlar la volatilidad del tipo de cambio, pero como efecto secundario mueve la base monetaria, y ese efecto el BCR después lo corrige",
         "Su objetivo inicial es mover la base monetaria y su efecto secundario es el tipo de cambio",
         "No tiene efectos secundarios: comprar y vender dólares no toca los soles en circulación"
       ],
@@ -141,7 +141,7 @@
       "opciones": [
         "No compra dólares, para no tocar la base monetaria",
         "Compra dólares y baja el encaje, para reforzar el efecto",
-        "COMPRA los dólares, lo que suelta soles e infla la base; y después ESTERILIZA esa misma cantidad, típicamente colocando CD BCRP",
+        "Compra los dólares, lo que suelta soles e infla la base; y después esteriliza esa misma cantidad, típicamente colocando CD BCRP",
         "Compra dólares y sube la tasa de descuento, porque eso inyecta"
       ],
       "correcta": 2,
@@ -152,7 +152,7 @@
       "nivel": "comprension",
       "enunciado": "Un amigo dice que el BCR tiene control sobre la preferencia por circulante de las personas.\n\n¿Tiene razón?",
       "opciones": [
-        "NO: ese es justamente uno de los dos problemas para controlar la oferta de dinero. El BCR no decide cuántos depósitos tienen las familias ni cuánto deciden prestar los bancos",
+        "No: ese es justamente uno de los dos problemas para controlar la oferta de dinero. El BCR no decide cuántos depósitos tienen las familias ni cuánto deciden prestar los bancos",
         "Sí, porque moviendo la tasa de interés decide cuánto deposita la gente",
         "Sí, porque el encaje le fija a la gente cuánto efectivo puede tener",
         "Solo en épocas de corrida bancaria"
@@ -166,7 +166,7 @@
       "enunciado": "JEFE 1/3. En un día el BCR ejecuta, todo en soles: 10:00 resultado de subasta REPO a una semana, 300 000. 11:00 resultado de subasta de CDBCRP a un mes, 1 000 000. 14:00 compra de dólares, 500 000. 15:00 vencimiento de depósitos del sistema financiero, 100 000.\n\n¿Qué pasó en neto?",
       "opciones": [
         "Inyección neta de 100 000: la oferta monetaria sube y la tasa nominal baja",
-        "ESTERILIZACIÓN neta de 100 000: la oferta monetaria DISMINUYE y la tasa de interés nominal SUBE",
+        "Esterilización neta de 100 000: la oferta monetaria disminuye y la tasa de interés nominal sube",
         "Inyección neta de 1 900 000, porque las tres inyecciones superan a la esterilización",
         "Neutro: las operaciones se cancelan y la tasa no se mueve"
       ],
@@ -180,7 +180,7 @@
       "opciones": [
         "En las tres sube, porque en las tres se mueve más dinero",
         "En las tres baja, porque en las tres la gente desconfía del banco",
-        "En (I) y (II) BAJA, porque sube la preferencia por circulante; y en (III) SUBE, porque el dinero se queda en el banco y la preferencia por circulante cae",
+        "En (I) y (II) baja, porque sube la preferencia por circulante; y en (III) sube, porque el dinero se queda en el banco y la preferencia por circulante cae",
         "El multiplicador no se mueve en ninguna: solo lo cambia el encaje"
       ],
       "correcta": 2,
@@ -194,7 +194,7 @@
         "La tasa de descuento, bajándola",
         "Las operaciones cambiarias, vendiendo dólares",
         "El encaje, bajándolo de 0,10 a 0,05",
-        "El ENCAJE, SUBIÉNDOLO de 0,10 a 0,175, que es lo que deja (0,10 + 1)/(0,10 + 0,175) otra vez en 4"
+        "El encaje, subiéndolo de 0,10 a 0,175, que es lo que deja (0,10 + 1)/(0,10 + 0,175) otra vez en 4"
       ],
       "correcta": 3,
       "explicacion": "Al caer «c» el multiplicador tendería a subir, así que hay que frenarlo por el otro lado. El encaje es justamente la herramienta con la que el BCR compensa lo que no controla."

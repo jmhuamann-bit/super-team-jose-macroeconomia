@@ -11,7 +11,7 @@
       "opciones": [
         "Los clásicos dicen que es para comprar activos y los keynesianos que es para comprar cosas",
         "Los dos dicen exactamente lo mismo, solo cambia el nombre del enfoque",
-        "Los CLÁSICOS dicen que solo sirve como medio de cambio para comprar cosas; los KEYNESIANOS agregan que también sirve para comprar activos como acciones, bonos o divisas",
+        "Los clásicos dicen que solo sirve como medio de cambio para comprar cosas; los keynesianos agregan que también sirve para comprar activos como acciones, bonos o divisas",
         "Los clásicos dicen que la gente no demanda dinero, solo lo recibe"
       ],
       "correcta": 2,
@@ -22,7 +22,7 @@
       "nivel": "comprension",
       "enunciado": "La teoría cuantitativa del dinero se resume en M·V = P·Q, que se memoriza como «Me Voy = Por Quince».\n\n¿Qué es lo que afirma esa igualdad?",
       "opciones": [
-        "Que el dinero circulando en la economía debe ser igual al PBI NOMINAL",
+        "Que el dinero circulando en la economía debe ser igual al PBI nominal",
         "Que la masa monetaria debe ser igual al PBI real",
         "Que la velocidad de circulación siempre es igual al nivel de precios",
         "Que la inflación siempre es igual al crecimiento del producto"
@@ -76,7 +76,7 @@
       "opciones": [
         "Inversa: si la tasa sube, la velocidad baja",
         "Ninguna: la velocidad solo depende de la tecnología de pagos",
-        "DIRECTA: si la tasa sube, la velocidad también sube, y por eso la ecuación queda %ΔM + %Δi = %ΔP + %ΔY",
+        "Directa: si la tasa sube, la velocidad también sube, y por eso la ecuación queda %ΔM + %Δi = %ΔP + %ΔY",
         "Directa, pero solo cuando la inflación es cero"
       ],
       "correcta": 2,
@@ -88,7 +88,7 @@
       "enunciado": "Guardas tu plata en el banco a una tasa de interés nominal de 5% y la inflación del año resulta ser 8%.\n\n¿Cuál es tu tasa de interés real y qué te pasó?",
       "opciones": [
         "3%, y ganaste",
-        "−3%, y PERDISTE: la inflación se comió más de lo que te pagó el banco",
+        "−3%, y perdiste: la inflación se comió más de lo que te pagó el banco",
         "13%, sumando las dos",
         "0%, porque el banco siempre cubre la inflación"
       ],
@@ -128,7 +128,7 @@
       "opciones": [
         "La tasa directa y el PBI inverso",
         "Las dos directas: más tasa y más producto, más dinero se demanda",
-        "La TASA DE INTERÉS NOMINAL con relación INVERSA, y el PBI REAL con relación DIRECTA",
+        "La tasa de interés nominal con relación inversa, y el PBI real con relación directa",
         "Solo el PBI: la tasa de interés no entra en la demanda de dinero"
       ],
       "correcta": 2,
@@ -140,7 +140,7 @@
       "enunciado": "Sube el nivel de precios de la economía.\n\n¿Qué le pasa a la demanda de dinero?",
       "opciones": [
         "Sube tanto la demanda nominal como la real",
-        "Sube la demanda NOMINAL, porque hacen falta más soles para comprar lo mismo; pero la demanda REAL no se mueve",
+        "Sube la demanda nominal, porque hacen falta más soles para comprar lo mismo; pero la demanda real no se mueve",
         "Baja la demanda nominal y sube la real",
         "No pasa nada: el precio solo afecta a la oferta de dinero"
       ],
@@ -152,10 +152,10 @@
       "nivel": "comprension",
       "enunciado": "En el gráfico del mercado de dinero hay que distinguir dos cosas distintas.\n\n¿Qué te mueve A LO LARGO de la curva de demanda y qué la DESPLAZA entera?",
       "opciones": [
-        "A lo largo solo te mueve la TASA DE INTERÉS NOMINAL; todo lo demás (el PBI, el precio, la delincuencia, la inflación esperada) DESPLAZA la curva",
+        "A lo largo solo te mueve la tasa de interés nominal; todo lo demás (el PBI, el precio, la delincuencia, la inflación esperada) desplaza la curva",
         "A lo largo te mueve el PBI, y la tasa de interés desplaza la curva",
         "Todo desplaza la curva: nunca hay movimientos a lo largo",
-        "A lo largo te mueve la tasa de interés ESPERADA, no la nominal"
+        "A lo largo te mueve la tasa de interés esperada, no la nominal"
       ],
       "correcta": 0,
       "explicacion": "La tasa está en el eje, así que cambiarla es caminar sobre la misma curva. Ojo con el detalle del apunte: la que manda es la nominal, no la esperada."

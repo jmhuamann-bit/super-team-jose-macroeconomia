@@ -113,10 +113,10 @@
       "nivel": "comprension",
       "enunciado": "Tercera pregunta. Los bancos centrales del mundo suben su tasa. El país tiene tipo de cambio FIJO y estaba con brecha INFLACIONARIA.\n\n¿Qué pasa?",
       "opciones": [
-        "Sube la DA, suben las RIN y la brecha se amplía",
+        "Sube la da, suben las RIN y la brecha se amplía",
         "Nada, porque el tipo de cambio está fijo",
-        "Cae la DA, bajan las RIN, baja el precio de los bonos y la inversión; la brecha inflacionaria se reduce",
-        "Cae la DA, pero la brecha inflacionaria se amplía"
+        "Cae la da, bajan las RIN, baja el precio de los bonos y la inversión; la brecha inflacionaria se reduce",
+        "Cae la da, pero la brecha inflacionaria se amplía"
       ],
       "correcta": 2,
       "explicacion": "Sube r*, salen capitales y e quiere subir. El BCR vende dólares (bajan las RIN) y esteriliza: la LM se contrae y cae la DA. La tasa local sube, así que baja el precio de los bonos locales y cae la inversión privada. Con menos producto, la brecha inflacionaria se achica."

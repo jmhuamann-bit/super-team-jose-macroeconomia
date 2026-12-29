@@ -23,9 +23,9 @@
       "enunciado": "Con q = 1 y ya en el largo plazo, la PPA relativa conecta las inflaciones con el tipo de cambio.\n\n¿Cómo es esa relación?",
       "opciones": [
         "No hay ninguna: el tipo de cambio no depende de la inflación",
-        "El tipo de cambio se mueve como la DIFERENCIA de inflaciones: cuanta más inflación tiene un país, más se deprecia su moneda",
-        "Cuanta más inflación tiene un país, más se APRECIA su moneda",
-        "El tipo de cambio se mueve como la SUMA de las dos inflaciones"
+        "El tipo de cambio se mueve como la diferencia de inflaciones: cuanta más inflación tiene un país, más se deprecia su moneda",
+        "Cuanta más inflación tiene un país, más se aprecia su moneda",
+        "El tipo de cambio se mueve como la suma de las dos inflaciones"
       ],
       "correcta": 1,
       "explicacion": "Es la conclusión de la clase. Si acá los precios suben más rápido que afuera, tu moneda pierde poder de compra frente a la otra, y el tipo de cambio se ajusta justo por esa diferencia."
@@ -37,7 +37,7 @@
       "opciones": [
         "«e» sube: el sol se deprecia",
         "No pasa nada: la inflación de afuera no nos toca",
-        "«e» BAJA: el que pierde valor es el dólar, así que el sol se aprecia frente a él",
+        "«e» baja: el que pierde valor es el dólar, así que el sol se aprecia frente a él",
         "«e» sube y el dólar se aprecia"
       ],
       "correcta": 2,
@@ -49,7 +49,7 @@
       "enunciado": "Jhon Nieves comenta que el aumento del tipo de cambio observado LA SEMANA PASADA se debe a la inflación doméstica.\n\n¿Confirmas lo que dice el visionario?",
       "opciones": [
         "Sí, es exactamente la PPA",
-        "No: la PPA es de LARGO plazo. Una semana es corto plazo, y ahí el tipo de cambio lo mueve el mercado cambiario, no los precios",
+        "No: la PPA es de largo plazo. Una semana es corto plazo, y ahí el tipo de cambio lo mueve el mercado cambiario, no los precios",
         "Sí, pero solo si esa inflación fue mayor que la de USA",
         "No, porque la PPA solo aplica cuando el transporte cuesta algo"
       ],
@@ -64,7 +64,7 @@
         "En el Perú, porque 10 es mayor que 7",
         "En USA, porque el dólar es la moneda fuerte",
         "Da igual: la diferencia se compensa sola",
-        "Todavía no se puede saber: R y R* NO son comparables. Primero hay que pasar la de USA a soles, o sea calcular el ROR*"
+        "Todavía no se puede saber: R y R* no son comparables. Primero hay que pasar la de USA a soles, o sea calcular el ROR*"
       ],
       "correcta": 3,
       "explicacion": "Una tasa está en soles y la otra en dólares: comparar 10 con 7 es comparar peras con manzanas. El ROR* es el rendimiento esperado del activo extranjero expresado en MONEDA NACIONAL, y recién ese se puede poner al lado de R."
@@ -74,7 +74,7 @@
       "nivel": "aplicacion",
       "enunciado": "Los bonos de USA se vuelven más rentables que los peruanos. Eres inversionista, no tienes efectivo y solo posees BONOS.\n\n¿Qué haces y qué pasa con el FNSC?",
       "opciones": [
-        "Vendes los peruanos y compras los de USA: el FNSC SUBE",
+        "Vendes los peruanos y compras los de USA: el FNSC sube",
         "Vendes los de USA y compras los peruanos: el FNSC sube",
         "No haces nada: los bonos no son activos financieros",
         "Compras de los dos, así que el FNSC no se mueve"
@@ -100,7 +100,7 @@
       "nivel": "aplicacion",
       "enunciado": "JEFE 1/3. Aumenta el ahorro privado en el Perú. Aplica la recetita del mercado cambiario.\n\n¿Qué termina pasando con el tipo de cambio?",
       "opciones": [
-        "«e» SUBE: cae r y con ella R, el activo nacional rinde menos, la gente se va a los extranjeros y el sol se deprecia",
+        "«e» sube: cae r y con ella R, el activo nacional rinde menos, la gente se va a los extranjeros y el sol se deprecia",
         "«e» baja: el sol se aprecia",
         "«e» no se mueve: el ahorro no entra al mercado cambiario",
         "«e» sube y el sol se aprecia"
@@ -113,7 +113,7 @@
       "nivel": "aplicacion",
       "enunciado": "JEFE 2/3. La FED decide subir su tasa de interés.\n\n¿Qué pasa en el mercado cambiario peruano?",
       "opciones": [
-        "Sube el ROR*: los activos de USA rinden más, el público se va para allá y el sol se DEPRECIA",
+        "Sube el ROR*: los activos de USA rinden más, el público se va para allá y el sol se deprecia",
         "Sube el ROR* y el sol se aprecia",
         "Baja el ROR*, porque una tasa más alta espanta a los inversionistas",
         "No pasa nada: la FED solo afecta a USA"
@@ -129,7 +129,7 @@
         "En los dos plazos manda la inflación",
         "En los dos plazos mandan las tasas de interés",
         "En el corto plazo mandan los precios y en el largo las tasas",
-        "En el LARGO plazo manda la inflación, por la PPA; en el CORTO manda el mercado cambiario, o sea R contra ROR*"
+        "En el largo plazo manda la inflación, por la PPA; en el corto manda el mercado cambiario, o sea R contra ROR*"
       ],
       "correcta": 3,
       "explicacion": "Esa es la columna vertebral de la clase, y es lo que distingue un comente bien resuelto de uno mal resuelto: antes de responder, fíjate si te están hablando de años o de la semana pasada."

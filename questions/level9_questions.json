@@ -9,7 +9,7 @@
       "nivel": "reconocimiento",
       "enunciado": "PASO 1 DE LA RECETITA: definir la canasta.\n\n¿Qué se saca de cada índice?",
       "opciones": [
-        "Del DEFLACTOR sacas lo importado; de la canasta del IPC sacas lo exportado",
+        "Del deflactor sacas lo importado; de la canasta del IPC sacas lo exportado",
         "De los dos sacas lo importado",
         "De los dos sacas lo exportado",
         "No se saca nada, entran todos los bienes"
@@ -37,7 +37,7 @@
       "opciones": [
         "De forma simple: se van sumando año a año",
         "De forma lineal, siempre el mismo monto",
-        "COMPUESTA, como el interés: cada año se aplica sobre lo que ya subió",
+        "Compuesta, como el interés: cada año se aplica sobre lo que ya subió",
         "Depende de si usas Laspeyres o Paasche"
       ],
       "correcta": 2,

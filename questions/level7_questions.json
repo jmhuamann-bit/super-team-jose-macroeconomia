@@ -11,7 +11,7 @@
       "opciones": [
         "Sí, porque igual se producen en el país",
         "Sí, pero solo la mitad",
-        "NO: lo que se exporta sale de la canasta de consumo, porque no lo consumen las familias del país",
+        "No: lo que se exporta sale de la canasta de consumo, porque no lo consumen las familias del país",
         "Depende del año base"
       ],
       "correcta": 2,
@@ -22,7 +22,7 @@
       "nivel": "reconocimiento",
       "enunciado": "En la misma tabla hay «Máquinas arregla varitas», producidas en el país.\n\n¿Entran a la canasta del IPC?",
       "opciones": [
-        "NO: son bienes que las familias no consumen; el IPC solo toma bienes DE CONSUMO",
+        "No: son bienes que las familias no consumen; el IPC solo toma bienes de consumo",
         "Sí, todo lo producido en el país entra",
         "Sí, pero solo en el año base",
         "Solo si se exportan"
@@ -49,7 +49,7 @@
       "enunciado": "LA DESVENTAJA DE LASPEYRES.\n\n¿Cuál es su problema principal para estimar el costo de vida?",
       "opciones": [
         "Que usa precios viejos",
-        "Que NO CONSIDERA LA SUSTITUCIÓN: sigue pesando con la canasta vieja aunque el consumidor ya se haya cambiado de producto",
+        "Que no considera la sustitución: sigue pesando con la canasta vieja aunque el consumidor ya se haya cambiado de producto",
         "Que necesita conocer las cantidades del año actual",
         "Que solo sirve si hay un único producto"
       ],
@@ -64,7 +64,7 @@
         "Los precios del año base",
         "El número de productos de la canasta",
         "Nada: Paasche no tiene desventajas",
-        "El COSTO de sustitución: la incomodidad de tener que cambiarse de producto, o sea «infelicidad monetizada»"
+        "El costo de sustitución: la incomodidad de tener que cambiarse de producto, o sea «infelicidad monetizada»"
       ],
       "correcta": 3,
       "explicacion": "Paasche sí ve que el consumidor se cambió, porque usa las cantidades actuales. Lo que no ve es que cambiarse cuesta algo: si tú preferías las ranas y terminaste comiendo grageas, estás peor aunque gastes lo mismo. Ese malestar no aparece en el índice."
@@ -74,7 +74,7 @@
       "nivel": "comprension",
       "enunciado": "EL ERROR DEL CRECIMIENTO SIMPLE. Sabes que la inflación promedio anual es 4,45 % y quieres la acumulada de 6 años.\n\n¿Puedes multiplicar 4,45 × 6?",
       "opciones": [
-        "NO: el IPC crece de forma COMPUESTA, así que hay que elevar (1 + π) a la n, no multiplicar",
+        "No: el IPC crece de forma compuesta, así que hay que elevar (1 + π) a la n, no multiplicar",
         "Sí, 26,71 % es la respuesta",
         "Sí, pero hay que restarle 1 al final",
         "Solo se puede si son menos de 5 años"

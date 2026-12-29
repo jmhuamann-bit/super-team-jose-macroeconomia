@@ -38,7 +38,7 @@
         "0,8, que es directamente la propensión marginal a consumir de esa economía",
         "4, que es la propensión a consumir dividida entre la propensión a ahorrar",
         "1,25, porque hay que sumarle uno a la propensión a consumir",
-        "5, que es 1/(1 − 0,8), o lo mismo: 1 entre la propensión a AHORRAR"
+        "5, que es 1/(1 − 0,8), o lo mismo: 1 entre la propensión a ahorrar"
       ],
       "correcta": 3,
       "explicacion": "La fórmula es k = 1/(1 − c). Con c = 0,8 queda 1/0,2 = 5. Y conviene verlo del otro lado: 1 − c es la propensión marginal a AHORRAR, así que el multiplicador es 1 dividido entre la PMgS. Lo que se ahorra es lo que se escapa de la cadena, y por eso es lo que manda en el denominador."
@@ -74,7 +74,7 @@
       "nivel": "comprension",
       "enunciado": "Ahora el país cobra un impuesto que se lleva una parte de cada ingreso, y además la gente compra productos importados.\n\n¿Qué le pasa al multiplicador?",
       "opciones": [
-        "Se achica: son FILTRACIONES, plata que sale de la cadena cada vuelta",
+        "Se achica: son filtraciones, plata que sale de la cadena cada vuelta",
         "Se agranda: los impuestos vuelven como gasto y suman a la rueda",
         "No cambia: el multiplicador solo depende de la propensión marginal a consumir",
         "Se vuelve negativo, porque lo que se va al exterior se resta del producto"
@@ -114,7 +114,7 @@
       "enunciado": "Un compañero afirma: «el multiplicador del gasto me asegura que cualquier gasto del gobierno va a mover la curva de oferta agregada de largo plazo».\n\n¿Está bien?",
       "opciones": [
         "Sí: si el producto sube, la oferta de largo plazo tuvo que haberse movido",
-        "No: el multiplicador mueve la DEMANDA, no la oferta de largo plazo",
+        "No: el multiplicador mueve la demanda, no la oferta de largo plazo",
         "Sí, siempre que el gasto se haga en obra pública y no en transferencias",
         "No, porque el multiplicador no mueve ninguna curva: solo corre el punto"
       ],

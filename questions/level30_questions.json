@@ -22,10 +22,10 @@
       "nivel": "aplicacion",
       "enunciado": "Una economía tiene C = 60 + 2(20 − 2P), I = 20, G = 30, exportaciones 15 e importaciones 25.\n\n¿Cuál es su demanda agregada?",
       "opciones": [
-        "DA = 160 − 4P, sumando todo lo que entra y lo que sale del país",
-        "DA = 140 − 4P: el consumo da 100 − 4P y las XN son 15 − 25 = −10",
-        "DA = 140 − 2P, porque el 2 de afuera del paréntesis ya no multiplica al precio",
-        "DA = 100 − 4P, que es el consumo: lo demás no depende del nivel de precios"
+        "Da = 160 − 4P, sumando todo lo que entra y lo que sale del país",
+        "Da = 140 − 4P: el consumo da 100 − 4P y las XN son 15 − 25 = −10",
+        "Da = 140 − 2P, porque el 2 de afuera del paréntesis ya no multiplica al precio",
+        "Da = 100 − 4P, que es el consumo: lo demás no depende del nivel de precios"
       ],
       "correcta": 1,
       "explicacion": "La demanda agregada es el gasto de TODA la economía: DA = C + I + G + XN. El consumo se abre primero: 60 + 40 − 4P = 100 − 4P. Y ojo con las exportaciones netas, que es donde más se pierde gente: las importaciones RESTAN, así que XN = 15 − 25 = −10. Sumando todo queda 140 − 4P."
@@ -38,7 +38,7 @@
         "Sí: tienen que estar las tres para que la curva se incline",
         "Sí, pero solo si la que falla es la de la tasa de interés, que es la más fuerte",
         "No: quedan las otras dos, así que la curva sigue bajando, aunque menos",
-        "No, porque la pendiente de la DA no depende de esas razones sino del gasto público"
+        "No, porque la pendiente de la da no depende de esas razones sino del gasto público"
       ],
       "correcta": 2,
       "explicacion": "Son tres canales que empujan en el mismo sentido: el efecto riqueza, el efecto tasa de interés y el efecto tipo de cambio. Que uno se apague no vuelve horizontal a la curva — los otros dos la siguen inclinando. Horizontal significaría que la cantidad demandada no reacciona NADA al nivel de precios, y para eso tendrían que fallar los tres a la vez."
@@ -64,7 +64,7 @@
         "El PBI real se duplica a 200: más dinero circulando es más producción vendida",
         "No pasa nada, porque la ecuación MV = PQ solo se cumple en el corto plazo",
         "El precio se queda en 30 y lo que sube es la velocidad, para compensar",
-        "El precio pasa de 30 a 60 y el PBI real sigue en 100: el dinero es NEUTRAL"
+        "El precio pasa de 30 a 60 y el PBI real sigue en 100: el dinero es neutral"
       ],
       "correcta": 3,
       "explicacion": "Es la neutralidad del dinero de los clásicos, y sale de MV = PQ. Con V constante y Q clavado en el potencial, si M se duplica lo único que puede ajustar es P: pasa de 30 a 60. Las variables NOMINALES no pueden mover a las REALES. Los keynesianos no lo niegan: dicen que eso vale en el LARGO plazo, y que en el corto sí se puede crecer porque la economía no reacciona rápido."
@@ -74,7 +74,7 @@
       "nivel": "comprension",
       "enunciado": "Cae el nivel de precios. Un clásico dice que el salario nominal va a caer también, porque las empresas no pueden perder.\n\n¿Qué contesta un keynesiano?",
       "opciones": [
-        "Que en el corto plazo el contrato ya está firmado: el salario REAL sube",
+        "Que en el corto plazo el contrato ya está firmado: el salario real sube",
         "Que el salario nominal cae todavía más rápido que los precios, por la competencia",
         "Que da lo mismo, porque lo que importa es el nominal y ese no cambia nunca",
         "Que el salario real baja igual y el empleo no se mueve"
@@ -114,7 +114,7 @@
       "enunciado": "Juntando todo: la DA es 140 − 4P y la oferta agregada de largo plazo es la vertical en Y = 100.\n\n¿Dónde queda el equilibrio, y qué pasa ahí con la oferta de corto plazo?",
       "opciones": [
         "En P = 10 e Y = 100, y ahí mismo pasa también la oferta de corto plazo",
-        "En P = 35 e Y = 0, donde la DA corta el eje vertical",
+        "En P = 35 e Y = 0, donde la da corta el eje vertical",
         "En P = 10 e Y = 140, porque el producto lo fija la demanda y no la oferta",
         "No hay equilibrio: una vertical y una recta inclinada no llegan a cortarse nunca"
       ],

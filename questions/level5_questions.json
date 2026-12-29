@@ -11,7 +11,7 @@
       "opciones": [
         "Consumo, inversión, gasto público y exportaciones netas",
         "PBI, PNB, PNN y depreciación",
-        "Intereses netos + salarios a los trabajadores + alquileres + utilidades DISTRIBUIDAS",
+        "Intereses netos + salarios a los trabajadores + alquileres + utilidades distribuidas",
         "Impuestos indirectos, subsidios, transferencias y pensiones"
       ],
       "correcta": 2,
@@ -37,7 +37,7 @@
       "opciones": [
         "La reventa de entradas al concierto de BTS",
         "La venta de ropa sin boleta de por medio",
-        "Las utilidades RETENIDAS de las empresas",
+        "Las utilidades retenidas de las empresas",
         "Los alquileres de viviendas y terrenos"
       ],
       "correcta": 3,
@@ -49,7 +49,7 @@
       "enunciado": "TRAMPA DE REDACCIÓN. En un cuadro te aparece la partida «Utilidades NO retenidas: 1 000».\n\n¿Entra en el Ingreso Nacional?",
       "opciones": [
         "No, porque dice «utilidades» y esas nunca entran",
-        "SÍ: «no retenidas» significa DISTRIBUIDAS, y esas sí entran",
+        "Sí: «no retenidas» significa distribuidas, y esas sí entran",
         "No, porque falta saber el impuesto a la renta",
         "Solo la mitad"
       ],
@@ -64,7 +64,7 @@
         "Verdadero: el gasto incluye los sueldos",
         "Verdadero, porque los sueldos van dentro del consumo",
         "Incierto: depende de si el trabajador es público o privado",
-        "FALSO: el pago a los factores es el método del INGRESO; el del gasto usa C + I + G + X − M"
+        "Falso: el pago a los factores es el método del ingreso; el del gasto usa C + I + G + X − M"
       ],
       "correcta": 3,
       "explicacion": "Son dos caminos distintos hacia el mismo PBI. El del gasto mira quién compra la producción; el del ingreso mira quién cobra por haberla producido. Los sueldos son pago al factor trabajo, así que pertenecen al método del ingreso."

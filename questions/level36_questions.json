@@ -74,9 +74,9 @@
       "nivel": "comprension",
       "enunciado": "Suben los precios de la economía, con cualquiera de los dos regímenes.\n\n¿Qué pasa con la IS, la LM y la DA?",
       "opciones": [
-        "La IS y la LM se expanden, y la DA se corre a la derecha",
-        "La IS y la LM se contraen y Y baja; en la DA es un movimiento a lo largo de la curva",
-        "Solo se contrae la LM, y la DA se corre a la izquierda",
+        "La IS y la LM se expanden, y la da se corre a la derecha",
+        "La IS y la LM se contraen y Y baja; en la da es un movimiento a lo largo de la curva",
+        "Solo se contrae la LM, y la da se corre a la izquierda",
         "No pasa nada, porque los precios no están en el modelo"
       ],
       "correcta": 1,

@@ -10,7 +10,7 @@
       "enunciado": "MODELO 01. El ahorro nacional se contrae.\n\n¿Sube la tasa de interés?",
       "opciones": [
         "Sí, siempre: menos ahorro es siempre tasa más cara",
-        "NO NECESARIAMENTE: en cerrada sí, pero en abierta la inversión puede irse a financiar afuera y no siente el alza local",
+        "No necesariamente: en cerrada sí, pero en abierta la inversión puede irse a financiar afuera y no siente el alza local",
         "No, nunca sube: el ahorro externo siempre tapa el hueco",
         "Depende únicamente del tipo de cambio esperado"
       ],
@@ -37,7 +37,7 @@
       "opciones": [
         "Que solo se mueve el gráfico del mercado de préstamos",
         "Que solo se mueve el gráfico del SNC",
-        "Que se mueven LOS DOS gráficos, porque es la misma curva vista dos veces",
+        "Que se mueven los dos gráficos, porque es la misma curva vista dos veces",
         "Que no se mueve ninguno hasta que cambie la tasa local"
       ],
       "correcta": 2,
@@ -51,7 +51,7 @@
         "Se desplaza hacia la derecha",
         "Se desplaza hacia la izquierda",
         "No pasa absolutamente nada en el gráfico",
-        "Solo hay un MOVIMIENTO a lo largo de la curva: la tasa local es el eje del gráfico, no un factor que la desplace"
+        "Solo hay un movimiento a lo largo de la curva: la tasa local es el eje del gráfico, no un factor que la desplace"
       ],
       "correcta": 3,
       "explicacion": "Es la PD de la clase. La tasa local es la variable del propio gráfico, así que solo te mueve a lo largo de la curva. Lo que la DESPLAZA son los factores externos: la tasa internacional, el tipo de cambio esperado, el riesgo país y las facilidades o trabas al inversionista."
@@ -74,7 +74,7 @@
       "nivel": "comprension",
       "enunciado": "Sube el TIPO DE CAMBIO ESPERADO.\n\n¿Qué le pasa al SNC?",
       "opciones": [
-        "SUBE: se esperan más ganancias por tipo de cambio, así que conviene colocar la plata afuera",
+        "Sube: se esperan más ganancias por tipo de cambio, así que conviene colocar la plata afuera",
         "Baja: los extranjeros vienen a invertir acá",
         "No se mueve: el tipo de cambio esperado no es un factor del SNC",
         "Sube, pero solamente en el largo plazo"
@@ -88,7 +88,7 @@
       "enunciado": "El apunte advierte: «no es lo mismo responder sobre el MERCADO DE PRÉSTAMOS en economía abierta que sobre el MERCADO CAMBIARIO».\n\n¿Por qué importa tanto?",
       "opciones": [
         "Porque son el mismo gráfico con otro nombre",
-        "Porque cada uno responde una pregunta distinta: el de préstamos te dice qué pasa con la tasa y la inversión, y el cambiario qué pasa con el TIPO DE CAMBIO",
+        "Porque cada uno responde una pregunta distinta: el de préstamos te dice qué pasa con la tasa y la inversión, y el cambiario qué pasa con el tipo de cambio",
         "Porque el cambiario solo existe en el largo plazo",
         "Porque el de préstamos solo se aplica en economía cerrada"
       ],
@@ -103,7 +103,7 @@
         "En los dos plazos el gráfico del ROR*",
         "En los dos plazos la diferencia de inflaciones",
         "En el corto plazo la inflación y en el largo el gráfico del ROR*",
-        "En el CORTO plazo el gráfico del ROR*, para los efectos inmediatos; en el LARGO, la inflación local menos la internacional"
+        "En el corto plazo el gráfico del ROR*, para los efectos inmediatos; en el largo, la inflación local menos la internacional"
       ],
       "correcta": 3,
       "explicacion": "El gráfico del ROR* sirve para lo que pasa ya, con las tasas de interés enfrentadas. Para años manda la PPA: la moneda del país con más inflación es la que se deprecia. Sacar el cuadro equivocado te arruina el comente."
@@ -113,7 +113,7 @@
       "nivel": "aplicacion",
       "enunciado": "JEFE 2/3. La inflación LOCAL disminuye.\n\n¿Qué pasa con el tipo de cambio en el largo plazo?",
       "opciones": [
-        "El sol se APRECIA y «e» baja: nuestros precios suben menos que los de afuera",
+        "El sol se aprecia y «e» baja: nuestros precios suben menos que los de afuera",
         "El sol se deprecia y «e» sube",
         "No pasa nada: la inflación no toca el tipo de cambio",
         "Depende solamente de la prima de riesgo país"
@@ -129,7 +129,7 @@
         "Se pasa directo al equilibrio final y se compara con el inicial",
         "Se cambia la inflación esperada del país",
         "Se calcula el ROR* con la fórmula",
-        "Se pregunta QUÉ HACE EL PÚBLICO ante ese desequilibrio de intereses: eso es lo que empuja hasta el nuevo equilibrio 2"
+        "Se pregunta qué hace el público ante ese desequilibrio de intereses: eso es lo que empuja hasta el nuevo equilibrio 2"
       ],
       "correcta": 3,
       "explicacion": "Los cinco pasos son: qué curva se mueve y por qué; marcar el cruce 1´ al mismo tipo de cambio y ver que ahí no hay equilibrio; qué hace el público con ese desequilibrio hasta llegar al 2; qué pasó con el TCN; y qué pasó con el TC real. Saltarse el paso 3 es saltarse la explicación entera."

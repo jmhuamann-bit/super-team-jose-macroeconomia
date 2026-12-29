@@ -10,7 +10,7 @@
       "enunciado": "Un billete de 20 soles, como papel, vale unos céntimos.\n\n¿Qué tipo de dinero es y de dónde saca su valor?",
       "opciones": [
         "Dinero mercancía, y vale por el material con el que está hecho",
-        "Dinero FIDUCIARIO: no vale nada por sí mismo y es la autoridad la que le da valor por ley — un acto de fe",
+        "Dinero fiduciario: no vale nada por sí mismo y es la autoridad la que le da valor por ley — un acto de fe",
         "Dinero papel, porque está respaldado en oro guardado por el Banco Central",
         "No es dinero: para serlo tendría que valer por sí mismo"
       ],
@@ -22,7 +22,7 @@
       "nivel": "comprension",
       "enunciado": "El apunte compara dos tipos de dinero que suenan parecido.\n\n¿Cuál es la diferencia entre el DINERO PAPEL y el DINERO FIDUCIARIO?",
       "opciones": [
-        "El dinero PAPEL tiene valor por sí mismo, porque hay un respaldo independiente detrás (el oro); el FIDUCIARIO no tiene valor propio y se lo otorga la ley",
+        "El dinero papel tiene valor por sí mismo, porque hay un respaldo independiente detrás (el oro); el fiduciario no tiene valor propio y se lo otorga la ley",
         "Son exactamente lo mismo, solo cambia el nombre según la época",
         "El papel lo emite un banco privado y el fiduciario el Banco Central",
         "El fiduciario tiene respaldo en oro y el papel no"
@@ -51,7 +51,7 @@
         "Que esté respaldado en oro",
         "Que se pueda subdividir en partes pequeñas",
         "Que mantenga su valor a lo largo del tiempo",
-        "Que sea ACEPTADO por toda la comunidad"
+        "Que sea aceptado por toda la comunidad"
       ],
       "correcta": 3,
       "explicacion": "Es la función más básica y la que aguanta más tiempo: mientras todos lo sigan recibiendo a cambio de cosas, algo sigue siendo medio de cambio aunque pierda las otras dos."
@@ -61,7 +61,7 @@
       "nivel": "comprension",
       "enunciado": "Segunda función: UNIDAD DE CUENTA.\n\n¿Qué dos cosas permite hacer?",
       "opciones": [
-        "ETIQUETAR con dinero el precio de todos los productos, y SUBDIVIDIRLO para expresar cualquier valor",
+        "Etiquetar con dinero el precio de todos los productos, y subdividirlo para expresar cualquier valor",
         "Guardar riqueza y transferirla al futuro",
         "Comprar en cualquier tienda del país",
         "Respaldar la emisión del Banco Central"
@@ -76,7 +76,7 @@
       "opciones": [
         "Que solo vale para los billetes, no para los depósitos",
         "Que solo funciona si el dinero es convertible en oro",
-        "Que permite transferir tu poder de compra hacia el futuro, pero EN UN CONTEXTO SIN INFLACIÓN",
+        "Que permite transferir tu poder de compra hacia el futuro, pero en un contexto sin inflación",
         "Que solo se cumple en el corto plazo, nunca a más de un año"
       ],
       "correcta": 2,
@@ -88,7 +88,7 @@
       "enunciado": "Pregunta clave del tema: cuando llega una inflación acelerada, el dinero va perdiendo sus funciones.\n\n¿En qué orden las pierde?",
       "opciones": [
         "Primero el medio de cambio, después la unidad de cuenta y al final el depósito de valor",
-        "DE LA ÚLTIMA A LA PRIMERA: primero el depósito de valor, después la unidad de cuenta y al final el medio de cambio",
+        "De la última A la primera: primero el depósito de valor, después la unidad de cuenta y al final el medio de cambio",
         "Todas al mismo tiempo, en cuanto la inflación pasa de dos dígitos",
         "Solo pierde el medio de cambio; las otras dos no dependen de la inflación"
       ],
@@ -103,7 +103,7 @@
         "Porque el dólar era más fácil de subdividir que el sol",
         "Porque el Banco Central obligó a usar dólares",
         "Porque el dólar era aceptado por más comercios que el sol",
-        "Porque el sol fue PERDIENDO funciones empezando por el DEPÓSITO DE VALOR, y el dólar fue tomando esas funciones en el mismo orden"
+        "Porque el sol fue perdiendo funciones empezando por el depósito de valor, y el dólar fue tomando esas funciones en el mismo orden"
       ],
       "correcta": 3,
       "explicacion": "La gente no dejó de comprar con soles de un día para otro: lo primero que hizo fue dejar de AHORRAR en soles. La dolarización avanza función por función."
@@ -113,7 +113,7 @@
       "nivel": "aplicacion",
       "enunciado": "Una noticia dice que los clientes de los bancos vendieron dólares para tener más soles e invertir en instrumentos en moneda local.\n\n¿Qué le pasa al sol?",
       "opciones": [
-        "RECUPERA funciones, y empieza justamente por la de depósito de valor: la gente vuelve a guardar su riqueza en soles",
+        "Recupera funciones, y empieza justamente por la de depósito de valor: la gente vuelve a guardar su riqueza en soles",
         "Pierde la función de medio de cambio, porque hay menos dólares circulando",
         "No le pasa nada: las funciones del dinero no cambian con el tiempo",
         "Recupera funciones, pero empezando por la de medio de cambio"
@@ -128,7 +128,7 @@
       "opciones": [
         "En que los zapatos suben de precio más rápido que el resto",
         "En que las empresas tienen que rehacer sus listas de precios",
-        "En que, como el dinero pierde poder adquisitivo, tienes que ir MÁS VECES al banco para seguir comprando lo mismo: es tiempo perdido",
+        "En que, como el dinero pierde poder adquisitivo, tienes que ir más veces al banco para seguir comprando lo mismo: es tiempo perdido",
         "En que la gente deja de comprar zapatos para ahorrar"
       ],
       "correcta": 2,
@@ -140,7 +140,7 @@
       "enunciado": "El COSTO DE MENÚ y el COSTO DE SUELA DE ZAPATO se confunden seguido.\n\n¿Cuál es la diferencia?",
       "opciones": [
         "El de menú lo pagan las familias y el de suela las empresas",
-        "El de SUELA lo carga quien tiene que ir más veces al banco; el de MENÚ lo cargan las EMPRESAS al actualizar precios todo el tiempo: rehacer listas, cambiar etiquetas y avisarles a los clientes",
+        "El de suela lo carga quien tiene que ir más veces al banco; el de menú lo cargan las empresas al actualizar precios todo el tiempo: rehacer listas, cambiar etiquetas y avisarles a los clientes",
         "Son el mismo costo con dos nombres distintos",
         "El de menú solo existe en restaurantes; el de suela en todos los rubros"
       ],
@@ -166,7 +166,7 @@
       "enunciado": "JEFE 1/3. Fabio quiere invertir sus dólares en bitcoin y dice que hoy el bitcoin puede reemplazar al dólar como moneda.\n\nPasándolo por las tres funciones, ¿por qué todavía no puede?",
       "opciones": [
         "Porque no está respaldado en oro, y sin respaldo no hay dinero",
-        "Porque FALLA en las tres: no lo acepta toda la comunidad, su precio salta tanto que no sirve para etiquetar precios, y por lo mismo tampoco guarda valor",
+        "Porque falla en las tres: no lo acepta toda la comunidad, su precio salta tanto que no sirve para etiquetar precios, y por lo mismo tampoco guarda valor",
         "Porque solo falla como depósito de valor; las otras dos sí las cumple",
         "Porque no lo emite un banco central, y eso lo descalifica automáticamente"
       ],
@@ -180,7 +180,7 @@
       "opciones": [
         "Verdadera: no lo acepta nadie fuera del juego, así que no cumple ninguna",
         "Verdadera, porque el banco emite sin parar y eso lo invalida como dinero",
-        "FALSA: dentro del juego cumple las tres — lo aceptan todos los jugadores, con él se etiquetan las propiedades y los impuestos, y sirve para guardar valor entre turnos",
+        "Falsa: dentro del juego cumple las tres — lo aceptan todos los jugadores, con él se etiquetan las propiedades y los impuestos, y sirve para guardar valor entre turnos",
         "Falsa: cumple solo la de medio de cambio"
       ],
       "correcta": 2,
@@ -194,7 +194,7 @@
         "Los dos se refieren a que sube el precio de todos los bienes por igual",
         "La distorsión es el tiempo perdido yendo al banco y la confusión es rehacer las listas de precios",
         "La distorsión afecta solo a los importadores y la confusión solo a los exportadores",
-        "La DISTORSIÓN es que, al costarle ajustar precios por el costo de menú, los de una empresa quedan desfasados de los demás y puede terminar sin clientes; y la CONFUSIÓN es que cuesta comparar valores entre períodos, lo que complica planificar y genera desconfianza"
+        "La distorsión es que, al costarle ajustar precios por el costo de menú, los de una empresa quedan desfasados de los demás y puede terminar sin clientes; y la confusión es que cuesta comparar valores entre períodos, lo que complica planificar y genera desconfianza"
       ],
       "correcta": 3,
       "explicacion": "Las dos salen del costo de menú: si ajustar precios cuesta, los precios dejan de moverse juntos y la vara con la que se mide todo deja de ser confiable."

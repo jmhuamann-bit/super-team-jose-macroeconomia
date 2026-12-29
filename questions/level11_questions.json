@@ -10,7 +10,7 @@
       "enunciado": "«Cuando la tasa de interés sube, la DEMANDA de fondos prestables disminuye».\n\n¿Está bien dicho?",
       "opciones": [
         "Sí, está perfecto",
-        "No: lo que disminuye es la CANTIDAD demandada. La demanda entera solo se corre si cambia otra cosa",
+        "No: lo que disminuye es la cantidad demandada. La demanda entera solo se corre si cambia otra cosa",
         "No: lo que disminuye es la oferta de fondos",
         "No se puede saber sin ver el gráfico"
       ],
@@ -24,7 +24,7 @@
       "opciones": [
         "Que a las familias les suba el nivel de ingresos",
         "Un nuevo retiro de fondos de las AFP",
-        "Que caiga el impuesto dirigido a las EMPRESAS",
+        "Que caiga el impuesto dirigido a las empresas",
         "Que el gobierno cierre el año con superávit fiscal"
       ],
       "correcta": 2,
@@ -35,8 +35,8 @@
       "nivel": "comprension",
       "enunciado": "Un comente de examen dice solamente «el gobierno sube el impuesto», sin aclarar a quién se lo cobra.\n\n¿Cómo lo lees?",
       "opciones": [
-        "Se infiere que va al Yd de los consumidores, así que le pega al ahorro, o sea a la OFERTA",
-        "Se infiere que va a las empresas, así que le pega a la inversión, o sea a la DEMANDA",
+        "Se infiere que va al Yd de los consumidores, así que le pega al ahorro, o sea a la oferta",
+        "Se infiere que va a las empresas, así que le pega a la inversión, o sea a la demanda",
         "Se infiere que se reparte por igual entre familias y empresas",
         "El comente está mal planteado y no se puede responder"
       ],
@@ -51,7 +51,7 @@
         "Sube la tasa de interés y suben los fondos prestables",
         "Cae la oferta de ahorro, así que la tasa sube",
         "No pasa nada: la política no toca este mercado",
-        "Cae la DEMANDA (la inversión): baja la tasa, bajan los fondos prestables y el país crece menos"
+        "Cae la demanda (la inversión): baja la tasa, bajan los fondos prestables y el país crece menos"
       ],
       "correcta": 3,
       "explicacion": "Más tensión política es menos confianza empresarial, y sin confianza las empresas no se prestan para invertir. La demanda se corre a la izquierda: se mueven menos fondos y a una tasa más baja. Y menos inversión hoy es menos crecimiento mañana."
@@ -61,7 +61,7 @@
       "nivel": "aplicacion",
       "enunciado": "El gobierno cierra el año con DÉFICIT fiscal (G > T) y sale a endeudarse.\n\n¿Cuál es el orden correcto de lo que pasa?",
       "opciones": [
-        "Cae el ahorro público → cae el ahorro nacional, la oferta se corre a la izquierda → SUBE la tasa → cae la inversión privada",
+        "Cae el ahorro público → cae el ahorro nacional, la oferta se corre a la izquierda → sube la tasa → cae la inversión privada",
         "Sube el ahorro nacional → baja la tasa → sube la inversión privada",
         "Sube la demanda de fondos → baja la tasa → sube la inversión privada",
         "No pasa nada: el gobierno no participa en este mercado"
@@ -76,7 +76,7 @@
       "opciones": [
         "Del tamaño del país y de su población",
         "De nada: el efecto siempre es el mismo",
-        "De la SENSIBILIDAD a la tasa de interés, o sea de qué tan inclinadas estén las rectas",
+        "De la sensibilidad a la tasa de interés, o sea de qué tan inclinadas estén las rectas",
         "De la inflación que haya tenido ese año"
       ],
       "correcta": 2,
@@ -88,7 +88,7 @@
       "enunciado": "El gobierno se endeuda igual que en el caso anterior, pero esta vez no lo gasta en gasto corriente: lo mete en carreteras, colegios y tecnología.\n\n¿Cambia la historia?",
       "opciones": [
         "No: todo déficit fiscal es igual de malo para el crecimiento",
-        "Sí: eso es CROWDING IN. Esa inversión pública sube la productividad y termina atrayendo inversión privada",
+        "Sí: eso es crowding IN. Esa inversión pública sube la productividad y termina atrayendo inversión privada",
         "Sí, pero solo si el gasto resulta más chico que el déficit",
         "No, porque el gasto del gobierno nunca afecta al crecimiento"
       ],
@@ -103,7 +103,7 @@
         "Que la oferta se desplaza hacia la derecha",
         "Que la demanda se desplaza hacia la izquierda",
         "Que suben el ahorro y la inversión al mismo tiempo",
-        "Que es trampa: la tasa es el PRECIO, y un cambio de precio no desplaza ninguna curva"
+        "Que es trampa: la tasa es el precio, y un cambio de precio no desplaza ninguna curva"
       ],
       "correcta": 3,
       "explicacion": "El precio solo genera un movimiento a lo largo de las curvas. Y partiendo del equilibrio, una tasa más alta deja un exceso de ahorro sobre la inversión que la empuja de vuelta. Para que la tasa cambie de verdad, primero se tiene que desplazar alguna curva."
@@ -113,7 +113,7 @@
       "nivel": "comprension",
       "enunciado": "JEFE 2/3. Se aprueba un nuevo retiro de fondos de las AFP.\n\n¿Qué le pasa al crecimiento del país?",
       "opciones": [
-        "DEPENDE de qué se haga con ese dinerito: si se va en consumo, cae el ahorro nacional y con él la inversión",
+        "Depende de qué se haga con ese dinerito: si se va en consumo, cae el ahorro nacional y con él la inversión",
         "Crece más, seguro: hay más plata circulando",
         "Crece menos, seguro, sin ninguna otra consideración",
         "No pasa nada: las AFP no son parte de este mercado"
@@ -129,7 +129,7 @@
         "La oferta, porque son familias y las familias son las que ahorran",
         "Nada: las familias no piden préstamos en este mercado",
         "Solo se mueve la tasa; las curvas se quedan donde están",
-        "La DEMANDA se desplaza a la derecha: acá las familias están del lado del que pide prestado"
+        "La demanda se desplaza a la derecha: acá las familias están del lado del que pide prestado"
       ],
       "correcta": 3,
       "explicacion": "Es el caso especial. Normalmente las familias son la oferta porque son las que ahorran, pero cuando se prestan para una casa, un auto o un proyecto entran del lado de la demanda. Más gente pidiendo prestado corre la demanda a la derecha, y con eso suben la tasa y los fondos prestables."

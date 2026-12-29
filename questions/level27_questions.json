@@ -22,7 +22,7 @@
       "nivel": "comprension",
       "enunciado": "Una economía entra en recesión: el PBI real cae por debajo del potencial.\n\n¿Qué le pasa a la tasa de desempleo, y cómo se llama esa relación?",
       "opciones": [
-        "Sube, y la tasa de desempleo es CONTRACÍCLICA: se mueve al revés que el PBI real",
+        "Sube, y la tasa de desempleo es contracíclica: se mueve al revés que el PBI real",
         "Baja, porque en recesión las empresas abaratan y terminan contratando más gente",
         "Sube, y se dice que es procíclica, porque acompaña al ciclo económico del país",
         "No se mueve: el desempleo depende del salario mínimo y no del nivel de producción"
@@ -77,7 +77,7 @@
         "0%, porque pleno empleo quiere decir que todo el que quiere trabajar está trabajando",
         "4%, que es el cíclico, lo único que queda en pie cuando la economía se normaliza",
         "10%, la suma de los tres, porque llegar al potencial no borra ninguna de las tres",
-        "6%: el cíclico se hace 0, pero quedan el friccional y el estructural, la TASA NATURAL"
+        "6%: el cíclico se hace 0, pero quedan el friccional y el estructural, la tasa natural"
       ],
       "correcta": 3,
       "explicacion": "TASA NATURAL = friccional + estructural, y es la que sobrevive al pleno empleo. Pleno empleo NO es cero desempleo: significa que el PBI real igualó al potencial y por eso el componente CÍCLICO se hace cero. Siempre va a haber gente cambiando de trabajo o recapacitándose."
@@ -116,7 +116,7 @@
         "Paola, porque pasar de subempleado a adecuado agranda la fuerza laboral del país",
         "Francisco, porque el que deja de estar desempleado sale de la población inactiva",
         "Los dos, porque cualquier mejora del empleo hace crecer al PEA y achica los inactivos",
-        "Ninguno: las dos políticas mueven gente DENTRO del PEA, sin tocar sus totales"
+        "Ninguno: las dos políticas mueven gente dentro del PEA, sin tocar sus totales"
       ],
       "correcta": 3,
       "explicacion": "El subempleado ya es ocupado y el desempleado abierto ya es PEA: las dos políticas cambian la COMPOSICIÓN del PEA, no su tamaño, y los inactivos son NO PEA, así que tampoco se mueven. Lo que sí mejora es la CALIDAD del empleo, que es el argumento correcto."

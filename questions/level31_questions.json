@@ -38,7 +38,7 @@
         "Y = 480 igual, porque con el salario trabado la producción tampoco se mueve",
         "Y = 120 − 1000/P, que es el empleo que resulta con ese salario clavado",
         "Y = 2(250)(4) = 2000, reemplazando el salario directo en la función de producción",
-        "Y = 960 − 8000/P: el W entra en la DEMANDA laboral y el L queda en función de P"
+        "Y = 960 − 8000/P: el W entra en la demanda laboral y el L queda en función de P"
       ],
       "correcta": 3,
       "explicacion": "Acá solo se usa la DEMANDA laboral, porque el salario ya está fijado y la oferta no manda. De Ld = 120 − 4(250/P) sale L = 120 − 1000/P. Y ese L entra en Y = 2LK: Y = 8(120 − 1000/P) = 960 − 8000/P. La última opción es el EMPLEO, no el producto: falta pasarlo por la función de producción."
@@ -49,8 +49,8 @@
       "enunciado": "Cuarta fase. Se dibujan las tres curvas y se mira dónde cae el cruce de la demanda agregada con la oferta de corto plazo.\n\n¿Cómo se distingue una brecha recesiva de una inflacionaria?",
       "opciones": [
         "Por el nivel de precios: si P está alto es inflacionaria y si está bajo es recesiva",
-        "Por la pendiente de la DA: más empinada es recesiva y más plana es inflacionaria",
-        "Recesiva si produce por DEBAJO del potencial; si lo pasa, inflacionaria",
+        "Por la pendiente de la da: más empinada es recesiva y más plana es inflacionaria",
+        "Recesiva si produce por debajo del potencial; si lo pasa, inflacionaria",
         "No se distinguen: cualquier desvío del pleno empleo cuenta como brecha recesiva"
       ],
       "correcta": 2,
@@ -63,8 +63,8 @@
       "opciones": [
         "Se le suma al gasto la diferencia entre 820 y 480, o sea 340 de gasto extra",
         "Se reemplaza el P del quiebre y se despeja la Y, que ya da el gasto que falta",
-        "Se copia la DA dejando el G como incógnita y se meten el P e Y del quiebre",
-        "No se puede con política fiscal: para mover la DA hace falta el banco central"
+        "Se copia la da dejando el G como incógnita y se meten el P e Y del quiebre",
+        "No se puede con política fiscal: para mover la da hace falta el banco central"
       ],
       "correcta": 2,
       "explicacion": "La receta es dejar el G como la única incógnita. Se vuelve a escribir la DA sin reemplazar el gasto, se meten adentro el precio y el producto del punto de quiebre, y se despeja. Lo que sale es el gasto que HACE FALTA; restándole el gasto inicial queda cuánto hay que moverlo, que puede ser para arriba o para abajo según la brecha."

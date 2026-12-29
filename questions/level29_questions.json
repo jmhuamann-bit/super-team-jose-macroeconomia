@@ -35,8 +35,8 @@
       "nivel": "aplicacion",
       "enunciado": "Una economía tiene y = √k (o sea α = 0,5 y A = 1), ahorra el 40% y su capital se deprecia 3% al año. Hoy su k* es 25.\n\nSi la población pasa de crecer 5% a crecer 2%, ¿qué pasa con la recta de depreciación y con el k*?",
       "opciones": [
-        "Se inclina MENOS y el k* sube de 25 a 64, porque el cruce con s·y se corre a la derecha",
-        "Se inclina MÁS y el k* cae de 25 a 6,25: con menos gente se repone capital más lento",
+        "Se inclina menos y el k* sube de 25 a 64, porque el cruce con s·y se corre a la derecha",
+        "Se inclina más y el k* cae de 25 a 6,25: con menos gente se repone capital más lento",
         "La recta no se toca: con la población se mueve la curva de ahorro, no la de depreciación",
         "Se inclina menos, pero el k* queda en 25: la pendiente no decide dónde cae el cruce"
       ],
@@ -51,7 +51,7 @@
         "La pendiente sí le baja, pero el k* no se mueve: el cruce lo fija la curva de ahorro",
         "Sí: si se deprecia más hay que reponer más, y el capital termina asentándose más alto",
         "Se equivoca en el número: el k* cae a 12,5, porque δ se multiplicó por dos",
-        "Se equivoca en las dos cosas: la recta se EMPINA, y el k* se desploma de 25 a 6,25"
+        "Se equivoca en las dos cosas: la recta se empina, y el k* se desploma de 25 a 6,25"
       ],
       "correcta": 3,
       "explicacion": "Pablo se equivoca dos veces. Primero en el dibujo: δ está sumando dentro de la pendiente (n+δ+g), así que si sube, la recta se EMPINA, no se acuesta. Y segundo en la conclusión: una recta más empinada corta a s·y más a la izquierda. (n+δ+g) pasa de 0,08 a 0,16, y k* = (0,4/0,16)² = 6,25. Ojo con la trampa de pensar que el doble de depreciación deja la mitad de capital: cae a la CUARTA parte."
@@ -62,7 +62,7 @@
       "enunciado": "Una economía sube su tasa de ahorro de 20% a 40% y no cambia nada más: misma tecnología, misma población, misma depreciación.\n\n¿Qué consigue en el largo plazo?",
       "opciones": [
         "El doble de capital y el doble de producto, porque la tasa de ahorro se multiplicó por dos",
-        "Un NIVEL más alto —k* de 6,25 a 25 y y* de 2,5 a 5— pero después vuelve a crecer 0%",
+        "Un nivel más alto —k* de 6,25 a 25 y y* de 2,5 a 5— pero después vuelve a crecer 0%",
         "Crecer para siempre más rápido, porque cada año destina una parte mayor a invertir",
         "Nada en el largo plazo: el ahorro solo reparte distinto el ingreso entre consumo e inversión"
       ],
@@ -87,7 +87,7 @@
       "nivel": "aplicacion",
       "enunciado": "Entre 1951 y 1963 Italia creció casi 6% al año, con un pico de 8,3% en 1961; hoy crece casi nada. Japón, Corea del Sur y Singapur hicieron lo mismo: arrancaron muy abajo y corrieron.\n\n¿Cómo se ve eso en el gráfico de Solow?",
       "opciones": [
-        "Arrancaron MUY por debajo de su k*, y ahí el ahorro le saca mucha ventaja a la depreciación",
+        "Arrancaron muy por debajo de su k*, y ahí el ahorro le saca mucha ventaja a la depreciación",
         "Les fue subiendo la tasa de ahorro año tras año, y por eso el k* se les corría a la derecha",
         "Arrancaron por encima de su k* y bajaron hasta él, que es el tramo donde más rápido se crece",
         "Tuvieron más progreso técnico que el resto: la única manera de crecer rápido es que suba A"
@@ -115,7 +115,7 @@
       "opciones": [
         "Milán 5 y Nápoles 2,5, que es el producto por persona que deja cada tasa",
         "Milán 25 y Nápoles 12,5: el capital de estado estacionario va en proporción al ahorro",
-        "Milán 25 y Nápoles 6,25: ahorrar el doble le deja CUATRO veces el capital por persona",
+        "Milán 25 y Nápoles 6,25: ahorrar el doble le deja cuatro veces el capital por persona",
         "Los dos 25: con la misma función y la misma depreciación, el estado estacionario coincide"
       ],
       "correcta": 2,

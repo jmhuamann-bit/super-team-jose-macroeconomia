@@ -9,7 +9,7 @@
       "nivel": "comprension",
       "enunciado": "En Economía 1 trabajaste el mercado de bienes: ahí la demanda la hacen las familias y la oferta las empresas. En el mercado LABORAL se invierte, y hay un dato que te deja saber siempre quién es quién: la demanda es la que PAGA.\n\n¿Quién demanda y quién ofrece en el mercado de trabajo?",
       "opciones": [
-        "Las EMPRESAS demandan trabajo, porque son las que pagan el salario; las FAMILIAS lo ofrecen, porque son las que ponen las horas",
+        "Las empresas demandan trabajo, porque son las que pagan el salario; las familias lo ofrecen, porque son las que ponen las horas",
         "Las familias demandan trabajo, porque son las que necesitan el empleo; las empresas lo ofrecen, porque son las que tienen los puestos",
         "Las dos cosas las hacen las empresas: demandan trabajo y ofrecen puestos al mismo tiempo",
         "Depende del sector: en servicios demanda la familia y en manufactura demanda la empresa"
@@ -24,7 +24,7 @@
       "opciones": [
         "25 y 20 soles: el aporte es directamente lo que produce cada trabajador",
         "45 y 45 soles, porque el aporte de cada trabajador se mide sobre la producción total acumulada",
-        "2 500 y 2 000 soles. Esa medida es el VALOR DE LA PRODUCTIVIDAD MARGINAL, y se calcula VPMgL = PMgL × P",
+        "2 500 y 2 000 soles. Esa medida es el valor de la productividad marginal, y se calcula VPMgL = PMgL × P",
         "0,25 y 0,20 soles, porque hay que dividir lo que produce entre el precio del uniforme"
       ],
       "correcta": 2,
@@ -48,8 +48,8 @@
       "nivel": "comprension",
       "enunciado": "Si vas cambiando el salario y anotas cuántos trabajadores contrata El Choche, sale esto:\n\nw = 500 → L = 1 · w = 400 → L = 2 · w = 300 → L = 3 · w = 200 → L = 4 · w = 100 → L = 5\n\n¿Qué curva acabas de dibujar, y por qué baja?",
       "opciones": [
-        "La curva de OFERTA laboral, y baja porque a menor salario hay menos gente dispuesta a trabajar",
-        "La curva de DEMANDA LABORAL, que es la misma curva del VPMgL. Baja por los rendimientos decrecientes, y la causa de eso es la capacidad limitada del capital",
+        "La curva de oferta laboral, y baja porque a menor salario hay menos gente dispuesta a trabajar",
+        "La curva de demanda laboral, que es la misma curva del VPMgL. Baja por los rendimientos decrecientes, y la causa de eso es la capacidad limitada del capital",
         "La curva de producción total, y baja porque la empresa se va quedando sin insumos para producir",
         "La curva de demanda laboral, y baja porque los primeros trabajadores contratados son los más capacitados y los que entran después rinden menos"
       ],
@@ -77,7 +77,7 @@
         "El empleo sube a 5 trabajadores, porque con mejor sueldo la gente rinde más, y el PMgL sube junto con ellos",
         "El empleo no cambia, porque la empresa ya tenía contratado a todo su personal",
         "El empleo baja a 3 trabajadores, y además el PMgL baja, porque la empresa ahora va a exigir más por el mismo sueldo",
-        "El empleo baja a 3 trabajadores, porque el cuarto aporta 200 y costaría 300. Pero el PMgL NO cambia: depende del capital y la tecnología, no del salario"
+        "El empleo baja a 3 trabajadores, porque el cuarto aporta 200 y costaría 300. Pero el PMgL no cambia: depende del capital y la tecnología, no del salario"
       ],
       "correcta": 3,
       "explicacion": "Subir el salario mínimo genera más desempleo. Y ojo con la segunda parte: el mínimo mueve el PUNTO sobre la curva, no la curva. Para desplazarla tendría que cambiar K, la tecnología o el precio."
@@ -88,7 +88,7 @@
       "enunciado": "Para escribir la ecuación de la demanda laboral hay dos versiones: en términos NOMINALES, w = PMgL × P; y en términos REALES, w/P = PMgL.\n\nTe dan PMgL = 2·L^(−0,3)·K^(0,3) con K = 1, y no te dan ningún precio. ¿Qué demanda te están pidiendo y cuál es?",
       "opciones": [
         "La nominal, w = 2·L^(−0,3), porque la demanda laboral siempre se expresa en dinero",
-        "La REAL, justamente porque no te dan ningún precio: w/P = 2·L^(−0,3)",
+        "La real, justamente porque no te dan ningún precio: w/P = 2·L^(−0,3)",
         "Ninguna de las dos se puede hallar sin conocer el precio del producto",
         "La real, pero queda w/P = 2·L^(0,3), porque al despejar el exponente cambia de signo"
       ],
@@ -115,7 +115,7 @@
       "opciones": [
         "El salario es 24, y la demanda sale decreciente como en todos los casos anteriores",
         "El salario es 0,375, y la demanda sale vertical, o sea perfectamente inelástica",
-        "El salario es 3, porque PMgL = 3/8 = 0,375 y w = 0,375 × 8. Y como el PMgL es constante, la demanda laboral sale HORIZONTAL: perfectamente elástica",
+        "El salario es 3, porque PMgL = 3/8 = 0,375 y w = 0,375 × 8. Y como el PMgL es constante, la demanda laboral sale horizontal: perfectamente elástica",
         "No se puede hallar el salario: falta saber cuántas máquinas tiene la empresa"
       ],
       "correcta": 2,

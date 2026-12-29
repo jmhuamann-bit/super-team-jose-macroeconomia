@@ -24,7 +24,7 @@
       "opciones": [
         "No pasa nada en ninguna: el número de trabajadores no es un factor de crecimiento",
         "Se desplazan las dos: la OA LP a la derecha y también la función de producción",
-        "Se desplaza la OA LP a la derecha, y sobre la función de producción se MUEVE a lo largo",
+        "Se desplaza la OA LP a la derecha, y sobre la función de producción se mueve a lo largo",
         "Se desplaza solo la función de producción; la OA LP la fija la tasa natural de desempleo"
       ],
       "correcta": 2,
@@ -37,7 +37,7 @@
       "opciones": [
         "La tasa natural de desempleo, que junta la parte friccional con la estructural",
         "El número de trabajadores, que en el corto plazo todavía no alcanza a ajustarse",
-        "Los cambios TEMPORALES en los costos, como el precio del petróleo o el gas",
+        "Los cambios temporales en los costos, como el precio del petróleo o el gas",
         "El nivel de precios, que es lo único que distingue al corto plazo del largo"
       ],
       "correcta": 2,
@@ -74,7 +74,7 @@
       "nivel": "aplicacion",
       "enunciado": "El punto de quiebre entre las dos ofertas está en P = 30 e Y = 30. La demanda agregada es Y = −P + 5 + G, y hoy el gasto es G = 5.\n\n¿Qué política hace falta y de cuánto?",
       "opciones": [
-        "Expansiva de 50: se necesita G = 55 para que la DA pase por ese punto",
+        "Expansiva de 50: se necesita G = 55 para que la da pase por ese punto",
         "Expansiva de 55, que es el gasto que hay que poner para llegar al quiebre",
         "Contractiva de 50: con el gasto actual la demanda ya pasa por encima del punto",
         "Ninguna: con G = 5 la demanda ya cruza justo en el punto de quiebre"
@@ -115,7 +115,7 @@
       "opciones": [
         "100 en los dos plazos: el desplazamiento de la curva es la suba del producto",
         "100 en el corto y 40 en el largo, porque el ajuste se come una parte del empujón",
-        "40 en el corto plazo y CERO en el largo: el resto del empujón se va a precios",
+        "40 en el corto plazo y cero en el largo: el resto del empujón se va a precios",
         "Cero en los dos plazos, porque la oferta de largo plazo es vertical desde el principio"
       ],
       "correcta": 2,

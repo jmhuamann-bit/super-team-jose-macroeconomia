@@ -22,7 +22,7 @@
       "nivel": "comprension",
       "enunciado": "La tasa de encaje de M1 se calcula como r = R/Dv, pero la de M2 se calcula distinto.\n\n¿Cómo se calcula y por qué?",
       "opciones": [
-        "Como r̄ = R/Dt, con Dt = Dv + Q, porque en M2 sí existe el cuasidinero; a esa también se le dice TASA DE ENCAJE IMPLÍCITA",
+        "Como r̄ = R/Dt, con Dt = Dv + Q, porque en M2 sí existe el cuasidinero; a esa también se le dice tasa de encaje implícita",
         "Igual que la de M1, porque el encaje siempre se aplica sobre los depósitos a la vista",
         "Como r̄ = R/B, porque en M2 lo que importa es la base monetaria",
         "Como r̄ = R/C, porque el cuasidinero se compara contra el circulante"
@@ -51,7 +51,7 @@
         "Dos en los dos casos: salir del país o no, y banco o mano",
         "Tres en M1 y dos en M2",
         "Una sola en cada uno: depositar o no depositar",
-        "DOS en M1 (si el dinero sale del país o no, y si va al banco o queda en la mano) y TRES en M2, porque se agrega si lo depositado va a la cuenta de ahorro o al débito"
+        "Dos en M1 (si el dinero sale del país o no, y si va al banco o queda en la mano) y tres en M2, porque se agrega si lo depositado va a la cuenta de ahorro o al débito"
       ],
       "correcta": 3,
       "explicacion": "La tercera decisión es justamente la que hace aparecer el cuasidinero, y por eso M2 tiene su propio multiplicador y su propio encaje."
@@ -61,7 +61,7 @@
       "nivel": "comprension",
       "enunciado": "La demanda real de dinero se escribe como Md/P = L₀ + kY − h·i.\n\n¿Qué son «k» y «h», y con qué signo entra cada uno?",
       "opciones": [
-        "Son PENDIENTES: «k» es la sensibilidad al producto y entra SUMANDO; «h» es la sensibilidad a la tasa de interés y entra RESTANDO",
+        "Son pendientes: «k» es la sensibilidad al producto y entra sumando; «h» es la sensibilidad a la tasa de interés y entra restando",
         "Son elasticidades, y las dos entran sumando",
         "«k» es la sensibilidad a la tasa y «h» al producto, las dos restando",
         "Son constantes fijas que no dependen de nada: solo mueven la curva hacia arriba o abajo"
@@ -76,7 +76,7 @@
       "opciones": [
         "Que la base siempre es 100 y que el multiplicador siempre es 1,5",
         "Que la demanda siempre se escribe en términos nominales y la oferta en reales",
-        "Que si no te dan el nivel de precios se asume P = 1; y que si la demanda viene con la tasa REAL hay que pasarla a NOMINAL con Fisher antes de igualar",
+        "Que si no te dan el nivel de precios se asume P = 1; y que si la demanda viene con la tasa real hay que pasarla a nominal con Fisher antes de igualar",
         "Que la tasa de equilibrio nunca puede ser mayor a 10 y que el producto siempre se da como dato"
       ],
       "correcta": 2,
@@ -88,7 +88,7 @@
       "enunciado": "Un alumno tiene la oferta nominal Ms = 300 y la demanda real Md/P = 900 + 0,2Y − 3 000r, con un nivel de precios P = 2. Iguala directamente 300 = 900 + 0,2Y − 3 000r.\n\n¿Qué hizo mal?",
       "opciones": [
         "Nada: la oferta y la demanda se igualan tal como vienen",
-        "Igualó la oferta NOMINAL con la demanda REAL. Antes tenía que dividir la oferta entre P, o sea usar 300/2 = 150",
+        "Igualó la oferta nominal con la demanda real. Antes tenía que dividir la oferta entre P, o sea usar 300/2 = 150",
         "Se olvidó de multiplicar la demanda por el nivel de precios",
         "Debió sumar el nivel de precios a los dos lados"
       ],
@@ -100,7 +100,7 @@
       "nivel": "aplicacion",
       "enunciado": "En una economía la función de producción es Y = 10·K·L, y hay 10 trabajadores y 5 máquinas. La demanda es Md/P = 5Y − 200i.\n\n¿Cuál es el primer paso y qué resultado da?",
       "opciones": [
-        "Hallar el PRODUCTO: Y = 10 × 5 × 10 = 500, así que la demanda queda 2 500 − 200i",
+        "Hallar el producto: Y = 10 × 5 × 10 = 500, así que la demanda queda 2 500 − 200i",
         "Igualar de frente oferta y demanda: el producto no hace falta",
         "Hallar el producto como 10 + 5 + 10 = 25",
         "Hallar la tasa de interés primero y después el producto"
@@ -128,7 +128,7 @@
       "opciones": [
         "La OMA de venta baja la tasa, y sin bancos privados la tasa también bajaría",
         "La OMA de venta no afecta la tasa, y sin bancos privados la oferta subiría",
-        "La OMA de VENTA esteriliza, así que la oferta cae y la tasa SUBE; y sin bancos privados el multiplicador caería a 1, la oferta pasaría de 150 a 100 —tendría que caer en 50— y la tasa quedaría en 12",
+        "La OMA de venta esteriliza, así que la oferta cae y la tasa sube; y sin bancos privados el multiplicador caería a 1, la oferta pasaría de 150 a 100 —tendría que caer en 50— y la tasa quedaría en 12",
         "La OMA de venta sube la tasa, y sin bancos privados la oferta se mantendría en 150"
       ],
       "correcta": 2,

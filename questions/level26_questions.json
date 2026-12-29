@@ -11,8 +11,8 @@
       "opciones": [
         "6 332 960 · 1 583 240 · 2 374 860, sacándole el 80% al PET para llegar a la población",
         "9 895 250 · 1 979 050 · 2 374 860: el 30% del PET es la gente que no es activa",
-        "9 895 250 · 1 979 050 · 5 541 340, porque el PET se DIVIDE entre 0,8 y el PEA es 30%",
-        "Falta saber cuántos buscan trabajo de verdad para poder separar el PEA del NO PEA"
+        "9 895 250 · 1 979 050 · 5 541 340, porque el PET se divide entre 0,8 y el PEA es 30%",
+        "Falta saber cuántos buscan trabajo de verdad para poder separar el PEA del no PEA"
       ],
       "correcta": 2,
       "explicacion": "Los dos primeros niveles son puras restas: Población = PET + NO PET, y PET = PEA + NO PEA. Si el PET es el 80% de la población, la población sale DIVIDIENDO entre 0,8, no multiplicando. Y el 30% del PET es el PEA, así que el otro 70% es el NO PEA."
@@ -22,7 +22,7 @@
       "nivel": "comprension",
       "enunciado": "Tres vecinos de la misma cuadra:\n\nI. Thandi tiene trabajo en una viña\nII. Sipho no tiene y manda currículums todas las semanas\nIII. Lerato buscó dos años, no encontró y ya dejó de buscar\n\n¿Dónde va cada uno en el esquema?",
       "opciones": [
-        "I ocupado y II desempleo abierto, los dos en el PEA; III desempleo OCULTO, que es NO PEA",
+        "I ocupado y II desempleo abierto, los dos en el PEA; III desempleo oculto, que es no PEA",
         "Los tres están en el PEA: tener trabajo o no tenerlo no te saca de la fuerza laboral",
         "I ocupado en el PEA; II y III desempleo abierto, porque ninguno de los dos tiene trabajo",
         "I y II en el PEA; III es inactivo pleno, porque ya no quiere trabajar y por eso no busca"
@@ -88,7 +88,7 @@
       "enunciado": "Datos de Lima, en millones: población 11 · PET 8 · el PEA es el 50% de la población · desempleo abierto 0,4 · los inactivos plenos son el 60% del NO PEA · subempleo total 2,3.\n\n¿Cuánto son los adecuadamente empleados, el desempleo oculto y la tasa de desempleo?",
       "opciones": [
         "2,8 · 1,0 · 7,27%, bajando el esquema nivel por nivel y restando lo que ya se conoce",
-        "5,1 · 1,5 · 5,00%, tomando como desempleo oculto a los inactivos plenos del NO PEA",
+        "5,1 · 1,5 · 5,00%, tomando como desempleo oculto a los inactivos plenos del no PEA",
         "2,8 · 1,5 · 3,64%, sacando la tasa de desempleo sobre la población total del distrito",
         "No alcanza: sin saber cuántos son cesantes no se puede cerrar el esquema de niveles"
       ],
@@ -114,8 +114,8 @@
       "enunciado": "Hay 33 millones de personas. El 25% no tiene edad para trabajar y 1,2 millones son inactivos plenos. El desempleo abierto del año pasado era 1,5 millones y este año subió 8,5%, lo que equivale al 7,3% del PEA.\n\n¿Cuánto es el desempleo oculto?",
       "opciones": [
         "1,20 millones, que son los mismos inactivos plenos que ya traía el enunciado",
-        "2,46 millones, que es todo el NO PEA que queda al restarle el PEA al PET",
-        "1,26 millones: el NO PEA da 2,46 y de ahí se restan los 1,2 inactivos plenos",
+        "2,46 millones, que es todo el no PEA que queda al restarle el PEA al PET",
+        "1,26 millones: el no PEA da 2,46 y de ahí se restan los 1,2 inactivos plenos",
         "0,13 millones, que es lo que creció el desempleo abierto de un año para el otro"
       ],
       "correcta": 2,

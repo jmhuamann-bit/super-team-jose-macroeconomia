@@ -10,7 +10,7 @@
       "enunciado": "En el MERCADO DE FONDOS PRESTABLES (el mercado de préstamos), ¿quién es la demanda y quién la oferta?",
       "opciones": [
         "La demanda son las familias que ahorran; la oferta, las empresas",
-        "La demanda son las EMPRESAS que piden prestado para invertir; la oferta, las familias y el gobierno que ahorran",
+        "La demanda son las empresas que piden prestado para invertir; la oferta, las familias y el gobierno que ahorran",
         "Los dos lados son bancos: uno presta y el otro cobra",
         "La demanda es el gobierno y la oferta el Banco Central"
       ],
@@ -22,9 +22,9 @@
       "nivel": "reconocimiento",
       "enunciado": "¿Cuál es el precio de este mercado, y por qué ese y no el otro?",
       "opciones": [
-        "La tasa NOMINAL, porque es la que figura en el contrato del préstamo",
+        "La tasa nominal, porque es la que figura en el contrato del préstamo",
         "El monto prestado, porque mientras más grande, más caro",
-        "La tasa de interés REAL, porque descuenta la inflación y dice cuánto se va a poder comprar de verdad",
+        "La tasa de interés real, porque descuenta la inflación y dice cuánto se va a poder comprar de verdad",
         "El PBI, porque es lo que mide toda la economía"
       ],
       "correcta": 2,
@@ -76,7 +76,7 @@
       "opciones": [
         "Los dos suben: hay más plata dando vueltas",
         "El consumo sube y la inversión baja",
-        "Los dos BAJAN: te pagan más por prestar (consumes menos) y te cobran más por pedir prestado (inviertes menos)",
+        "Los dos bajan: te pagan más por prestar (consumes menos) y te cobran más por pedir prestado (inviertes menos)",
         "Ninguno se mueve: la tasa solo afecta al gobierno"
       ],
       "correcta": 2,
@@ -129,7 +129,7 @@
         "Superávit fiscal: le suma 400 al ahorro nacional",
         "Déficit fiscal, pero el ahorro nacional no se entera: ahí solo cuentan las familias",
         "No se puede saber sin conocer primero la inversión",
-        "Déficit fiscal: el ahorro público es −400 y le RESTA 400 al ahorro nacional"
+        "Déficit fiscal: el ahorro público es −400 y le resta 400 al ahorro nacional"
       ],
       "correcta": 3,
       "explicacion": "Gasta más de lo que recauda, así que el ahorro público T − G = −400. Ese menos entra completo al ahorro nacional, y en una economía cerrada es el ahorro nacional —privado más público— el que financia toda la inversión."

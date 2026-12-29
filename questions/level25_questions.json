@@ -35,7 +35,7 @@
       "nivel": "aplicacion",
       "enunciado": "Se inaugura una línea nueva del Subte y los trabajadores de la zona pasan a gastar un 95% menos en transporte para llegar a sus trabajos.\n\n¿Qué pasa con el salario de reserva y con la oferta laboral?",
       "opciones": [
-        "El salario de reserva BAJA y la oferta se expande: ir a trabajar ahora cuesta menos",
+        "El salario de reserva baja y la oferta se expande: ir a trabajar ahora cuesta menos",
         "El salario de reserva sube, porque viajar mejor hace que la gente se valore más y pida más",
         "El salario de reserva no cambia: lo fija el gobierno y el transporte no entra en esa cuenta",
         "La oferta no se mueve y lo que se desplaza es la demanda, porque la empresa ahorra en pasajes"
@@ -51,7 +51,7 @@
         "No pasa nada en el laboral: son dos mercados distintos y cada uno tiene su equilibrio",
         "La oferta laboral se contrae, porque al haber menos consumo las familias se retiran del mercado",
         "La demanda laboral se expande, porque la empresa necesita vendedores para colocar lo que no sale",
-        "La demanda laboral se CONTRAE: es una demanda DERIVADA de la demanda de bienes"
+        "La demanda laboral se contrae: es una demanda derivada de la demanda de bienes"
       ],
       "correcta": 3,
       "explicacion": "El empresario primero mira a su clientela y decide cuánto le conviene producir; recién ahí decide a cuántos contratar. Por eso la demanda laboral es DERIVADA: si cae la de bienes, arrastra a la de trabajo."
@@ -63,7 +63,7 @@
       "opciones": [
         "Solo la III, porque el salario es el costo directo de contratar y es lo que mira la empresa",
         "Las tres, porque las tres cambian las condiciones en las que la empresa decide contratar",
-        "La I y la II la expanden; la III NO la desplaza, solo mueve el punto sobre la curva",
+        "La I y la II la expanden; la III no la desplaza, solo mueve el punto sobre la curva",
         "Solo la I, porque el precio del bien pertenece al mercado de bienes y no al laboral"
       ],
       "correcta": 2,
@@ -88,7 +88,7 @@
       "enunciado": "En Orán pasaron tres cosas a la vez: muchos extranjeros en edad de trabajar fueron desalojados, varias plantas cerraron para siempre, y el gobierno dio una transferencia incondicional a todos los trabajadores.\n\nRambert ve que los salarios CAYERON y dice que no puede ser, porque «solo se contrajo la oferta». ¿Qué pasó?",
       "opciones": [
         "Rambert tiene razón y el dato está mal: con la oferta contraída el salario solo puede subir",
-        "Se contrajeron las DOS: el cierre de plantas contrajo la demanda y pesó más que la oferta",
+        "Se contrajeron las dos: el cierre de plantas contrajo la demanda y pesó más que la oferta",
         "Se expandió la oferta con la transferencia, y por eso el salario terminó cayendo igual",
         "Se contrajo solo la demanda: los desalojos no tocan la oferta porque eran extranjeros"
       ],
@@ -113,7 +113,7 @@
       "nivel": "comprension",
       "enunciado": "México tiene un salario mínimo FIJADO POR ENCIMA del salario de equilibrio. En ese contexto llegan trabajadores migrantes y la oferta laboral se expande.\n\n¿Qué pasa con el salario y con el empleo?",
       "opciones": [
-        "El salario no se mueve porque el mínimo ya está arriba, y lo que crece es el DESEMPLEO",
+        "El salario no se mueve porque el mínimo ya está arriba, y lo que crece es el desempleo",
         "El salario cae hasta el nuevo equilibrio y por eso las empresas contratan a más gente",
         "El salario sube, porque llega gente más calificada y las empresas compiten por tomarla",
         "No cambia nada, porque con un salario mínimo vigente el mercado ya no reacciona a nada"

@@ -11,7 +11,7 @@
       "opciones": [
         "Sube, porque también subieron los impuestos",
         "Se queda igual: los dos aumentos se compensan",
-        "CAE: Δ(T − G) = ΔT − ΔG < 0, así que el déficit fiscal aumenta",
+        "Cae: Δ(T − G) = ΔT − ΔG < 0, así que el déficit fiscal aumenta",
         "No se puede saber sin conocer el producto"
       ],
       "correcta": 2,
@@ -35,10 +35,10 @@
       "nivel": "comprension",
       "enunciado": "COMENTE 2. Juntando las dos partes queda ΔAhorro nacional = PMC · ΔT − ΔG, que siempre sale negativo porque ΔG > ΔT.\n\n¿Qué pasa si la PMC es MÁS ALTA?",
       "opciones": [
-        "La caída del ahorro nacional es MAYOR",
+        "La caída del ahorro nacional es mayor",
         "No cambia nada: la PMC no entra en el resultado",
         "El ahorro nacional pasa a subir",
-        "La caída del ahorro nacional es MENOR"
+        "La caída del ahorro nacional es menor"
       ],
       "correcta": 3,
       "explicacion": "Con una PMC alta, cuando les suben el impuesto las familias recortan sobre todo su CONSUMO, así que su ahorro casi no se mueve y el nacional aguanta mejor. Igual termina cayendo, porque ΔG > ΔT > PMC · ΔT."
@@ -50,7 +50,7 @@
       "opciones": [
         "En pirudólares: siempre conviene la moneda de afuera",
         "Da igual: la condición de paridad se está cumpliendo",
-        "En SOLES: el depósito en pirudólares, medido en soles, rinde 1 + 2 = 3 %, menos que el 6 %",
+        "En soles: el depósito en pirudólares, medido en soles, rinde 1 + 2 = 3 %, menos que el 6 %",
         "En pirudólares: 1 % + 2 % + 6 % = 9 %"
       ],
       "correcta": 2,
@@ -75,7 +75,7 @@
       "enunciado": "COMENTE 4. El BCRP viene interviniendo en el mercado cambiario para evitar que el sol se aprecie más, y en los medios dicen que eso es fijar el tipo de cambio.\n\n¿Es correcto?",
       "opciones": [
         "Sí: intervenir en el mercado es lo mismo que fijar",
-        "No: en un régimen FIJO hay un nivel anunciado, y acá no lo hay; además el sol se apreció. Esto es FLOTACIÓN SUCIA",
+        "No: en un régimen fijo hay un nivel anunciado, y acá no lo hay; además el sol se apreció. Esto es flotación sucia",
         "No: el Perú tiene flotación limpia y el BCRP no interviene nunca",
         "Sí, pero solo mientras dure la intervención"
       ],
@@ -103,7 +103,7 @@
         "La tasa sube a 20 y el ahorro cae a 1 000",
         "No cambia nada: el impuesto no entra a este mercado",
         "La tasa baja a 1,669 pero el ahorro se queda en 1 500",
-        "La tasa BAJA a 1,669 y el ahorro, que es igual a la inversión, SUBE a 1 916,571: al ministro le salió bien"
+        "La tasa baja a 1,669 y el ahorro, que es igual a la inversión, sube a 1 916,571: al ministro le salió bien"
       ],
       "correcta": 3,
       "explicacion": "Con T = 1 800 el ingreso disponible queda en 3 200: 5 000 = 40 + 0,649(3 200) − 20r + 2 000 − 50r + 1 000 = 5 116,8 − 70r, de donde r = 1,669. Reemplazas en la inversión: 2 000 − 50(1,669) = 1 916,571, que es también el nuevo ahorro nacional."
@@ -127,9 +127,9 @@
       "enunciado": "JEFE 3/3. EJERCICIO 2. En esa misma Piruland el gobierno aplica un control de capitales, los tenedores extranjeros se asustan y se llevan sus fondos: la SALIDA NETA DE CAPITALES queda en 300.\n\n¿Qué pasa con la tasa y con la inversión?",
       "opciones": [
         "Nada cambia: los capitales son ajenos al mercado de fondos prestables",
-        "La tasa BAJA a 11,93 y la inversión sube",
+        "La tasa baja a 11,93 y la inversión sube",
         "La tasa sube a 12,55 pero la inversión se queda en 628",
-        "La tasa SUBE a 12,55 y la inversión CAE a 380"
+        "La tasa sube a 12,55 y la inversión cae a 380"
       ],
       "correcta": 3,
       "explicacion": "Como XN = SNC, las exportaciones netas pasan de 50,25 a 300: 5 000 = 10 025 − 400,25r, de donde r = 12,55. Con esa tasa la inversión cae a 5 400 − 400(12,55) = 380 y el ahorro queda en 380 + 300 = 680. Más capitales saliendo es tasa más alta y menos inversión."

@@ -10,7 +10,7 @@
       "enunciado": "Dos conceptos que se parecen en el nombre y no son lo mismo: el salario de reserva (o de subsistencia) y el salario mínimo.\n\n¿Quién fija cada uno?",
       "opciones": [
         "Los dos los fija el gobierno, pero el de reserva se calcula por sector y el mínimo se aplica a toda la economía por igual",
-        "El de RESERVA lo deciden las familias, según lo que les cuesta poder ir a trabajar; el MÍNIMO lo dictamina el gobierno",
+        "El de reserva lo deciden las familias, según lo que les cuesta poder ir a trabajar; el mínimo lo dictamina el gobierno",
         "Los dos los fijan las empresas, porque son ellas las que pagan los sueldos y conocen sus costos",
         "El de reserva lo fija el gobierno con la canasta básica; el mínimo lo negocia cada familia con su empleador"
       ],
@@ -50,7 +50,7 @@
       "opciones": [
         "A los dos por igual, porque una ley de salario mínimo rige para toda la economía y no admite excepciones según cuánto gane cada uno",
         "A la Patrona, porque gana mucho más que el mínimo y eso obliga a la empresa a reajustar su planilla",
-        "A Mequetrefe, porque el mínimo quedó POR ENCIMA de su equilibrio; a la Patrona no, porque ya le pagan más",
+        "A Mequetrefe, porque el mínimo quedó por encima de su equilibrio; a la Patrona no, porque ya le pagan más",
         "A ninguno de los dos, porque el salario mínimo solo se aplica a los trabajadores que recién entran"
       ],
       "correcta": 2,
@@ -61,7 +61,7 @@
       "nivel": "comprension",
       "enunciado": "Ahora el gobierno prueba con un salario MÁXIMO. A la Patrona, que gana 20 000, le pone un techo de 500. A Mequetrefe, que gana 950, le pone un techo de 1 500.\n\n¿Cómo funciona el máximo comparado con el mínimo?",
       "opciones": [
-        "Es el espejo: muerde cuando queda POR DEBAJO del equilibrio. Le afecta a la Patrona y no a Mequetrefe",
+        "Es el espejo: muerde cuando queda por debajo del equilibrio. Le afecta a la Patrona y no a Mequetrefe",
         "Funciona igual que el mínimo: muerde cuando queda por encima del equilibrio, así que afecta a Mequetrefe",
         "No afecta a ninguno de los dos, porque los topes de salario no son exigibles a las empresas privadas",
         "Les afecta a los dos, porque todo control de precios desplaza las curvas de oferta y de demanda"
@@ -75,7 +75,7 @@
       "enunciado": "La demanda laboral de un sector es W = 10·L^0,5. El gobierno le aplica a la empresa un impuesto del 20% sobre el salario que paga.\n\n¿Cómo queda la demanda, y cuál es el error que marca el apunte?",
       "opciones": [
         "Queda W = 10·L^0,5 − 20, restándole al valor de la demanda los veinte puntos del impuesto que cobra el gobierno",
-        "Queda W = 8·L^0,5, porque un impuesto porcentual MULTIPLICA por (1 − 0,20)",
+        "Queda W = 8·L^0,5, porque un impuesto porcentual multiplica por (1 − 0,20)",
         "Queda W = 10·L^0,3, porque el impuesto se le descuenta directamente al exponente de la función de demanda",
         "Queda W = 12·L^0,5, porque el impuesto lo termina pagando el trabajador y eso empuja la curva hacia arriba"
       ],

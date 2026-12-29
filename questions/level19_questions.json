@@ -10,7 +10,7 @@
       "enunciado": "El BCR emite 100 soles y se los da a Goku. Goku los deposita en el banco. Llega Vegeta y el banco le presta esos 100. Al final Vegeta paga con 100 en efectivo y Goku paga con su tarjeta, donde siguen figurando sus 100.\n\n¿Cuánto dinero hay en esa economía?",
       "opciones": [
         "100, que es lo único que el BCR llegó a imprimir",
-        "200: los 100 que emitió el BCR más los 100 que CREÓ el banco comercial al prestar el depósito",
+        "200: los 100 que emitió el BCR más los 100 que creó el banco comercial al prestar el depósito",
         "0, porque el préstamo hay que devolverlo",
         "300, sumando la emisión, el depósito y el préstamo"
       ],
@@ -24,7 +24,7 @@
       "opciones": [
         "Se llama oferta monetaria, y el resto lo crea el mismo BCRP con una segunda emisión",
         "Se llama circulante, y el resto lo crean los ahorristas",
-        "Se llama BASE MONETARIA o emisión primaria, y el resto lo crean los BANCOS COMERCIALES al prestar",
+        "Se llama base monetaria o emisión primaria, y el resto lo crean los bancos comerciales al prestar",
         "Se llama cuasidinero, y el resto lo crea el Ministerio de Economía"
       ],
       "correcta": 2,
@@ -35,7 +35,7 @@
       "nivel": "reconocimiento",
       "enunciado": "Ordenando el dinero por LIQUIDEZ aparecen el circulante, el depósito a la vista y el cuasidinero.\n\n¿Qué es exactamente cada uno?",
       "opciones": [
-        "Circulante es el efectivo en la mano, el depósito a la vista es la cuenta corriente y el cuasidinero es la cuenta de AHORRO, que es la menos líquida de las tres",
+        "Circulante es el efectivo en la mano, el depósito a la vista es la cuenta corriente y el cuasidinero es la cuenta de ahorro, que es la menos líquida de las tres",
         "Circulante es la cuenta corriente, el depósito a la vista es el efectivo y el cuasidinero son los bonos",
         "Los tres son lo mismo, solo cambia el banco donde están",
         "Cuasidinero es el dinero falso que circula en la economía"
@@ -49,7 +49,7 @@
       "enunciado": "¿Qué incluye cada agregado monetario?",
       "opciones": [
         "M1 es solo el circulante y M2 es solo los depósitos",
-        "M1 = C + Dv, y M2 = M1 + el CUASIDINERO. Cada agregado más grande va sumando lo menos líquido",
+        "M1 = C + Dv, y M2 = M1 + el cuasidinero. Cada agregado más grande va sumando lo menos líquido",
         "M1 es la base monetaria y M2 el multiplicador",
         "M2 = C + Dv, y M1 le suma el cuasidinero"
       ],
@@ -88,7 +88,7 @@
       "enunciado": "Sobre la tasa de encaje, ¿cuál afirmación es correcta?",
       "opciones": [
         "Siempre es obligatoria: la fija el BCRP y el banco no puede agregar nada",
-        "Es la parte de los depósitos que el banco NO puede prestar, y tiene dos componentes: un encaje LEGAL obligatorio y un encaje VOLUNTARIO que el banco se autoimpone. En los problemas se suman",
+        "Es la parte de los depósitos que el banco no puede prestar, y tiene dos componentes: un encaje legal obligatorio y un encaje voluntario que el banco se autoimpone. En los problemas se suman",
         "Es el interés que el banco le cobra al que pide el préstamo",
         "Es la proporción de sus préstamos que el banco debe recuperar cada año"
       ],
@@ -100,10 +100,10 @@
       "nivel": "comprension",
       "enunciado": "El BCRP decide SUBIR la tasa de encaje.\n\n¿Qué pasa con el multiplicador bancario y con la oferta monetaria?",
       "opciones": [
-        "Los dos SUBEN, porque el banco tiene más dinero guardado",
+        "Los dos suben, porque el banco tiene más dinero guardado",
         "El multiplicador sube pero la oferta monetaria baja",
         "No pasa nada: el encaje no entra en la fórmula del multiplicador",
-        "Los dos BAJAN: con más encaje el banco presta menos, así que crea menos dinero secundario. El mb tiene relación INVERSA con c y con r"
+        "Los dos bajan: con más encaje el banco presta menos, así que crea menos dinero secundario. El mb tiene relación inversa con c y con r"
       ],
       "correcta": 3,
       "explicacion": "Es la herramienta clásica del banco central para enfriar la economía. Y la relación funciona igual con la preferencia por circulante: mientras más efectivo se guarda la gente bajo el colchón, menos puede prestar el banco."
@@ -114,7 +114,7 @@
       "enunciado": "Pregunta de examen: ¿qué pasaría con el multiplicador bancario si en una economía NO existieran los bancos privados?",
       "opciones": [
         "Sería infinito, porque nadie retiene encaje",
-        "Sería CERO y no habría dinero en la economía",
+        "Sería cero y no habría dinero en la economía",
         "Sería 1, y la oferta monetaria sería exactamente igual a la base monetaria",
         "Seguiría siendo mayor que 1, porque el BCRP igual multiplica"
       ],
@@ -153,7 +153,7 @@
       "enunciado": "En una CUENTA T de un banco, ¿qué va de cada lado?",
       "opciones": [
         "A la izquierda los depósitos de los clientes y a la derecha los préstamos",
-        "A la izquierda los ACTIVOS, o sea lo que el banco posee o usa (los préstamos colocados y el encaje), y a la derecha los PASIVOS, o sea lo que el banco debe (los depósitos)",
+        "A la izquierda los activos, o sea lo que el banco posee o usa (los préstamos colocados y el encaje), y a la derecha los pasivos, o sea lo que el banco debe (los depósitos)",
         "A la izquierda el dinero del BCRP y a la derecha el de los bancos",
         "A la izquierda las ganancias y a la derecha las pérdidas"
       ],
@@ -194,7 +194,7 @@
         "Cambia la base monetaria, y en los dos casos se toman dos decisiones",
         "No cambia nada: M1 y M2 usan el mismo multiplicador",
         "Cambia solo el nombre del BCRP por el de la banca comercial",
-        "Cambia el MULTIPLICADOR, porque ahora entra el cuasidinero y el encaje se mide sobre los depósitos TOTALES. En M1 son 2 decisiones y en M2 son 3: se agrega si lo depositado va a ahorro o a cuenta a la vista"
+        "Cambia el multiplicador, porque ahora entra el cuasidinero y el encaje se mide sobre los depósitos totales. En M1 son 2 decisiones y en M2 son 3: se agrega si lo depositado va a ahorro o a cuenta a la vista"
       ],
       "correcta": 3,
       "explicacion": "La base monetaria es la misma, la emite el BCRP igual. Lo que se ensancha es la definición de dinero: al meter el cuasidinero hay que decidir además qué parte del depósito se va al ahorro."

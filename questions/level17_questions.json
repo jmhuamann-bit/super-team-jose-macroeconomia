@@ -10,7 +10,7 @@
       "enunciado": "Desde 2025 II el curso cambió de estructura: se eliminaron Solow y Mercado Laboral, y entró Mercado de Dinero.\n\n¿Qué tema le toca al PARCIAL?",
       "opciones": [
         "Medición del PBI e inflación",
-        "El MERCADO DEL DINERO. La PC1 quedó con medición del PBI e inflación, y la PC2 con mercado de fondos prestables",
+        "El mercado del dinero. La PC1 quedó con medición del PBI e inflación, y la PC2 con mercado de fondos prestables",
         "Mercado de fondos prestables",
         "Crecimiento económico con el modelo de Solow"
       ],
@@ -25,7 +25,7 @@
         "En el PBI del Perú, porque la empresa es peruana",
         "En el PBI del Perú y también en el PNB del Perú",
         "En ninguno de los dos: se produjo fuera del país",
-        "En el PNB del Perú, pero NO en el PBI peruano: el PBI lo cuenta el país donde se produjo, o sea Ecuador"
+        "En el PNB del Perú, pero no en el PBI peruano: el PBI lo cuenta el país donde se produjo, o sea Ecuador"
       ],
       "correcta": 3,
       "explicacion": "Las iniciales te dan la respuesta. PIB: Producido al Interior del país. PNB: Producido por Nacionales, estén donde estén. Este es el sexto de los factores que no se contabilizan en el PBI."
@@ -63,8 +63,8 @@
       "opciones": [
         "IPC = 135, igual que Laspeyres: el método no cambia el resultado",
         "IPC = 150: se usan las cantidades del año base arriba y las nuevas abajo",
-        "IPC = 127,5 e inflación de 27,5%, pero es MAYOR que Laspeyres",
-        "IPC = 127,5 e inflación de 27,5%: «piqi, poqi» da (3·50 + 6·60) / (2·50 + 5·60) · 100 = 510/400 · 100. Sale MENOR que Laspeyres"
+        "IPC = 127,5 e inflación de 27,5%, pero es mayor que Laspeyres",
+        "IPC = 127,5 e inflación de 27,5%: «piqi, poqi» da (3·50 + 6·60) / (2·50 + 5·60) · 100 = 510/400 · 100. Sale menor que Laspeyres"
       ],
       "correcta": 3,
       "explicacion": "El pan subió 50% y la leche solo 20%, así que la gente se pasó del pan a la leche. Laspeyres no ve esa sustitución y sobreestima; Paasche ya la trae incorporada y subestima."
@@ -77,7 +77,7 @@
         "Joe, porque Laspeyres usa una canasta desactualizada",
         "Travis, porque Paasche usa la canasta del año corriente",
         "Los dos tienen razón en su parte",
-        "NINGUNO: lo tienen al revés. LASPEYRES sobreestima (canasta congelada, no ve la sustitución) y PAASCHE subestima"
+        "Ninguno: lo tienen al revés. Laspeyres sobreestima (canasta congelada, no ve la sustitución) y Paasche subestima"
       ],
       "correcta": 3,
       "explicacion": "Cada uno dijo justo lo contrario de lo que pasa. Y el remate: ninguno de los dos métodos es «el bueno», cada uno tiene su sesgo conocido y por eso se sabe hacia dónde falla."
@@ -87,7 +87,7 @@
       "nivel": "comprension",
       "enunciado": "En Folklore, la inflación de 2014 medida con el DEFLACTOR fue 13,0% y con el IPC solo 1,3%. Ese año subió fuerte el precio de las bufandas rojas, un bien que NO se consume dentro del país y que pesa 89% de la canasta exportadora.\n\n¿Por qué la diferencia?",
       "opciones": [
-        "Porque el deflactor cubre TODO lo producido adentro, exportaciones incluidas, y el IPC solo la canasta de consumo de los hogares, que deja fuera lo exportado",
+        "Porque el deflactor cubre todo lo producido adentro, exportaciones incluidas, y el IPC solo la canasta de consumo de los hogares, que deja fuera lo exportado",
         "Porque el IPC está mal calculado ese año",
         "Porque el deflactor incluye los bienes importados y el IPC no",
         "Porque el deflactor usa Laspeyres y el IPC usa Paasche"
@@ -115,7 +115,7 @@
       "opciones": [
         "Sí, dos años son el doble de un año",
         "Sí, siempre que la economía no sea volátil",
-        "NO: la inflación crece de forma COMPUESTA. La promedio bianual es (1,1)² − 1 = 21%, no 20%",
+        "No: la inflación crece de forma compuesta. La promedio bianual es (1,1)² − 1 = 21%, no 20%",
         "No, habría que dividir el 10% entre 2"
       ],
       "correcta": 2,
@@ -127,7 +127,7 @@
       "enunciado": "Pasamos al segundo tema: MERCADO DE PRÉSTAMOS EN ECONOMÍA CERRADA. El gobierno aumenta su déficit fiscal.\n\n¿Qué curva se mueve y qué pasa?",
       "opciones": [
         "Se mueve la demanda de fondos: el gobierno se presta y la tasa baja",
-        "Se contrae la OFERTA de fondos, porque el déficit reduce el ahorro nacional: la tasa SUBE y la inversión privada cae. Eso es el crowding out",
+        "Se contrae la oferta de fondos, porque el déficit reduce el ahorro nacional: la tasa sube y la inversión privada cae. Eso es el crowding out",
         "No se mueve nada: el déficit se financia solo",
         "Se expande la oferta de fondos, porque el gobierno inyecta dinero"
       ],
@@ -154,7 +154,7 @@
       "opciones": [
         "Al país pobre le sobra ahorro y al rico le falta",
         "Los dos son lo mismo, solo cambia el nombre",
-        "El país «pobre» depende del AHORRO EXTERNO que entra a financiarlo; el «rico» tiene plata como cancha y le sale SALIDA NETA DE CAPITALES, financiando proyectos de afuera",
+        "El país «pobre» depende del ahorro externo que entra a financiarlo; el «rico» tiene plata como cancha y le sale salida neta de capitales, financiando proyectos de afuera",
         "El país pobre tiene tipo de cambio fijo y el rico flotante"
       ],
       "correcta": 2,
@@ -181,7 +181,7 @@
         "Sí siempre, porque el gobierno siempre le quita fondos a la inversión privada",
         "Nunca, porque el ahorro externo siempre cubre todo",
         "Solo si el país tiene salida neta de capitales positiva",
-        "DEPENDE de si la economía es cerrada o abierta: en cerrada el único ahorro es el nacional y la expulsión es completa; en abierta puede entrar ahorro externo y el golpe es más chico"
+        "Depende de si la economía es cerrada o abierta: en cerrada el único ahorro es el nacional y la expulsión es completa; en abierta puede entrar ahorro externo y el golpe es más chico"
       ],
       "correcta": 3,
       "explicacion": "Es la pregunta trampa clásica del curso y se responde con un «depende» bien sustentado. En abierta la tasa local no puede dispararse sola: si se encarece, la inversión se financia afuera."
@@ -192,7 +192,7 @@
       "enunciado": "JEFE 3/3. Agustina ve las tasas de inflación mensual de 2023: enero 1,2%, febrero 0,9%, marzo 0,7%, abril 0,5%, mayo 0,3% y junio 0,1%. Concluye: «después de subir en enero, febrero y marzo, los precios CAYERON en abril, mayo y junio».\n\n¿Tiene razón?",
       "opciones": [
         "Sí: las tasas bajaron, así que los precios bajaron",
-        "NO: todas las tasas siguen siendo POSITIVAS, así que los precios siguieron SUBIENDO, solo que cada vez más lento. Eso es desinflación, no deflación",
+        "No: todas las tasas siguen siendo positivas, así que los precios siguieron subiendo, solo que cada vez más lento. Eso es desinflación, no deflación",
         "Sí, porque a partir de abril la inflación es menor al 1%",
         "No se puede saber sin conocer el IPC de cada mes"
       ],

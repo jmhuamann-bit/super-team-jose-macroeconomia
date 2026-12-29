@@ -9,8 +9,8 @@
       "nivel": "reconocimiento",
       "enunciado": "El tipo de cambio pasa de 3,84 a 4,84 soles por dólar.\n\n¿Qué le pasó al sol y qué al dólar?",
       "opciones": [
-        "El sol se APRECIÓ frente al dólar",
-        "El sol se DEPRECIÓ: ahora hay que dar más soles por el mismo dólar. Y el dólar se apreció",
+        "El sol se apreció frente al dólar",
+        "El sol se depreció: ahora hay que dar más soles por el mismo dólar. Y el dólar se apreció",
         "No pasó nada: el tipo de cambio es siempre bilateral",
         "Los dos se depreciaron a la vez"
       ],
@@ -22,7 +22,7 @@
       "nivel": "comprension",
       "enunciado": "Antes el tipo de cambio era e = 3,84 pen/usd y ahora es e = 1,10 pen/usd.\n\n¿Qué pasó?",
       "opciones": [
-        "El sol se APRECIÓ, porque ahora das menos soles por un dólar, y el dólar se depreció",
+        "El sol se apreció, porque ahora das menos soles por un dólar, y el dólar se depreció",
         "El sol se depreció y el dólar se apreció",
         "Los dos se apreciaron",
         "Bajó el precio, así que los dos se depreciaron"
@@ -35,9 +35,9 @@
       "nivel": "comprension",
       "enunciado": "El país se empieza a desmoronar y ya nadie quiere soles: los encuentras tirados por el suelo.\n\n¿Qué pasa con el tipo de cambio?",
       "opciones": [
-        "e BAJA: el sol se aprecia",
+        "e baja: el sol se aprecia",
         "e no se mueve, porque el tipo de cambio lo fija el BCRP",
-        "e SUBE: nadie quiere soles, así que hay que dar más para conseguir un dólar. El sol se deprecia",
+        "e sube: nadie quiere soles, así que hay que dar más para conseguir un dólar. El sol se deprecia",
         "e sube y el sol se aprecia"
       ],
       "correcta": 2,
@@ -50,7 +50,7 @@
       "opciones": [
         "Inversa: si q sube, las XN caen",
         "Ninguna: las XN solo dependen del tipo de cambio nominal",
-        "DIRECTA: si q sube, las XN suben; si q cae, las XN caen",
+        "Directa: si q sube, las XN suben; si q cae, las XN caen",
         "Directa, pero solo cuando la economía está cerrada"
       ],
       "correcta": 2,
@@ -62,7 +62,7 @@
       "enunciado": "Quieres comprar laptops de USA con 10 000 soles. En 2020 el tipo de cambio era 3,1 soles/dólar y en 2024 es 5,5 soles/dólar.\n\n¿Qué pasó con tu poder adquisitivo?",
       "opciones": [
         "Subió: sigues teniendo los mismos 10 000 soles",
-        "CAYÓ: con los mismos 10 000 soles pasas de unos 3 226 dólares a unos 1 818",
+        "Cayó: con los mismos 10 000 soles pasas de unos 3 226 dólares a unos 1 818",
         "No cambió: el tipo de cambio no toca el poder adquisitivo",
         "Cayó, y por eso suben las importaciones"
       ],
@@ -87,7 +87,7 @@
       "nivel": "comprension",
       "enunciado": "Sube la rentabilidad de los activos NACIONALES.\n\n¿Qué le pasa al SNC?",
       "opciones": [
-        "CAE: los extranjeros vienen a comprar activos peruanos, y esa compra entra restando",
+        "Cae: los extranjeros vienen a comprar activos peruanos, y esa compra entra restando",
         "Sube: los peruanos se van a invertir afuera",
         "No se mueve: la rentabilidad no tiene nada que ver con el SNC",
         "Cae, y por eso aumenta la salida neta de capitales"
@@ -113,7 +113,7 @@
       "nivel": "comprension",
       "enunciado": "JEFE 2/3. Hay déficit fiscal. En una economía CERRADA eso era crowding out puro.\n\n¿Pasa lo mismo en una economía ABIERTA?",
       "opciones": [
-        "DEPENDE: si nos apoya el ahorro externo (entran capitales, SNC < 0), el golpe a la inversión es menor que en cerrada",
+        "Depende: si nos apoya el ahorro externo (entran capitales, SNC < 0), el golpe a la inversión es menor que en cerrada",
         "Sí, pasa exactamente lo mismo que en cerrada",
         "No: en una economía abierta nunca hay crowding out",
         "No se puede analizar: en abierta no existe el mercado de fondos prestables"
@@ -129,7 +129,7 @@
         "Suben: con más plata el país exporta más",
         "No se mueven: el ingreso no es un factor de las XN",
         "Suben, exactamente igual que si subiera el ingreso de los estadounidenses",
-        "CAEN: con más ingreso los peruanos importan más, y las XN son exportaciones menos importaciones"
+        "Caen: con más ingreso los peruanos importan más, y las XN son exportaciones menos importaciones"
       ],
       "correcta": 3,
       "explicacion": "El ingreso de los consumidores es uno de los factores que desplaza las XN, y hay que mirar de QUIÉN es ese ingreso. Si sube el de los peruanos, importamos más y las XN caen; si sube el de los de afuera, nos compran más y las XN suben."

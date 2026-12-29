@@ -11,7 +11,7 @@
       "opciones": [
         "A la suma de todas las exportaciones del año",
         "Al saldo de la cuenta corriente, nada más",
-        "A la VARIACIÓN de las RIN: lo que le entra o le sale a la caja de reservas del Banco Central",
+        "A la variación de las RIN: lo que le entra o le sale a la caja de reservas del Banco Central",
         "Al PBI del año"
       ],
       "correcta": 2,
@@ -36,7 +36,7 @@
       "enunciado": "La balanza en cuenta corriente de un país cerró en −7 035.\n\n¿Cuánto es su ahorro externo y qué significa?",
       "opciones": [
         "−7 035: el país le está prestando al resto del mundo",
-        "+7 035: el ahorro externo es el NEGATIVO de la CC, así que el país está recibiendo financiamiento de afuera y es deudor neto",
+        "+7 035: el ahorro externo es el negativo de la CC, así que el país está recibiendo financiamiento de afuera y es deudor neto",
         "Cero: son dos cosas que no se relacionan",
         "+7 035, y eso significa que el país es acreedor neto"
       ],
@@ -50,7 +50,7 @@
       "opciones": [
         "Verdadero: la cuenta corriente es exactamente las exportaciones netas",
         "Verdadero, salvo en economías cerradas",
-        "FALSO: CC = XN + renta de factores + transferencias. Un país puede tener balanza comercial de +6 250 y aun así una CC de −7 035",
+        "Falso: CC = XN + renta de factores + transferencias. Un país puede tener balanza comercial de +6 250 y aun así una CC de −7 035",
         "Falso, porque la cuenta corriente también incluye las RIN"
       ],
       "correcta": 2,
@@ -88,7 +88,7 @@
       "enunciado": "En un año, la cuenta financiera de ese país fue 10 292, de los cuales 10 256 son CAPITALES DE CORTO PLAZO y solo 36 sector privado.\n\n¿Qué te dice eso sobre cómo financia su déficit?",
       "opciones": [
         "Que está recibiendo muchísima inversión de largo plazo",
-        "Que el déficit se financia con capital VOLÁTIL, que entra y sale rápido: casi el 100 % es de corto plazo",
+        "Que el déficit se financia con capital volátil, que entra y sale rápido: casi el 100 % es de corto plazo",
         "Que la cuenta financiera está mal calculada",
         "Que un déficit de cuenta corriente no se puede financiar"
       ],
@@ -103,7 +103,7 @@
         "BP = 2 713 y las RIN suben en ese monto",
         "BP = −10 235 y las RIN caen en ese monto",
         "BP = 0 siempre, por definición contable",
-        "BP = −2 713: las reservas del Banco Central CAEN en ese monto"
+        "BP = −2 713: las reservas del Banco Central caen en ese monto"
       ],
       "correcta": 3,
       "explicacion": "Balanza de pagos = CC + CF = −6 474 + 3 761 = −2 713, y ese resultado es exactamente la variación de las RIN. Cuando el financiamiento externo no alcanza para tapar el déficit corriente, la diferencia se paga con reservas."
@@ -116,7 +116,7 @@
         "Solo el flexible las necesita, y el BCRP aplica ese",
         "Los tres regímenes las necesitan por igual",
         "Ninguno: las RIN son un ahorro que nunca se usa",
-        "El FIJO y la FLOTACIÓN SUCIA, porque en los dos el banco central interviene. El BCRP aplica flotación sucia, no tipo de cambio fijo"
+        "El fijo y la flotación sucia, porque en los dos el banco central interviene. El BCRP aplica flotación sucia, no tipo de cambio fijo"
       ],
       "correcta": 3,
       "explicacion": "En un régimen flexible puro el banco central no interviene y el tipo de cambio se mueve solo: no le hacen falta reservas. En el fijo y en la flotación sucia sí interviene comprando y vendiendo dólares, y para eso necesita la caja. Y el Perú no tiene tipo de cambio fijo."
@@ -129,7 +129,7 @@
         "Compra dólares, y las RIN suben",
         "No hace nada: el tipo de cambio se corrige solo",
         "Emite más soles, y las RIN no se mueven",
-        "VENDE dólares —los mete a la economía— y las RIN CAEN: con más dólares en el mercado, el tipo de cambio deja de subir"
+        "Vende dólares —los mete a la economía— y las RIN caen: con más dólares en el mercado, el tipo de cambio deja de subir"
       ],
       "correcta": 3,
       "explicacion": "Todo se piensa como oferta y demanda de dólares. Si falta dólar y el tipo de cambio se dispara, el BCR saca dólares de la caja: aumenta la oferta, el tipo de cambio se frena y las reservas bajan. Al revés, si el sol se está apreciando de más, el BCR compra dólares y las RIN suben."

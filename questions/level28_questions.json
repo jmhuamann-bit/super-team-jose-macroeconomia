@@ -114,7 +114,7 @@
       "enunciado": "El presidente propone subir la tasa de ahorro del 20% al 40% «para que el país crezca para siempre». Con y = 2·k^0,5, δ = 6% y n = 4%, el estado estacionario pasa de k = 16 a k = 64, y el producto per cápita de 8 a 16.\n\n¿Logra lo que quiere?",
       "opciones": [
         "Sí: duplicar el ahorro duplicó el producto, así que duplicarlo otra vez lo volvería a duplicar",
-        "No: sube el NIVEL del estado estacionario, pero una vez ahí el producto se frena",
+        "No: sube el nivel del estado estacionario, pero una vez ahí el producto se frena",
         "No, porque ahorrar más baja el consumo y eso termina haciendo caer el producto per cápita",
         "Sí, mientras la tasa de ahorro siga por encima de la suma de la depreciación y la población"
       ],

@@ -11,7 +11,7 @@
       "opciones": [
         "Es el PBI dividido entre la población",
         "Es el precio de un solo producto representativo",
-        "Le pone precio a la CANASTA FAMILIAR; su VARIACIÓN es la inflación",
+        "Le pone precio a la canasta familiar; su variación es la inflación",
         "Es la cantidad de dinero que circula en la economía"
       ],
       "correcta": 2,
@@ -38,7 +38,7 @@
         "Laspeyres usa precios y Paasche usa cantidades",
         "Los dos usan las cantidades del año actual",
         "Laspeyres solo sirve para el PBI y Paasche solo para el IPC",
-        "LASPEYRES usa las cantidades del AÑO BASE; PAASCHE usa las del AÑO ACTUAL"
+        "Laspeyres usa las cantidades del año base; Paasche usa las del año actual"
       ],
       "correcta": 3,
       "explicacion": "Los dos comparan precios; lo que cambia es qué canasta de cantidades usan para pesarlos. PICO sobre POCO: precio actual por cantidad base, entre precio base por cantidad base. PIQUI sobre POQUI: precio actual por cantidad actual, entre precio base por cantidad actual."
@@ -49,7 +49,7 @@
       "enunciado": "PREGUNTA DE EXAMEN 2017-I. Las tasas de inflación de enero, febrero y marzo fueron 5 %, 3,5 % y 2 %.\n\nLucía dice que eso demuestra que los precios están BAJANDO. ¿Tiene razón?",
       "opciones": [
         "Sí: la inflación baja, así que los precios bajan",
-        "NO: la inflación sigue siendo POSITIVA, así que los precios siguen subiendo, solo que más despacio",
+        "No: la inflación sigue siendo positiva, así que los precios siguen subiendo, solo que más despacio",
         "Sí, pero solo en marzo",
         "No se puede saber sin el IPC del año base"
       ],
@@ -64,7 +64,7 @@
         "Excluye los bienes importados, para medir solo lo nacional",
         "Excluye los impuestos, para medir el precio puro",
         "No excluye nada: es la inflación total",
-        "EXCLUYE alimentos y energía por ser los más volátiles, y por eso es la que sirve al gobierno para tomar medidas"
+        "Excluye alimentos y energía por ser los más volátiles, y por eso es la que sirve al gobierno para tomar medidas"
       ],
       "correcta": 3,
       "explicacion": "Los alimentos y la energía brincan por sequías, heladas o el precio del petróleo, cosas pasajeras que no dicen nada sobre la tendencia de fondo. Al sacarlos queda una señal más limpia, y sobre esa señal se decide la política monetaria."
@@ -74,7 +74,7 @@
       "nivel": "comprension",
       "enunciado": "Llega el Fenómeno del Niño y se disparan los precios de los alimentos.\n\n¿Cuál de las dos inflaciones capta ese golpe?",
       "opciones": [
-        "La NO SUBYACENTE, porque es la que sí incluye alimentos y energía",
+        "La no subyacente, porque es la que sí incluye alimentos y energía",
         "La subyacente, porque mide los shocks",
         "Ninguna: los desastres naturales no entran al IPC",
         "Las dos por igual"
@@ -126,7 +126,7 @@
       "nivel": "aplicacion",
       "enunciado": "JEFE 3/3 — ¿Qué relación hay entre la inflación subyacente y la NO subyacente?",
       "opciones": [
-        "Son componentes SEPARADOS: subyacente + no subyacente = inflación TOTAL",
+        "Son componentes separados: subyacente + no subyacente = inflación total",
         "La subyacente está contenida dentro de la no subyacente",
         "La no subyacente está contenida dentro de la subyacente",
         "Son dos nombres para lo mismo"

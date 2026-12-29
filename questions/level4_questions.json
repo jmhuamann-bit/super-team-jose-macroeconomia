@@ -9,8 +9,8 @@
       "nivel": "reconocimiento",
       "enunciado": "PBI vs PNB. Un compañero dice: «el PBI mide la producción hecha dentro del país SOLO por los nacionales».\n\n¿Es cierto?",
       "opciones": [
-        "Sí, por eso se llama Producto Bruto INTERNO",
-        "No: el PBI es todo lo producido DENTRO del país, sea por nacionales o por extranjeros",
+        "Sí, por eso se llama Producto Bruto interno",
+        "No: el PBI es todo lo producido dentro del país, sea por nacionales o por extranjeros",
         "Sí, los extranjeros van al PNB",
         "No, el PBI solo cuenta a los extranjeros"
       ],
@@ -25,7 +25,7 @@
         "Verdadero: se usa para producir, así que es intermedia",
         "Verdadero: por eso no entra al PBI",
         "Incierto: depende de si es nacional o importada",
-        "FALSO: la maquinaria es un insumo (capital físico) que NO se transforma; entra al PBI como inversión"
+        "Falso: la maquinaria es un insumo (capital físico) que no se transforma; entra al PBI como inversión"
       ],
       "correcta": 3,
       "explicacion": "El producto intermedio se TRANSFORMA y pasa a ser parte del producto final (el huevo y la harina de una pastelería): no entra por separado. La maquinaria no se transforma, es capital físico (K) igual que los trabajadores (L) y la tierra (T): forma parte del gasto de la empresa, o sea INVERSIÓN, y sí entra al PBI."
@@ -50,7 +50,7 @@
       "opciones": [
         "Sube 100, porque aumenta la inversión",
         "Baja 100, porque aumentan las importaciones",
-        "Efecto NULO: entra +100 en la inversión y se resta −100 en las importaciones",
+        "Efecto nulo: entra +100 en la inversión y se resta −100 en las importaciones",
         "Sube 200"
       ],
       "correcta": 2,
@@ -61,7 +61,7 @@
       "nivel": "comprension",
       "enunciado": "Una fábrica produjo un lote en 2023 pero recién lo vendió en 2024.\n\n¿En qué año entra al PBI?",
       "opciones": [
-        "En 2023: se cuenta como inversión (variación de existencias), porque ahí se PRODUJO",
+        "En 2023: se cuenta como inversión (variación de existencias), porque ahí se produjo",
         "En 2024, que es cuando se vendió",
         "En los dos años, mitad y mitad",
         "En ninguno, porque no se vendió el mismo año"
@@ -77,7 +77,7 @@
         "Entran al venderse a la juguería, como producto final",
         "Entran dos veces: como fresa y como jugo",
         "No entran nunca, porque son un alimento",
-        "No entran por separado: son producto INTERMEDIO; el PBI las cuenta recién cuando se vende el jugo"
+        "No entran por separado: son producto intermedio; el PBI las cuenta recién cuando se vende el jugo"
       ],
       "correcta": 3,
       "explicacion": "La fresa se transforma en jugo, así que es producto intermedio: su valor ya está adentro del precio del jugo. Contarla aparte sería doble conteo. Distinto sería si la fresa se la lleva un consumidor para comérsela: ahí sí es producto final y entra de una."
@@ -102,7 +102,7 @@
       "opciones": [
         "No cambia: los que se fueron dejan de contar adentro pero cuentan afuera, y se compensa exacto",
         "Sube, porque ahora hay más nacionales produciendo en el extranjero",
-        "BAJA: siguen contando como nacionales afuera, pero lo que aportan desde afuera es MENOS de lo que producían acá",
+        "Baja: siguen contando como nacionales afuera, pero lo que aportan desde afuera es menos de lo que producían acá",
         "No se puede saber sin conocer la depreciación"
       ],
       "correcta": 2,
